@@ -725,7 +725,7 @@
   }, true);
 })();
 
-/* Privacy: a button that is always in the bottom corner, opening a card where analytics can be
+/* Privacy: a button in the bottom corner, or in the footer on a phone so it covers no text. It opens a card where analytics can be
    switched on or off. The choice is remembered in this browser and applied straight away. */
 (function () {
   var state = window.SitePrivacy;
@@ -787,14 +787,25 @@
   policy.href = (inSubfolder ? '../' : '') + 'privacy.html';
 
   card.appendChild(head);
-  card.appendChild(el('p', 'privacy-card__body', 'consent.body', 'This site can use Google Analytics to count visits and App Store clicks. It is your choice, and you can change it here at any time.'));
+  card.appendChild(el('p', 'privacy-card__body', 'consent.body', 'This site can use Google Analytics and Vercel Analytics to count visits and App Store clicks. It is your choice, and you can change it here at any time.'));
   card.appendChild(row);
   card.appendChild(actions);
-  card.appendChild(el('p', 'privacy-card__note', 'consent.necessary', 'Your language and sound choices are saved in this browser only. They are not sent anywhere.'));
+  card.appendChild(el('p', 'privacy-card__note', 'consent.necessary', 'Your language choice is saved in this browser only. It is not sent anywhere.'));
   card.appendChild(policy);
   wrap.appendChild(card);
   wrap.appendChild(button);
-  document.body.appendChild(wrap);
+
+  // A phone gets the button in the footer, once no choice is waiting to be made.
+  var phone = window.matchMedia('(max-width: 860px)');
+  function place(isWaiting) {
+    var footer = document.querySelector('.footer-bottom-right');
+    var inFooter = phone.matches && footer && !isWaiting;
+    wrap.classList.toggle('privacy-control--footer', Boolean(inFooter));
+    var parent = inFooter ? footer : document.body;
+    if (wrap.parentNode !== parent) parent.appendChild(wrap);
+  }
+  place(state.needsChoice);
+  phone.addEventListener('change', function () { place(state.needsChoice); });
 
   function render() {
     wrap.classList.toggle('is-on', allowed);
@@ -832,8 +843,10 @@
     }
     if (value && typeof window.loadGoogleTag === 'function') window.loadGoogleTag();
     if (!value) clearAnalyticsCookies();
+    state.needsChoice = false;
     render();
     open(false);
+    place(false);
     button.focus({ preventScroll: true });
   }
 

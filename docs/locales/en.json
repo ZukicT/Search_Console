@@ -418,9 +418,9 @@
   "consent": {
     "button": "Privacy",
     "title": "Privacy settings",
-    "body": "This site can use Google Analytics to count visits and App Store clicks. It is your choice, and you can change it here at any time.",
+    "body": "This site can use Google Analytics and Vercel Analytics to count visits and App Store clicks. It is your choice, and you can change it here at any time.",
     "analytics": "Analytics",
-    "necessary": "Your language and sound choices are saved in this browser only. They are not sent anywhere.",
+    "necessary": "Your language choice is saved in this browser only. It is not sent anywhere.",
     "allow": "Allow analytics",
     "decline": "Turn off",
     "on": "On",

@@ -2,10 +2,10 @@
 cat: Clicks
 pub: 2026-05-29
 h1: First place gets 28.5% of the clicks. What does second get?
-stand: Barely half as much. A study of 80 million keywords shows how steep the drop is, and why your two lines of text matter more than you think.
+stand: Barely half as much. A study of 80 million keywords shows how steep the drop is, when first place loses to second, and what two lines of text can do about it.
 tile: 28.5%|Of searchers click the first result, on average. Tenth place gets 2.5%
 photo: race|A crowd at a rail watching horses race past|The race at Lancaster, Ohio, August 1938. Everybody remembers who came first.|Ben Shahn|https://www.loc.gov/item/2017731422/
-short: Position sets your odds, and your title and description decide whether you beat them. Sort the Pages tab by CTR, lowest first,[2] open a page, see which searches it appears for, and rewrite its title to answer those.
+short: Position sets your odds. Your title and description decide whether you beat them. Sort the Pages tab by CTR, lowest first,[2] pick a page people see but skip, check which searches it appears for, and rewrite its title to answer the biggest one it can honestly answer.
 rel: find-pages-losing-traffic,why-average-position-is-not-your-rank,why-query-totals-dont-add-up
 app: The app puts searches with many views and few clicks on its first screen, with the figures beside them.
 src: Sistrix: click rates across 80 million keywords|https://www.sistrix.com/blog/why-almost-everything-you-knew-about-google-ctr-is-no-longer-valid/
@@ -15,6 +15,9 @@ src: Google: controlling your snippets|https://developers.google.com/search/docs
 src: Zyppy: how often Google rewrites titles|https://zyppy.com/seo/google-title-rewrites/
 src: Google: filtering and comparison|https://support.google.com/webmasters/answer/17011165
 src: Google: about the data|https://support.google.com/webmasters/answer/17011364
+src: Google: how titles for web results are generated|https://developers.google.com/search/blog/2021/09/more-info-about-titles
+src: Ahrefs: title tags on 953,276 pages|https://ahrefs.com/blog/title-tags-study/
+src: Google: debugging drops in search traffic|https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops
 ---
 Think about the last time you searched for something. How far down did you go? Be honest.
 In 2020 the analytics company Sistrix looked at more than 80 million keywords on mobile and worked out how far everybody else goes.[1] Not far.
@@ -24,96 +27,190 @@ In 2020 the analytics company Sistrix looked at more than 80 million keywords on
 = Third|11|11%
 = Tenth|2.5|2.5%
 Slip from first to second and nearly half the clicks go with you. Slip to tenth and you are a rumour.
-## The average is hiding a much better story
-Here is the part most people skip. That 28.5 percent is the middle of a very wide range. Depending on what else is on the page, first place was clicked anywhere from 13.7 percent to 46.9 percent of the time.[1]
-Same position. More than three times the clicks.
+This is the chart that launches a thousand marketing meetings, and the conclusion is always the same: we must be first. Fine. But read a little further into the same study and something odd turns up. Sometimes first place loses.
+## The day second place won
+When Google puts one of its fact boxes on the page, the kind that shows a person's age or a company's address, the first result drops from 28.5 percent to about 16. The second result gets slightly more than that.[1]
+You can be the best answer on the web and still come second to the one below you, because the page around you changed shape.
+!table What first place is worth, depending on what surrounds it
+= What the page looks like|Clicks for first place
+= Your result has extra links under it|46.9%
+= Nothing but ordinary results|34.2%
+= The average everyone quotes|28.5%
+= A featured snippet on top|23.3%
+= Google Ads|18.8%
+= Google Shopping|13.7%
+Same position, all of them. More than three times the clicks from bottom to top.[1]
 > Rank gets you into the room. It does not make anyone talk to you.
-Some of that is out of your hands. Adverts, maps and answer boxes take the space they take. But one piece of the page is yours: a title and two grey lines.
-## Find the pages people look at and skip
-Google documents a short route to them.[2]
+Most of that table is out of your hands. Adverts and shopping boxes take the space they take, and nobody at Google will ring to ask if you mind. One piece of the page is yours, though: a blue title and two grey lines. Google itself says the title is often the main thing people use when they decide what to click.[3]
+So let us take one page and fix it.
+!photo newsstand|Shelves packed with rows of magazines|Magazines at a newsstand in Norfolk, Virginia, March 1941. Every cover had about a second to be picked.|John Vachon|https://www.loc.gov/item/2017812008/
+## One page, one bicycle shop
+The shop is invented and so are its numbers. The problem is not.
+Our shop has a guide to fixing a puncture. It is a good guide, with photographs, and it sits around third place. Over 28 days Google showed it 12,000 times and 240 people clicked. That is a click rate, or CTR, of 2 percent. Third place gets 11 percent in the Sistrix average.[1]
+Averages from another year and other people's keywords are not a target. But 2 against 11 is not a rounding error either. People are looking straight at this page and choosing somebody else.
+You find pages like it by following a route Google documents.[2]
 + Open **Performance**, then **Search results**.
 + Click **CTR** above the chart so the column appears.
 + Open the **Pages** tab.
 + Sort by **CTR**, lowest first.
-Now turn the question around. Click a search in the **Queries** tab, go back to **Pages**, and you see which of your addresses Google showed for it.[2] That is the title to work on. It is not always the one you expect.
-Compare like with like, though. Two percent is dreadful in first place and perfectly respectable in tenth. Look for the pages that do badly for where they stand.
++ Skip anything with a handful of views. Two people ignoring you is not a trend.
+Compare like with like as you go down the list. Two percent is dreadful in third place and perfectly respectable in tenth. You want the pages that do badly for where they stand.
+## Ask what they typed
+Now click the page, then open the **Queries** tab. This is the step people skip, and it is the whole trick. The list shows what was in the reader's head a second before they passed you over.
+!table What people typed before they saw our puncture guide (invented)
+= Search|Views|Clicks|Click rate
+= how to fix a bike puncture|6,500|95|1.5%
+= bike puncture repair near me|3,400|55|1.6%
+= fix puncture without patch|2,100|90|4.3%
+Look at the middle row. Those people do not want a guide. They want a person with a workshop, ideally one who is open now. No title will turn a set of instructions into a repair shop, and trying would only disappoint them. That row belongs to a different page. Leave it alone.
+The first row is the prize. Six and a half thousand views from people who want precisely what this page does, and almost all of them went elsewhere. Why?
+Because of what they saw. The title in the results was this:
+!stat Puncture Guide|Example Cycles Blog. That was the whole pitch. The shop is made up, but you have seen this title a hundred times.
+It is not wrong. It is just not an answer. It tells you what the page is filed under, not what you will be able to do after reading it. Google says a low click rate can mean exactly this: people see the result and do not think it answers their question.[2]
 ## Write the line you would click
-Google says a low click rate can mean people see your result and do not think it answers their question.[2] So answer it, in the title, in their words.
-!table One invented page, before and after
+Read the winning search aloud: how to fix a bike puncture. Then write a title that finishes the sentence.
+!table The same page, before and after
 = |Before|After
-= Title|Search Console App - Home|Google Search Console on iPhone: Mobile App Options
-= Description|Learn about our app. Download today for iOS devices and more features.|Compare official mobile access with independent iOS apps that use Google's Search Console API.
-The first one describes a company. The second one describes what you came for. Google's own advice is the same in drier words: descriptive, concise, no stuffing, and a different description on every page.[3][4]
+= Title|Puncture Guide - Example Cycles Blog|How to Fix a Bike Puncture at Home in 8 Steps
+= Description|Tips, tricks and news from our workshop. Read more on the blog.|Find the hole, patch it and get the tyre back on. Eight steps with photos, and what to use if you have no patch.
+Nothing clever happened there. The words the reader typed are in it. There is a promise you can check, the number of steps, and it is true, because the guide does have eight. The description even catches the third search, the people with no patch.
+Google's advice says the same in drier words. Be descriptive and concise. Do not repeat phrases to stuff in keywords. Give every page its own title instead of stamping one on all of them.[3] Its guide to descriptions calls a good one a pitch, and warns that a string of keywords is less likely to be shown at all.[4]
+Three things to leave out:
+* **The bait.** "You won't believe tip 6" works once. Then the reader is back on the results page, and you have taught them your name for the wrong reason.
+* **The year, unless you mean it.** Google looks for titles that have gone out of date and may swap in the newer year from your headline.[8] It would be nicer to get there first.
+* **Your whole company history.** The name of the site is enough, at one end, after a dash.
 ## Then watch Google rewrite it anyway
-Do not be hurt. When the SEO company Zyppy checked 80,959 titles on 2,370 sites, Google had changed 61.6 percent of them, at least a little.[5]
-!stat 51 to 60|The number of characters in the titles Google changed least. Even those were changed around four times in ten.[5]
-You cannot force the wording. You can make yours the easiest one to keep: short enough to fit, true to the page, and the same story as the heading below it. An inaccurate title is one of the reasons Google gives for replacing it.[3]
-## Give it a fair trial
-Change one page. Write down the date. Then sit on your hands, because Search Console usually needs two to three days to collect a day, and the newest one is drawn as a dotted line for a reason: it can still change.[7]
-After two weeks, compare the two weeks before with the two weeks after. Only one comparison fits in the report at a time, so if you add a country it will quietly replace your dates.[6]
-And if impressions are falling along with clicks, put the thesaurus down. Fewer people are being shown the page at all, and no headline has ever fixed that.
+Do not be hurt. It happens to everyone, although nobody can agree how often.
+Google said in 2021 that it uses the page's own title about 87 percent of the time.[8] Ahrefs checked 953,276 pages that same year and found titles rewritten 33.4 percent of the time, while forgiving small differences.[9] Zyppy checked 80,959 titles on 2,370 sites, counted any change at all, and got 61.6 percent.[5]
+!bars How often is your title changed?|Three counts with three definitions of "changed". Google's figure is what is left when 87% are used.
+= Google, 2021|13|About 13%
+= Ahrefs, 2021|33.4|33.4%
+= Zyppy, 2022|61.6|61.6%|hi
+They are not really arguing. If Google trims your company name off the end, is that a rewrite? One says no, one says yes, and there goes some of the difference.
+What the studies share is more useful than what divides them. When Google does drop a title, Ahrefs found it takes the page's main heading instead about half the time.[9] And titles of 51 to 60 characters were changed least in Zyppy's sample, though even those were altered around four times in ten.[5]
+So make the title short enough to fit, true to the page, and in agreement with the heading below it. Then whichever one Google picks, it says what you meant.
+## But isn't the answer just to rank higher?
+It is a fair objection. Moving from third to first is worth far more than any title, if you believe the averages. If somebody offers you first place, take it.
+Nobody is offering. Rankings move for reasons you mostly cannot see, over months, against people who are trying just as hard. A title takes ten minutes and you decide when. It is the only lever on the results page with your hand on it.
+There is a limit, and it is worth saying plainly. A better title cannot help a page nobody is shown. If views are falling along with clicks, put the thesaurus down. That is a different problem, and usually a bigger one. On Google's own list of causes, the first ones are ranking updates and technical faults, not wording.[10]
+## Did it work, or did you get lucky?
+Our invented shop changes that one title on a Monday and writes the date on the calendar. Then comes the hard part, which is doing nothing.
+Search Console usually takes two to three days to collect a day's figures, and the newest points are drawn as a dotted line because they can still change.[7] Google also needs to visit the page again before anyone sees the new title. So leave two clear weeks, then compare.
+!table Two weeks before, two weeks after (still invented)
+= |Before|After
+= Views|6,000|6,100
+= Clicks|120|214
+= Click rate|2.0%|3.5%
+Views barely moved. Clicks nearly doubled. That is the pattern you are hoping for: the same number of people saw the page, and more of them chose it.
+If views had doubled too, you could not say it was the title. Perhaps it climbed a place. Perhaps it rained and everyone stayed in to mend their bicycles. This is why you change one page at a time, and why you check average position before you take a bow.
+One trap in the report itself: it holds only one comparison at a time. Add a country to compare and it quietly replaces your dates.[6]
+## This week, one page
+Not ten. One.
++ Sort **Pages** by CTR and pick one that is seen often and skipped often.
++ Read its searches. Cross out the ones it could never satisfy.
++ Write a title that answers the biggest one left. Say it aloud. If you would not click it, start again.
++ Make the main heading on the page agree with it.
++ Note the date, and do not look for two weeks.
+The looking is what gets people. They check on Wednesday, panic on Thursday and change it back on Friday, and then nobody learns anything, least of all Google.
+First place gets 28.5 percent of the clicks. But somebody is always third, and somebody third is getting more than their share. It might as well be you.
 
 @find-pages-losing-traffic
 cat: Traffic
 pub: 2026-05-29
 h1: Where did your clicks go? Five places to look
-stand: The chart is flat and the phone is quieter. Before you blame an update, look in these five places, in this order.
+stand: Three pages lose traffic in the same month, for three different reasons. Only one of them is your fault. Here is how to tell which, before you rewrite anything.
 tile: 8%|Of visits led to a click on a normal result when Google showed an AI summary. Without one it was 15%
 photo: street|An empty village street with a boarded wooden shop|The main street of Lewisburg, New York, October 1941, after everyone had left.|Jack Delano|https://www.loc.gov/item/2017796445/
-short: Compare two periods, open the Pages tab and sort by the change in clicks.[2][3] If views fell too, check indexing and rankings. If views held and clicks fell, look at the results page itself: an AI summary may be answering for you.[1]
+short: Compare two periods, open the Pages tab and sort by the change in clicks.[2][3] If views fell too, check the season, then indexing, then rankings. If views held and clicks fell, look at the results page itself: an AI summary may be answering for you.[1]
 rel: improve-search-click-through-rate,catch-indexing-issues-early,why-the-canonical-url-gets-the-click
 app: The app compares every site with the period before, and its first screen names a search that lost clicks, with the figures.
 src: Pew Research Center: clicks and AI summaries|https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
 src: Google: why did my site traffic drop?|https://support.google.com/webmasters/answer/9079473
 src: Google: filtering and comparison|https://support.google.com/webmasters/answer/17011165
-src: Google: common tasks in the Performance report|https://support.google.com/webmasters/answer/17010961
 src: Google: page indexing report|https://support.google.com/webmasters/answer/7440203
 src: Google: URL Inspection tool|https://support.google.com/webmasters/answer/9012289
+src: Google: debugging drops in search traffic|https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops
+src: Ahrefs: AI Overviews and clicks, 300,000 keywords|https://ahrefs.com/blog/ai-overviews-reduce-clicks/
+src: Google: core updates and your website|https://developers.google.com/search/docs/appearance/core-updates
 ---
 Clicks do not vanish. They go somewhere, and they usually leave a note.
-The trouble is that people read the wrong page. They open Search Console, see one line for the whole site, and start guessing. Five better places to look, from the quickest to the most annoying.
+The trouble is that people read the wrong page. They open Search Console, see one line sloping gently downhill, and reach for the nearest explanation. Google changed something. The new design was a mistake. It is the economy. By lunch there is a plan to rewrite forty articles, and nobody has looked at one.
+So let us look, slowly, at a site having a bad month. It sells houseplants, it is invented, and so are its numbers. The three things wrong with it are as real as they come.
+!stat -890|Clicks lost in 28 days: 4,180 before, 3,290 after. One number, one frown, no information.
+Five places to look, from the quickest to the most annoying. By the end you will know where all 890 went.
 ## 1. Behind the total
-One line for the whole site is an average of everybody's week. One guide can fall off a cliff while another one climbs, and together they draw a nice flat chart.
-!table A quiet week, one level down
-= Page|Before|Now|Change
-= /guides/core-web-vitals|412|248|-164
-= /blog/click-through-rate|186|121|-65
-= /guides/on-iphone|94|102|+8
-Invented numbers, familiar shape. To get the real ones, use Google's own advice for a drop: set the dates around the dip, compare with the period before, and look for rows with a large difference.[2]
+One line for a whole site is an average of everybody's month. One page can fall off a cliff while another climbs, and together they draw something that looks like mild disappointment.
+Google's advice for a drop is to compare it with the period before and look for the rows with a big difference.[2] It takes a minute.
 + Open **Performance**, then **Search results**.
 + Click the date filter and choose **Compare**.
 + Pick two ranges of the same length.
 + Open **Pages** and sort by the difference in clicks.
+!table The plant shop, one level down (invented)
+= Page|Before|Now|Change
+= /guides/yellow-leaves|1,240|610|-630
+= /guides/repotting|690|380|-310
+= /shop/snake-plant|310|40|-270
+= /guides/monstera|520|840|+320
+= Everything else|1,420|1,420|0
+There it is. Most of the site did not lose a single click. Three pages lost 1,210 between them, and one good page hid part of the damage by gaining 320.
 > The chart tells you about the site. The table tells you who did it.
-## 2. In the views, not the clicks
-Look at impressions for the page that fell. They split the problem in two. This is our way of sorting it, not a rule from Google.
-!facts
-= Views held|Fewer people chose you|The page still shows up, and gets passed over. Look at your title, and at what now sits above you.
-= Views fell|Fewer people saw you|Rankings moved, the page dropped out of the index, or people stopped searching for it.
-## 3. Above you, in the answer
-Sometimes nothing about your page changed. The results page did.
+Now the frown has three names. The temptation is to treat them as one problem, because they turned up together. Resist it. Traffic problems are like coughs in a waiting room. Same sound, different illness.
+## 2. In last year's calendar
+Take the repotting guide first, because it is the cheapest to solve. It lost 310 clicks, and its views fell by nearly half.
+Before you touch it, change one thing in the report: instead of the period before, compare with the same weeks a year ago. The guide got 380 clicks this month. A year earlier, in the same weeks, it got 395.
+Nothing happened. People repot plants in spring, and it is not spring any more.
+This one is embarrassing in the best way. Google suggests setting the date filter to the last 16 months, to see whether a drop comes back every year.[6] Its own example is food. People search for diets in January, turkey in November and champagne in December.[6] Nobody should be called into a meeting about turkey in February.
+If your site is too young to have a last year, type the search into Google Trends. If interest fell for everyone, it was not something you said.
+!photo till|An old cash register on a counter in front of empty shelves|A closed store in Babbitt, Minnesota, a "bust" iron mining town, August 1937. The till stayed behind.|Russell Lee|https://www.loc.gov/item/2017780390/
+## 3. In the gap between views and clicks
+Now the big one. The yellow leaves guide lost 630 clicks, more than the other two put together. Look at what happened to its views.
+!table The yellow leaves guide, close up (invented)
+= |Before|Now
+= Views|31,000|30,400
+= Clicks|1,240|610
+= Average position|2.1|2.2
+Views held. Position held. Half the clicks left anyway. As far as Google is concerned the page is doing exactly what it did last month. It is the people who changed their minds.
+There are two usual suspects. One is that a rival wrote a more tempting line, or your own title was never much good. Google mentions both when views stay and clicks go.[6] The other is newer, and it sits above everybody.
 In March 2025 the Pew Research Center followed the browsing of 900 American adults. When Google showed an AI summary, people clicked a normal result in 8 percent of visits. When it did not, they did so in 15 percent.[1]
 !bars Visits that ended in a click on a normal result|Pew Research Center, 900 U.S. adults, March 2025.
 = No AI summary|15|15%
 = With an AI summary|8|8%|hi
-About 18 percent of the searches in that study produced a summary.[1] So search for the thing yourself. If your answer is now printed at the top in somebody else's words, a better title will not bring everyone back. Give them a reason to want the page: the table, the tool, the detail that does not fit in a paragraph.
+Ahrefs came at it from another side. It compared 300,000 keywords and estimated that first place gets 34.5 percent fewer clicks when a summary is on the page.[7] That is a correlation, and the company says so. But two teams with two methods are pointing the same way.
+Why do my plant's leaves turn yellow is a perfect question for a machine to answer in three sentences. Too much water, too little light, old age. Thank you, goodbye.
+So search for it yourself and see. If your answer is printed at the top in somebody else's words, a better title will not bring everyone back. Give people a reason to want the page: the photographs that tell one yellow leaf from another, the table, the thing that does not fit in a paragraph. And count the ones who still come. They read past the summary, which makes them the most interested visitors you have ever had.
 ## 4. Out of the index
-A page that is not indexed cannot earn a click from Google. Being indexed does not promise one either. Google calls such a page eligible, not guaranteed.[6]
-For any page near zero, open URL Inspection before you open the editor. The indexing report gives a reason for each page it left out.[5] It takes a minute, and it can save you from rewriting two thousand words that nobody was being shown.
+The third page is a product, the snake plant. It went from 310 clicks to 40, and its views from 5,900 to 700. That is not a mood. That is a door closing.
+A page that is not indexed cannot earn a click from Google, whatever it says and however well it says it. Being indexed does not promise one either. Google calls such a page eligible, not guaranteed.[5]
+When both numbers dive on a single page, open URL Inspection before you open the editor. For our shop it takes a minute and it is not subtle: excluded by a noindex tag. Somebody updated the product template, and the new one tells Google to go away. Politely, in one line of code, on every page that uses it.
+Notice that it did not drop to zero overnight. Google has to visit a page again before it sees the tag, so this kind of loss is slow and easy to mistake for bad luck.[6] The indexing report lists the reason for each page left out.[4] If one product page is on it, look for its brothers and sisters.
+The fix is one line. Writing two thousand better words about snake plants would have changed nothing, because nobody was being shown the first two thousand.
 ## 5. In your own diary
-Lay the date of the drop next to what you did that week. A release. A redirect. A new template. If several pages that share a layout fell together, you are looking for one change, not five bad articles.
-Split by device while you are there. If only phones fell, the writing is a poor suspect.
-!stat Once a week|Is often enough to do all this. Same two ranges, same tab, and a note of the three pages at the top.
-Do it when nothing is wrong, too. It is much easier to spot a stranger in the room when you know who is usually there.
+We found the template by looking at the page. You can also find it by looking at the calendar. Put the date of the drop next to what you did that week: a release, a redirect, a new menu, a plugin that updated itself at three in the morning.
+If several pages that share a layout fell together, you are looking for one change, not five bad articles. Split by device while you are there. If only phones fell, the writing is a poor suspect.
+And if you moved pages to new addresses, expect a wobble. Google says a medium-sized site can take a few weeks to settle.[6]
+## But what if it really was Google?
+Sometimes it was. Google makes broad changes to its ranking several times a year and announces them.[8] If your drop starts on the same day, that is worth knowing.
+It is less worth acting on than you would think. Google's own advice is to wait until the update has finished, then a full week more, then compare a week after with a week before.[8] If a page slipped from second to fourth, it recommends no drastic action. If it fell from fourth to twenty-ninth, across many searches, that is when to take a hard look at the whole site.[6]
+It also warns against the quick fix, the button or paragraph removed because somebody heard it was bad for rankings.[8] An update is the explanation everyone reaches for first. It should be the one you accept last, because it is the only one that lets you off looking.
+## The bill, itemised
+Back to the plant shop, and its missing 890 clicks.
+!facts
+= -310|The season|Repotting. Do nothing. Put a note in next spring's calendar and refresh the photographs before then.
+= -630|The answer box|Yellow leaves. Add what a summary cannot hold, then judge it by the visitors who stay.
+= -270|The template|Snake plant. Remove one line, ask Google to look again, and check every other product.
+= +320|The good news|Monstera. Find out what went right. Nobody ever investigates this one, and they should.
+One frown, three causes, and not one of them called for forty rewrites.
+!stat 15 minutes|Is enough to do this once a week. Same two ranges, same tab, and a note of the three pages at the top.
+Do it this week, even if nothing is wrong. Especially if nothing is wrong. Write down which pages are usually near the top of that table and how much they normally wobble. It is much easier to spot a stranger in the room when you know who is usually there.
 
 @catch-indexing-issues-early
 cat: Indexing
 pub: 2026-05-29
 h1: Your new page is live. Does Google know?
-stand: Finding a page takes Google about a day. Deciding to keep it is another matter. Here is how long the wait really is, and how to tell waiting from being ignored.
+stand: Finding a page takes Google about a day. Deciding to keep it is another matter. We follow one page through the wait, and show how to tell waiting from being ignored.
 tile: 14%|Of pages that got indexed made it in the first week, in one tool's data
 photo: catalog|A woman crouching beside a wall of library card drawers|Jewel Mazique at the card catalog, Library of Congress, about 1942. If there is no card, nobody finds the book.||https://www.loc.gov/item/2017828946/
-short: Give it a few days, then run URL Inspection. "URL is on Google" means the page can appear, not that it will.[4] If it is not there, the same screen says whether something is blocking it. If nothing is, Google has seen the page and is not convinced.
+short: Give it a few days, then run URL Inspection. "URL is on Google" means the page can appear, not that it will.[4] If it is not there, the same screen names the reason. If nothing is blocking it, Google has seen the page and is not convinced. Link to it, and improve it.
 rel: why-the-canonical-url-gets-the-click,find-pages-losing-traffic,what-a-aaaa-www-and-at-mean
 app: URL Inspection and sitemaps are in the app too, so you can check a page from your phone on the day it ships.
 src: Search Engine Roundtable: Google's crawling and indexing times|https://www.seroundtable.com/google-search-crawling-indexing-serving-timelines-42225.html
@@ -121,43 +218,77 @@ src: IndexCheckr: Google indexing study|https://indexcheckr.com/resources/google
 src: Google: page indexing report|https://support.google.com/webmasters/answer/7440203
 src: Google: URL Inspection tool|https://support.google.com/webmasters/answer/9012289
 src: Google: sitemaps report|https://support.google.com/webmasters/answer/7451001
+src: Google: how Google Search works|https://developers.google.com/search/docs/fundamentals/how-search-works
+src: Google: ask Google to recrawl your URLs|https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl
+src: Google: block indexing with noindex|https://developers.google.com/search/docs/crawling-indexing/block-indexing
+src: Google: link best practices|https://developers.google.com/search/docs/crawling-indexing/links-crawlable
 ---
 You press publish on Tuesday. By Friday the page has no views at all. Not few. None. It is hard not to take it personally.
 Don't, yet. Nobody has turned you down. The more likely story is that nobody has read you.
-## How long is normal?
-In 2026 Gary Illyes of Google put some typical times on a slide in Barcelona. A new address is usually discovered in about 20 hours. Once Google gets to work on it, indexing usually takes about an hour and a half. The slowest case on the same slide reads "months or never", and the reason given is quality.[1]
-So Google can do it in a day. Whether it does is a different question. IndexCheckr, a tool that watches pages for its customers, looked at when pages actually got in.
-!bars When indexed pages got indexed|IndexCheckr, among pages that did get in. Its customers' pages, not a random sample of the web.
-= In the first week|14|14%|hi
-= Later than that|86|86%
-The same study found 62 percent of the 14.6 million pages it watched were not indexed at all.[2] Remember who uses a tool like that: people who are worried about indexing. It is a waiting room, not a census. Still, if you are waiting, you have company.
+Between your publish button and a stranger's search there are three doors, and Google describes them plainly. It finds the page. It reads it and decides whether to keep it. Then, if somebody asks the right question, it may show it. Not every page gets through every door.[6]
+So let us follow one. A small bakery puts up a page about wedding cakes. The bakery is invented, and so are its dates. What it sees on the screen is what you would see.
+## Tuesday: nobody knows you are there
+There is no list of all the pages on the web. Google has to go looking, mostly by following links from pages it already knows, or by reading a sitemap somebody has handed in.[6]
+A page with no links to it, on a site with no sitemap, is a shop with no door on a street with no name. The cakes may be wonderful.
+How long until somebody walks past? In 2026 Gary Illyes of Google put some typical times on a slide in Barcelona. A new address is usually discovered in about 20 hours. Once Google gets to work on it, indexing usually takes about an hour and a half. The slowest case on the same slide reads "months or never", and the reason given is quality.[1]
+So Google can do the whole thing in a day. Our baker reads that sentence, stops there, and has a miserable week.
+## Friday: the wait everybody else has
+A typical time on a slide is one thing. What happens to ordinary pages is another. IndexCheckr, a tool that watches pages for its customers, looked at when pages actually got in.
+!bars Pages that got indexed, and how long it took|IndexCheckr. Only pages that did get in, timed from when the tool began watching. Its customers' pages, not a random sample.
+= Within 7 days|14|14%|hi
+= Within 30 days|64.9|64.9%
+= Within six months|93.2|93.2%
+One in seven in the first week. About two in three within a month.[2]
+The same study found that 62 percent of the 14.6 million pages it watched were not indexed at all.[2] Remember who uses a tool like that: people who are worried about indexing. It is a waiting room, not a census. Still, if you are waiting, you have company.
 > Discovered in a day. Trusted in a while.
-## Ask about one page
-Paste the address into URL Inspection. The first line is the answer, and the wording is careful. "URL is on Google" means the page is eligible to appear in results, and not guaranteed to. "URL is not on Google" means it cannot appear.[4]
-Below it, four things are worth reading:
-* Was crawling allowed, or did robots.txt stop it?
-* Was indexing allowed, or is there a noindex tag?
-* Which address did you call canonical, and which one did Google choose?
-* When was it last crawled?
-You are looking at Google's stored copy, not your page as it is this minute. For that, run the live test. You can ask for indexing here too. There is a daily limit, and asking is not a guarantee.[4]
-A noindex tag left over from staging, by the way, does its job perfectly. That is the problem with it.
-## Ask about the whole site
-The page indexing report counts what is in, what is out, and why.[3] Resist the urge to get "out" to zero. Google itself says not to expect every address to be indexed. Copies and alternates are supposed to stay out while the main version goes in.[3]
-What matters is whether a page you care about is on the wrong list.
+!photo waiting|A man in overalls in a worn hat sitting on a bundle on a wooden porch|J. Huffman of Grassy Butte, North Dakota, "waiting for better times" outside his closed store, July 1936.|Arthur Rothstein|https://www.loc.gov/item/2017760935/
+## Ask, instead of guessing
+The baker does what most people do first, and types the page's title into Google. It is not there. That proves very little.
+The better question takes one paste. Put the address into URL Inspection in Search Console and read the first line. The wording is careful. "URL is on Google" means the page is eligible to appear in results, and not guaranteed to. "URL is not on Google" means it cannot appear.[4]
+Under that line is the reason, and the reason is the whole point. Here is what the baker sees over two and a half weeks.
+!table One page, checked four times (an invented page, real messages)
+= Day|What it says|What it means
+= 1|URL is unknown to Google|Nobody has walked past yet. Submit a sitemap, add a link.
+= 4|Discovered - currently not indexed|Google knows the address and has not read the page.
+= 10|Crawled - currently not indexed|Google has read it, and has not kept it.
+= 17|URL is on Google|It can now appear in results.
+Look at the difference between day 4 and day 10. They sound like the same bad news. They are opposites.
+Discovered is a queue. Nobody has judged anything, and the cure is mostly patience. Crawled is a verdict, or at least a shrug. The page was opened, looked at and put back on the shelf.
+One warning about that screen. It shows Google's stored copy, not your page as it is this minute.[4] If you repaired something an hour ago, run the live test instead, or you will spend the afternoon repairing it again.
+## Day 10: read, and put back
+This is where people start pressing buttons.
+There is one to press. You can ask for indexing from the same screen. But Google is frank about it: there is a quota, asking twice for the same page does not make it any faster, and asking promises nothing. Crawling can take from a few days to a few weeks.[7]
+Nor can you pay your way in. Google does not take money to visit a site more often, and says that anyone who tells you otherwise is wrong.[6] IndexCheckr also looked at pages sent through services that offer to get them indexed. Of those, 29 percent got in.[2]
+So the baker looks at the page as a stranger would. It has a heading, one photograph and forty words, ending in "contact us for details". Nothing blocks it. There is just very little there to keep.
+What changes is dull, and all of it is within reach:
+* The page now says what a cake costs, how many people it feeds and how far ahead to order.
+* The homepage links to it. So does the page about birthday cakes.
+* The link says "wedding cakes" and not "click here", because Google uses links both to find pages and to work out what they are about.[9]
+A week later it is in. Was it the prices, the links or simply the calendar? Honestly, nobody outside Google can tell you, and you should be wary of anyone who claims to. But two of those three were worth doing even if Google did not exist.
+## The two locks that jam each other
+Our baker had a quiet problem. The loud ones are usually an accident, and there is one so neat that it deserves a drawing.
+There are two ways to turn Google away. One is robots.txt, a file that says do not come in. The other is a noindex tag on the page itself, which says you may come in, but do not list this. Careful people use both. That is the mistake.
 !facts
-= noindex|You told Google to leave|Fine for a thank-you page. Less fine for the one you launched on Tuesday.
-= Duplicate|Google picked another address|Find out which. Your clicks will be counted there.
-= Crawled, not indexed|Read, and not kept|Nothing is broken. Make the page worth keeping, and link to it from pages that are.
-= Page with redirect|It points elsewhere|Expected after a move. Check that it points where you meant.
+= robots.txt|Do not come in|Google cannot read the page. It can still list the bare address if other sites link to it.
+= noindex|Do not list this|Google must be able to read the page to find this message.
+= Both|Nobody reads the note|The door is locked, so the tag behind it is never seen, and the page can still turn up.
+Google says so itself: for noindex to work, the page must not be blocked.[8] To keep something out of the results, unlock the door and leave the note.
+The reverse happens too. A noindex tag left over from testing goes live with the new site and does its job perfectly. That is the problem with it. And once you remove it, Google has to come back and see that it is gone, which for a page it rarely visits can take months unless you ask.[8]
+## But do you want every page in?
+No, and this is where the other sort of worry begins. Open the page indexing report on any site of a certain age and there is a grey number, often a big one, of pages left out. It looks like a leak.
+Mostly it is housekeeping. Google says not to expect every address to be indexed, and that copies are supposed to stay out while the main version goes in.[3] Thank-you pages, old redirects and the fourth way of sorting your shop by price are not missing from the results. They were never invited.
+The number to care about is not how many are out. It is whether a page you care about is among them. Our baker has a list of six: the homepage, three kinds of cake, the prices and the directions. Everything else can take its chances.
 !stat 1,000|The most examples the report lists for one reason. On a big site, a page can have the problem and not be on the list.[3]
 ## Getting in is not staying in
-One more number from that study. Of 310,705 pages, 21 percent were later dropped from the index.[2] Again, one tool's customers. But it is a good argument for looking twice.
-Releases are when it tends to happen. A template changes and a good page picks up a bad tag. So after each one, take five minutes:
-+ Inspect the homepage and one page from each template.
-+ Look for a reason in the report that was not there last week.
-+ Compare submitted and indexed pages for your sitemap.[5]
-+ After a repair, press **Validate fix** so Google looks again.
-Then wait, on purpose this time. New content can take a few days to show in the report.[3] A few quiet days are normal. A quiet month is a message.
+There is one last surprise. IndexCheckr followed 310,705 indexed pages, and 21 percent were later dropped.[2] Again, one tool's customers. But it is a good argument for looking twice.
+It tends to happen after a release. A template changes, a good page picks up a bad tag, and nothing looks wrong, because the page is still there when you visit. You are not the one who has been told to leave.
+So this week, write your own list of six. Then, now and after every release, take five minutes:
++ Inspect the homepage and one page of each kind.
++ Look in the report for a reason that was not there last time.
++ Check that your sitemap was read, and how many pages Google found in it.[5]
++ If you repair something, press **Validate fix** so Google looks again.
+Then wait, on purpose this time. New pages can take a few days to show up in the report.[3]
+A few quiet days are normal. A quiet month is a message, and now you know where to read it.
 
 @prioritize-core-web-vitals-fixes
 cat: Speed
@@ -300,7 +431,7 @@ It looks like decoration, like the "Mr" on an envelope. To DNS it is a separate 
 > To you it is one website. To DNS it is two names that happen to agree.
 This is why one of them can be broken while the other works. If your site opens at example.com and shows an error at www.example.com, nothing mysterious has happened. One of the two names has no answer, or an old one.
 The alias rule also has a famous side effect. The bare domain always has other rows, for a start the ones that say who runs it. So by the book it cannot be an alias. A guide to common DNS errors from the 1990s already complains about people trying.[8] Some providers have found a way around it: Cloudflare lets you type one there, and hands visitors the address instead.[6] Handy, and their own invention.
-!photo mailboxes|A row of mailboxes on posts beside a snowy road, one with a name painted on it|Mailboxes on a rural road, Montgomery County, Maryland, January 1940. One road, one name per box, and the right letter in each.|Arthur Rothstein|https://www.loc.gov/item/2017779506/
+!photo roadside|A row of mailboxes on posts beside a snowy road, one with a name painted on it|Mailboxes on a rural road, Montgomery County, Maryland, January 1940. One road, one name per box, and the right letter in each.|Arthur Rothstein|https://www.loc.gov/item/2017779506/
 ## A, and then A three more times
 An A record holds a 32-bit address, the familiar four numbers with dots.[1] An AAAA record holds a 128-bit one.[3] Four times the bits, four times the letter A. Somebody enjoyed that.
 The new format exists because the old one runs out of numbers. Is anyone using it? Yes, and as of this year it is a tie. On 28 March 2026, half of the traffic reaching Google came over the new format for the first time: 50.1 percent.[7] It took 18 years, and it depends a great deal on where you live.
@@ -446,54 +577,112 @@ And if you must search for yourself, go ahead. Everybody does. Just do not send 
 cat: Data
 pub: 2026-10-08
 h1: Google hides the words behind almost half your clicks
-stand: Add up your search terms and you will always come up short. A study of 22 billion clicks shows how much is missing. Google says why.
+stand: Add up your search terms and you will always come up short. The reason has less to do with Google than with a widow in Georgia, and a file that should never have been published.
 tile: 47%|Of search traffic came from hidden searches, across 887,534 properties
 photo: mail|Three postal workers seen from behind, sorting letters|Sorting letters at the main post office, Washington, D.C., 1938. They count the mail. They do not read it.|Arthur Rothstein|https://www.loc.gov/item/2017764849/
-short: The chart counts everything. The table leaves out rare searches, to protect the people who typed them, and stops at 1,000 rows.[2][3] Use the chart for totals and the table for ideas, and never add up the table.
+short: The chart counts everything. The table leaves out rare searches, to protect the people who typed them, and stops at 1,000 rows.[2][3] Use the chart for totals and the table for ideas. Never add up the table.
 rel: why-search-console-and-analytics-disagree,why-average-position-is-not-your-rank,improve-search-click-through-rate
 app: The app takes totals from the property and searches from the list, so the two are never added together by mistake.
 src: Ahrefs: anonymized queries study|https://ahrefs.com/blog/gsc-anonymized-queries/
 src: Google: troubleshooting data discrepancies|https://support.google.com/webmasters/answer/17010575
 src: Google: dimensions and data groupings|https://support.google.com/webmasters/answer/17011259
+src: Wikipedia: the AOL search log release|https://en.wikipedia.org/wiki/AOL_search_log_release
+src: Google: a deep dive into performance data filtering and limits|https://developers.google.com/search/blog/2022/10/performance-data-deep-dive
+src: Google: quality improvements for Search|https://blog.google/products/search/our-latest-quality-improvements-search/
+src: Google: bulk data export tables|https://support.google.com/webmasters/answer/12917991
 ---
-Try it. Export your searches, select the clicks column and read the sum. Then look at the chart. The spreadsheet is smaller. You check the dates. Still smaller.
-It is not a bug, and it is not a small leak either. The SEO company Ahrefs added up 22 billion clicks from 887,534 Search Console properties in April 2025. Hidden searches made up 46.77 percent of the traffic.[1]
+On 4 August 2006, researchers at AOL put a file on the internet as a gift to science. It held twenty million searches from more than 650,000 people, collected over three months. There were no names in it. Everybody was a number.[4]
+It took The New York Times a few days to find number 4417749. The searches gave the person away, one ordinary question at a time. She was a 62-year-old widow in a small town in Georgia, and she was not hiding from anyone. She had simply looked things up.[4]
+AOL pulled the file within days. Its chief technology officer left the same month. By then the copies were everywhere, and they still are.[4]
+Keep her in mind the next time your search report does not add up. She is the reason it should not.
+## The spreadsheet that always comes up short
+Try it. Export your searches, select the clicks column, and read the sum at the bottom. Now look at the chart. The spreadsheet is smaller. You check the dates. Still smaller. You check them again, more slowly, as if that helped.
+It is not a bug. It is not a small leak, either.
+The SEO company Ahrefs added up 22 billion clicks from 887,534 Search Console properties in April 2025. Hidden searches made up 46.77 percent of the traffic.[1]
 !bars Where the clicks came from|Ahrefs, 887,534 properties, 22 billion clicks, April 2025.
 = Searches Google shows you|53.2|53.2%
 = Searches Google hides|46.8|46.8%|hi
-For most sites in the study, the hidden share was somewhere between 45 and 80 percent.[1] So if yours is missing more than half its words, you have not done anything wrong. You are normal.
-## Who is being protected?
-The people searching. If only a handful ever typed something, the words alone could point to one of them. Think of what people ask Google at two in the morning, with their own name in it.
-So Google leaves rare searches out of the table. It calls them anonymized queries, and it still counts them on the chart.[3] You are told that somebody came. You are not told what they asked.
-> The gap is not lost traffic. It is somebody's privacy.
-## And then the list just stops
-There is a second cut. The table shows 1,000 rows and no more.[2] A small site may never notice. A large one can have most of its searches below the line, each worth a click or two. Exporting does not bring them back.
-!table Which clicks end up where
-= What|On the chart|In the table
-= Common searches|Yes|Yes
-= Very rare searches|Yes|No
-= Anything past row 1,000|Yes|No
-Even below that limit, Google keeps the most important rows rather than all of them. The fullest list it offers is the bulk data export.[3]
+That is the average, and averages are polite. When Ahrefs looked at sites one by one, the most common share of hidden traffic fell somewhere between 45 and 80 percent.[1] So if more than half your words are missing, you have not broken anything. You are normal.
+## How rare is rare?
+You might picture a hidden search as something exotic. A full name. A medical worry at two in the morning. A question nobody has ever asked before.
+Some are. But Google's line sits higher than most people expect. A search is hidden unless more than a few dozen people have typed it over two to three months.[5] A few dozen. Not one lonely widow: a full bus.
+!stat A few dozen|People must have typed the same search, over two to three months, before Google will show you the words.[5]
+Now think about how people really search. They misspell. They add their town. They ask in whole sentences. In its own account of the job, Google has said that 15 percent of the searches it sees every day are new.[6] A search nobody has typed before has not been typed by a few dozen people.
+That is how small, private oddities grow into half of everything. Each one is a click or two. There are just so many of them.
+> The gap is not lost traffic. It is a crowd of people who each asked it their own way.
+!photo readers|Three people in a library reading room, two of them hidden behind newspapers|The newspaper reading room of the public library, Omaha, Nebraska, November 1938. You can count the readers. You cannot see what they are reading.|John Vachon|https://www.loc.gov/item/2017762724/
+## Follow one website all the way down
+Percentages are easy to nod at and hard to feel. So here is a shop that sells houseplants. The shop is invented, and so are its numbers. The arithmetic is exactly what you will meet in your own report.
+Last month the chart said 2,000 clicks. The owner exported the table and got 340 searches. Together they had 1,130 clicks.
+!table The plant shop's month (invented numbers)
+= Where you look|Clicks
+= The chart, nothing filtered|2,000
+= Every search in the table, added up|1,130
+= Missing|870
+Nothing was cut off at the bottom, because 340 rows is well under the limit. So those 870 clicks came from searches too rare to print. That is 43.5 percent. On the low side of normal.
+Now the owner wants to know how the monstera pages are doing, and types "monstera" into the search filter. The chart falls from 2,000 to 240.
+This is the moment people write worried emails.
 ## The trap that catches careful people
-Now filter the report to searches containing one word. The line on the chart drops at once. Panic?
-No. The moment you filter by search, the hidden ones vanish from the chart as well.[3] Nothing happened to your traffic. You asked for a shorter list.
-It gets better. Count the searches that contain "shoes", then the ones that do not, and add the two together. You will not get back to the whole. Google says so itself: the hidden rows are missing from both halves.[2]
-!stat Half + half|Is not one, once a filter is on. Do not put that sum in a report.
-## So which number do you use?
+Nothing happened to the shop. The moment you filter by search, the hidden searches leave the chart as well.[3] Google cannot tell you whether a hidden search contained the word "monstera", because telling you would be a clue to what it said. So it takes them all out.
+The owner is careful, and decides to check. Searches that contain "monstera": 240. Searches that do not: 890. That makes 1,130.
+Not 2,000. The same 870 clicks are missing from both halves, because they were never allowed into either one. Google says plainly that the two will not add up to the whole.[2]
+!stat Half + half|Is not one, once a search filter is on. Do not put that sum in a report.
+If you remember one thing from this page, let it be that. A great many "drops" in traffic are somebody adding a filter and forgetting what it does.
+## And then the list just stops
+The plant shop is small. On a large site there is a second cut, and it has nothing to do with privacy.
+The table shows 1,000 rows and no more, and the export button gives you the same 1,000.[2][5] A big shop can have most of its searches below that line. Common ones, too, with nothing secret about them.
+There are ways to dig deeper. Each has a floor of its own.
+!table How far down you can see
+= Where|What you get
+= The table and its export|1,000 rows
+= The Search Analytics API|Up to 50,000 rows a day, for each site and type of search[5]
+= Bulk data export|The fullest list Google offers. Hidden searches come as rows with the words left blank[3][7]
+Look at that last line again. Even in the fullest export, meant for people with a data warehouse and a free afternoon, the rare searches arrive as numbers with an empty space where the words should be. You can count them. You still cannot read them.
+## Is Google hiding too much?
+A fair question, and not everybody is satisfied with the answer.
+Ahrefs, whose study this is, argues that the definition is far too broad.[1] There is something to that. If thirty strangers all search for the same type of plant pot, it is hard to see which of them has been exposed. And the cost is real. The rare searches are often the most useful ones: long, exact, typed by somebody who knows what they want.
+The case for the other side is short. She was number 4417749.
+The people at AOL also thought that removing the names was enough. No single search gave her away. The pile did. Google cannot know which harmless phrase is the last piece of someone's puzzle, so it draws the line early and lets you grumble.
+You are allowed to think the line is in the wrong place. You just cannot argue your way past it. What you can do is stop losing information you were never missing.
+## The part you can still see
+Here is what most people miss. Google hides the words. It does not hide where the people went.
+Back to the plant shop. Its guide to watering is not doing much, according to the table: 60 clicks from a handful of searches. The owner is thinking of deleting it.
+First, open the **Pages** tab and click the guide. That is a filter on the page, not on the search, so the hidden clicks stay in the chart.[3] It says 310.
+!facts
+= 60|Clicks with words|What the search list shows for the watering guide. It looks like a page nobody needs.
+= 310|Clicks in total|What the chart shows for the same page. Four in five came from searches too rare to list. (Invented, like the shop.)
+Those 250 people did not all want the same thing. They each had a drooping plant and their own way of describing it. A page like that is not failing. It is quietly answering hundreds of slightly different questions, which is the best thing a guide can do.
+Delete it on the strength of the search list, and you throw out one of the best pages in the shop.
+> You cannot read the question. You can see which door they knocked on.
+One small print note. Google counts a little differently once you filter by page, and the totals can shift, usually upwards.[2] So treat the gap as a good estimate, not as bookkeeping.
+## What people get wrong
+* **"We lost 40 percent of our clicks."** You added a search filter. Take it off and look again.
+* **"This page has no searches, so nobody wants it."** Look at the page's own chart before you decide.
+* **"Our tool shows every keyword."** Not from Google, it does not. Other tools estimate, and some do it well. But an estimate should be introduced as one.
+* **"The missing part is spam."** It may be some of your best visitors. Long, exact questions are rare almost by definition.
+## Four questions, four places to look
 * **How many clicks did we get?** The chart, with no search filter on.
 * **What are people looking for?** The table, from the top. It is a very good sample of what matters most.
 * **How is this page doing?** Filter by page, not by search.
 * **Why do the numbers not match?** Send them this page.
-And when somebody offers you a complete list of every search that brought you traffic, ask them where they got it. Google does not have one to give.
+## Do this once, this week
+It takes ten minutes, and you will never argue about this gap again.
++ Open **Performance**, choose the last 28 days, and make sure no filter is on. Write down the clicks from the chart.
++ Export the **Queries** tab and add up its clicks.
++ Subtract. Divide by the number from the chart. That is your hidden share.
++ Open your five most visited pages, one at a time, and do the same for each.
++ Find the page with the largest gap. Read it, and ask whether it answers the vague, badly spelled, very human version of its question.
+Write your share down somewhere. If it is about the same next quarter, nothing is wrong. If it has grown, people are asking you things in more ways than before, and that is seldom bad news.
+And when somebody offers you a complete list of every search that brought you traffic, ask them politely where they got it. Google does not have one to give. It learned from somebody else's mistake.
 
 @why-search-console-and-analytics-disagree
 cat: Data
 pub: 2026-10-08
 h1: Why do two Google tools count two different yesterdays?
-stand: Search Console says one thing and Analytics another, for the same site on the same day. Here are six reasons, starting with the one that is probably yours.
+stand: Search Console says one thing and Analytics another, for the same site on the same day. Follow one invented bakery through the gap, and you will never lose a meeting to it again.
 tile: 58%|Of visitors blocked Google Analytics in one test, on a very technical audience
 photo: clock|A repairman with an eyeglass working on a small clock|Staff Sergeant C. A. Jones repairs an aircraft clock, Robins Field, Georgia, July 1943.|Jack Delano|https://www.loc.gov/item/2017859823/
-short: They count different things. Search Console counts clicks on a result, inside Google. Analytics counts visits, if its script is allowed to run.[1] Add a delay of two to three days, a clock set to Pacific Time and some hidden data, and a match would be a coincidence.
+short: They count different things. Search Console counts clicks on a result, inside Google. Analytics counts visits, if its script is allowed to run.[1] They also keep different clocks. A match would be a coincidence, so watch whether the gap stays steady.
 rel: why-query-totals-dont-add-up,why-average-position-is-not-your-rank,why-the-canonical-url-gets-the-click
 app: Connect Google Analytics in the app and its visitors appear under the search clicks, as two separate figures. They are never blended into one.
 src: Google: troubleshooting data discrepancies|https://support.google.com/webmasters/answer/17010575
@@ -501,30 +690,73 @@ src: Google: about the data|https://support.google.com/webmasters/answer/1701136
 src: Google: dimensions and data groupings|https://support.google.com/webmasters/answer/17011259
 src: Google: what are impressions, position and clicks?|https://support.google.com/webmasters/answer/7042828
 src: Plausible: how many people block Google Analytics|https://plausible.io/blog/google-analytics-adblockers-missing-data
+src: Wikipedia: standard time in the United States|https://en.wikipedia.org/wiki/Standard_time_in_the_United_States
+src: Google Analytics: about sessions|https://support.google.com/analytics/answer/9191807
+src: Google Analytics: behavioral modeling for consent mode|https://support.google.com/analytics/answer/11161109
+src: Google Analytics: set up a property and its time zone|https://support.google.com/analytics/answer/9304153
+src: Google Analytics: data thresholds|https://support.google.com/analytics/answer/9383630
 ---
-Somebody in a meeting has both tabs open. One says 1,240. The other says 1,105. And now the meeting is about that.
-The numbers are invented. The meeting is not. Before anybody reinstalls a tag, look at where the two tools are standing.
+Until 1883, most American towns kept their own time. Noon was whatever the best clock in the place said it was: the one on the church steeple, perhaps, or the one in the jeweler's window. The next town along had a steeple too, and a different noon.[6]
+Nobody was wrong. It only became a problem when the railways arrived and people tried to compare. At noon on 18 November 1883 the railways gave up on steeples and moved to standard time, and most cities went along.[6]
+Search Console and Google Analytics have not reached 1883 yet.
+They come from the same company. They look at the same website. They each keep their own clock and their own idea of what they are counting. Then somebody opens both of them in a meeting.
+!photo watches|A watch repairer beside a wall hung with dozens of pocket watches|A jeweler and watch repairer in San Augustine, Texas, April 1939. Plenty of clocks, and no guarantee that any two agree.|Russell Lee|https://www.loc.gov/item/2017782956/
+## A bakery in Berlin has a problem
+Let us give the meeting something to argue about. A bakery in Berlin takes orders on its website. One Tuesday, Search Console shows 1,240 clicks. Analytics shows 1,105 visits from Google search.
+The bakery is invented and so are its numbers. The missing 135 are the kind you will find in your own reports.
+Someone says the tag is broken. Someone else says it was always broken. Before anybody reinstalls anything, look at where the two tools are standing.
 !facts
 = Search Console|Stands at the door|It counts the click on your result, before your page has even loaded.
 = Analytics|Stands inside|It counts a visit, once its script has run in the visitor's browser.
-Between the door and the room, people go missing. Here is where.
-## 1. The script never ran
-Google says it plainly: Analytics only tracks people whose browser runs JavaScript.[1] And plenty of browsers are told not to run that particular script.
-How many? Plausible, which sells a rival to Google Analytics, compared the two on one site in 2021. Google's script missed 58 percent of visitors.[5]
-!stat 58%|Of visitors blocked Google Analytics. They came from Hacker News and Reddit, so expect far fewer on a bakery's website.[5]
-Read that with both eyebrows up: a competitor, one site, very technical readers. But the direction is right. The more technical your audience, the more Analytics misses.
-## 2. The clock is in California
-Except in the 24-hour view, each day in the report runs on Pacific Time.[1][3] If you work in Berlin, your Tuesday usually starts nine hours before Google's does.
-Over a month, nobody notices. Over one day, during a sale, it can move a whole morning into another column.
-## 3. Yesterday is not finished
-Search Console usually takes two to three days to collect a day.[1] The dotted line at the end of the chart marks figures that can still change.[2] Compare yesterday with yesterday and you are holding a book against a draft.
+Between the door and the room, people go missing. We can follow them.
+## The visitors who never signed the guest book
+Start with the biggest group. Analytics only sees people whose browser runs its JavaScript.[1] Plenty of browsers are told not to.
+How many depends on who your readers are. Plausible, which sells a rival to Google Analytics, compared the two on one site in 2021 after a rush of visitors from Hacker News and Reddit. Google's script missed 58 percent of them.[5]
+!stat 58%|Of those visitors blocked Google Analytics. An extreme crowd, measured by a competitor, so read it as a ceiling and not a forecast.[5]
+The same company had looked at gentler places before. On food and lifestyle sites, fewer than one visitor in ten blocked it. On technology sites, more than one in four did.[5]
+Then there is the banner. A visitor who says no to analytics cookies leaves a hole in the data. Google says so, and offers to fill it with an estimate, based on how similar visitors who said yes behaved.[8] It is a sensible idea. It also means that part of a precise-looking number may be an educated guess.
+For our bakery, call it 150 people who clicked, arrived, bought a loaf perhaps, and were never written down.
+## Gone before the kettle boiled
+Next, the impatient. They tap the result, the page hangs, and they leave before the script has loaded. Search Console counted them at the door. Analytics never met them.
+Thirty of those. Unlike the last group, this one is partly your fault. If the gap is much wider on phones than on computers, your page may simply be slow to open.
+## One hungry person, two clicks
+The third group is a matter of definition.
+Somebody searches for rye bread, taps the bakery's product page, goes back to Google, and taps the bakery's opening hours. Two different links, so Search Console counts two clicks.[4] For Analytics it can all be one visit, because a visit only ends after 30 minutes without activity.[7]
+Do it the other way round, tapping the same result twice, and Search Console counts it once.[4] Neither tool is mistaken. They were never counting the same event.
+Twenty clicks disappear that way.
+> A click is a knock on the door. A visit is an evening. You can knock twice in one evening.
+## The clock on the wall is in California
+Now the strangest one, because it does not lose anybody. It moves them.
+In Search Console, a day runs on Pacific Time, unless you are looking at the 24-hour view.[3] Analytics uses the time zone you picked when you set it up.[9] For Berlin, those are usually nine hours apart.
+So Google's Tuesday starts when the bakery has been open for hours. The people who looked for breakfast at seven that morning are filed under Monday. In exchange, the report picks up the early risers from Wednesday.
+!table Where Tuesday's early customers end up
+= A search at|Analytics, set to Berlin|Search Console
+= Tuesday, 7 in the morning|Tuesday|Monday
+= Tuesday, noon|Tuesday|Tuesday
+= Wednesday, 7 in the morning|Wednesday|Tuesday
+On most days the swap is roughly even. This Tuesday was a holiday morning with a queue out of the door, so Analytics gained 65 more than it lost.
+Over a month this disappears. Over a single day, in a bakery, it can move the whole of breakfast.
+## Closing the books
+Put the four together.
+!table From one number to the other (invented)
+= What happened|Count
+= Clicks in Search Console|1,240
+= Blocked the script, or said no|-150
+= Left before the page loaded|-30
+= Second click in the same visit|-20
+= Swapped between days by the clock|+65
+= Visits in Analytics|1,105
+There is the gap, to the last crumb. Nothing is broken. Nobody has to reinstall a tag.
+In real life you will never get to draw this table. You cannot count the people who refused to be counted. That is the whole point: the pieces are real, they are always there, and they will not hold still for you.
+## And yesterday is not even finished
+One more reason, and it causes more arguments than all the rest.
+Search Console usually takes two to three days to collect a day.[1] The newest figures are preliminary, and the chart draws them as a dotted line.[2] Compare yesterday with yesterday, and you are holding a printed book against a first draft.
 > The most argued-about number in the report is usually the least finished one.
-## 4. Some searches are left out
-To protect people's privacy, searches made only a handful of times are omitted from the lists.[1] If you add up search terms instead of reading the chart, you start short.
-## 5. Copies are removed
-Google also cleans up its data, for example by removing duplicates, and says that this can make it differ from other tools.[1]
-## 6. They do not agree on what a click is
-Click a result, go back, click the same one again. Search Console calls that one click.[4] Analytics follows its own rules about sessions. Neither is mistaken. They were never counting the same event.
+Google also tidies up as it goes, for example by removing duplicates.[1] Analytics does some rounding of its own. Its session figures are estimates by design,[7] and if a report covers very few people it may hold rows back, so that nobody can be picked out.[10]
+Two careful accountants. Two sets of house rules.
+## So why keep both?
+It is tempting to pick a winner. If they never agree, surely one of them is worse?
+That would be like asking whether the front door or the living room is the better part of the house. One tells you how people found the place. The other tells you what they did in it.
 !table Which one should you quote?
 = The question|Ask
 = How often did we show up in Google?|Search Console
@@ -532,15 +764,35 @@ Click a result, go back, click the same one again. Search Console calls that one
 = What did they do on the site?|Analytics
 = Did they buy anything?|Analytics
 = Is our tag broken?|Both, side by side, over weeks
-## How to end the meeting
-Stop looking for a match. Look at the gap instead. If Analytics is usually a tenth lower, then a tenth lower is healthy, and nobody has to do anything.
-Compare weeks, not days, and leave out the last three. On the day a steady gap suddenly doubles, go and check the tag. That is a real problem, and now you will be the one who spotted it.
+There is a better objection. If a gap is always normal, how would you ever notice a real fault?
+Because a normal gap is boring. The same people block scripts every week. The same share says no to cookies. The clock is nine hours off on every single day of the year, apart from a few odd weeks when the clocks change. The gap has reasons, and reasons do not change overnight.
+Faults do. Somebody ships a new template and forgets the tag. Somebody replaces the cookie banner. Then the gap does not drift. It jumps.
+!bars Visits for every 100 clicks, week by week|Invented, to show the shape of a real fault.
+= Week 1|89|89
+= Week 2|88|88
+= Week 3|90|90
+= Week 4|61|61|hi
+Weeks one to three are the weather. Week four is a phone call.
+## What people get wrong
+* **Comparing all of Analytics with Search Console.** Analytics counts visitors from everywhere. Look only at organic traffic from Google, or you are comparing a bakery with a street.
+* **Comparing different websites by accident.** If one tool covers only the www address and the other covers everything, no clock on earth will fix it. Check that both are looking at the same pages.
+* **Adding up search terms.** Rare searches are left out to protect people's privacy, so that sum is short before you begin.[1] Use the chart.
+* **Fixing the gap.** The gap is not the fault. The change is.
+## Do this once, this week
+Take four full weeks, and leave out the last three days.
++ Write down the Google clicks for each week from **Performance** in Search Console.
++ Write down the visits from Google's organic search for the same weeks in Analytics.
++ Divide visits by clicks. You will get four numbers that look alike.
++ Put them somewhere the whole team can see. That is your normal.
++ Look again on the first of every month, and after every release.
+The next time somebody opens both tabs in a meeting and says the numbers do not match, you can say: they never have. They are eleven percent apart, as they are every week. And on the day it is suddenly thirty-nine, you will be the first to know.
+The railways needed one clock, because people had trains to catch. You do not need your two tools to agree. You only need to know how far apart they usually stand.
 
 @why-the-canonical-url-gets-the-click
 cat: Indexing
 pub: 2026-10-08
 h1: Google says 60% of the web is copies. Which copy gets your click?
-stand: You improved one page and the traffic moved on another. Google counts a click for the address it thinks is the original, whichever one was tapped.
+stand: You improved one page and the traffic moved on another. Google counts a click for the address it thinks is the original, whichever one was tapped. Here is how it decides, and how to find out in a minute.
 tile: 60%|Of the internet is duplicate, according to a slide Google showed in 2022
 photo: houses|Five identical wooden houses in a row|A row of identical houses in Cincinnati, Ohio, December 1935. The mail still has to go to one of them.|Carl Mydans|https://www.loc.gov/item/2017759064/
 short: Clicks on a copy are counted for the main address, the canonical.[3] Run URL Inspection on the quiet page and see which canonical Google selected. That is the row to read. A redirect after the click does not move the credit.[4]
@@ -551,34 +803,95 @@ src: Ahrefs: about 40 canonicalization signals|https://ahrefs.com/blog/canonical
 src: Google: dimensions and data groupings|https://support.google.com/webmasters/answer/17011259
 src: Google: what are impressions, position and clicks?|https://support.google.com/webmasters/answer/7042828
 src: Google: URL Inspection tool|https://support.google.com/webmasters/answer/9012289
+src: Google: what is canonicalization|https://developers.google.com/search/docs/crawling-indexing/canonicalization
+src: Google: how to specify a canonical URL|https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls
+src: Google: fix canonicalization issues|https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting
+src: Google: demystifying the duplicate content penalty|https://developers.google.com/search/blog/2008/09/demystifying-duplicate-content-penalty
 ---
-You spend a morning improving a page. A week later its row in Search Console has not moved an inch, while an old version, the one you thought you had retired, is having its best week in months.
-The work was not wasted. It was filed under a different name.
-## Google has a copy problem
-At an event in Singapore in 2022, Gary Illyes of Google showed a slide that said about 60 percent of the internet is duplicate.[1] Not stolen, mostly. Just repeated: the same page with www and without, with a slash and without, for phones and for desktops, with a tracking code on the end.
-Your site does it too. You wrote one page. Google may have met it five times.
+You spend a morning improving a page. New title, better pictures, a paragraph you are quietly proud of. A week later its row in Search Console has not moved an inch.
+Meanwhile an old version of the same page, the one you thought you had retired two years ago, is having its best week in months.
+It is an odd feeling, being beaten by your own ghost.
+The work was not wasted. It was filed under a different name. To see why, you have to know about a decision Google made about your page without telling you.
+## You wrote it once. Google met it five times
+At an event in Singapore in 2022, Gary Illyes of Google showed a slide that said about 60 percent of the internet is duplicate.[1] Not stolen, mostly. Just repeated.
 !stat 60%|Of the internet is duplicate, by Google's own estimate on a conference slide. It did not publish how it counted.[1]
-So for every set of copies, Google picks one address to stand for all of them: the canonical. It weighs around 40 different signals to choose, according to Allan Scott of Google.[2] Your canonical tag is one of them. One. It is a suggestion, not an order.
-## Where the click goes
-Once Google has chosen, that address gets the credit. If somebody clicks a copy, the click still counts for the canonical.[3]
+Your site does it too. Take a small shop that sells one very good green kettle. The shop is invented. Its problem is not.
+There is one kettle, and one page about it. These all open that page:
+!table One kettle, five addresses (invented)
+= Address|Where it came from
+= https://www.example.com/kettle|The one you meant
+= http://www.example.com/kettle|From before the site was secure
+= https://example.com/kettle|Somebody left out the www
+= https://www.example.com/kettle?from=newsletter|A tracking code in an email
+= https://m.example.com/kettle|The old mobile site
+You see one page. A machine that goes by addresses sees five. Google's list of usual suspects is much the same: secure and insecure versions, phone and desktop versions, sorted and filtered lists, and the demo copy of the site that somebody forgot to lock.[6]
+Nobody wants five identical kettles in the results. So Google puts the copies in one group and picks a single address to stand for all of them. That address is the **canonical**.
+!photo mailboxes|A man standing behind a row of near-identical rural mailboxes|Karl Axel Westerberg looks for his mail at Cass Lake, near Pontiac, Michigan, September 1942. The boxes look alike. The mail still has to know which one is his.|Arthur Rothstein|https://www.loc.gov/item/2017835907/
+## The winner takes the credit
+Here is the rule that explains your ghost. When somebody clicks a copy, the click counts for the canonical, not for the address they tapped.[3] Views and positions follow it too.[4]
+Suppose our kettle gets 400 clicks a month, over all five addresses. You do not get five rows with 80 each. As a rule you get one row with 400, and four that look dead.
 !table One tap, three addresses
 = What happened|Address
-= Someone taps this in the results|m.example.com/guides/page
-= Google counts the click here|www.example.com/guides/page
-= Your redirect may then open|www.example.com/new-guide
-That explains the ghost in your report. The quiet row may be the address people tap. The busy one gets the applause. You can polish the title on the quiet one for a week and never touch the page that is being counted.
+= Someone taps this in the results|m.example.com/kettle
+= Google counts the click here|www.example.com/kettle
+= Your redirect may then open|www.example.com/new-kettle
+Now replay your week. You polished an address Google had already folded into another one. People saw the page and clicked it, and the applause went to the name on the door.
 > The report does not list the doors people used. It lists the houses.
-## Phones are not a second pile
-If you have a separate mobile address, its clicks are usually already inside the desktop row, and the same can go for some language versions.[4] Go looking for the mobile row to add it on, and you are hunting for clicks that were never missing. To see phones on their own, filter by device.
-## Your redirect arrives too late
-This is the part people argue with. You send visitors from the old address to the new one, so the clicks should follow. They do not. Google says that a redirect after someone lands has no effect on which address gets the click.[4]
+There is a kindness in this. If the credit were split five ways, you would have to add it up yourself, and you would never be sure you had found them all.
+## Who chose that one?
+Google did. You were consulted, in a manner of speaking.
+It weighs about 40 different signals, according to Allan Scott of Google.[2] You control a few of them, and Google has said how much each of those counts.[7]
 !facts
-= Before the click|Google decides|Which address appears, and which one is credited.
-= After the click|You decide|Where the visitor ends up. The counting is already over.
-Fix a redirect because people land in the wrong place. Do not fix it to move last month's numbers. They are staying where they are.
+= Strong|A redirect|You send everyone from the old address to the new one. Hard to misread.
+= Strong|A canonical tag|A line in the page that says which address you prefer.
+= Weak|Your sitemap|Being on the list helps a little. It will not win an argument by itself.
+Notice what is missing from that list: an order. Google calls your preference a hint, not a rule.[6] If your tag points one way and everything else on the site points another, it may well believe everything else.
+It is a bit like telling the post office which mailbox is yours, while your name is painted on three of them.
+## The redirect that arrives too late
+This is the part people argue with, because two true things sound like a contradiction.
+You send visitors from the old address to the new one, so the clicks should follow. They do not. Google says that a redirect after somebody lands has no effect on which address gets the click.[4]
+And yet a redirect is one of the strongest signals you can send.
+Both are true. They work at different times.
+!facts
+= Today|The redirect moves people|Whoever taps the old result ends up on the new page. The click is already credited to the canonical.
+= Later|The redirect moves the choice|Google crawls again, sees the redirect, and may pick the new address. From then on, that is where new clicks are counted.
+So a redirect is worth doing. Just do not expect it to tidy up last month's report. Those numbers are staying where they are.
+## Phones are not a second pile
+If you still have a separate mobile address, its clicks are usually already inside the desktop row. The same can go for some language versions.[4]
+Go looking for the mobile row so that you can add it on, and you are hunting for clicks that were never missing. Worse, if you find a few and add them, you may count the same people twice.
+To see phones on their own, filter by device. That is what it is for.
+And do not be thrown if a search on your phone shows the mobile address. Google often shows the version that suits the device, even when another one is the canonical.[5][6] What you see in the results and what gets the credit are two separate questions.
+## Should you even care?
+There is a good case for doing nothing.
+Google says most sites will do fine without ever stating a preference, because it will work out the best version by itself.[7] Some duplication is normal, and it does not break its spam rules.[6] The dreaded "duplicate content penalty" is a myth that Google was already trying to bury in 2008.[9]
+So if the canonical is the page you would have picked, close the tab and enjoy your afternoon.
+It starts to matter in three situations. When Google picks a page you do not want people to land on. When you are about to judge a page, or delete it, by its row in the report. And when the canonical belongs to somebody else.
+That last one is rarer, and nastier. If the address Google chose sits on a site you do not own, you will not see any of the traffic for your copy.[8] The row does not go down. It goes dark. It can happen when a partner republishes your articles, when a server is set up badly, or, now and then, when a site has been hacked.[8]
 ## Find out in one minute
-+ Run **URL Inspection** on the quiet address.[5]
-+ Find the canonical you declared, and the one Google selected.
+Back to the kettle. The row for the address you edited shows 12 clicks. You suspect a ghost.
++ Paste the quiet address into **URL Inspection**.[5]
++ Open **Page indexing**. Look for the canonical you declared, and the one Google selected.
 + If they differ, open Google's choice in the **Pages** tab. Your clicks are probably there.
-+ If they match and the row is still quiet, this is not your problem. Look at the searches, and at whether the page is indexed.
-Do it before every rewrite. It answers the question nobody thinks to ask: is this the page Google thinks I am editing?
++ If they match and the row is still quiet, this is not your problem. Look at the searches, and at whether the page is indexed at all.
+Stay on the stored result, and do not press the live test for this one. A live test cannot tell you which copy Google would choose.[5]
+For the kettle, Google selected the address without the www. That is where the other 388 clicks are. Nothing was lost. You were reading the wrong mailbox.
+## If Google chose the wrong one
+Pick one address. Then make everything you control say the same thing.
+!table Say it once, everywhere
+= Where|What it should say
+= Old addresses|Redirect to the one you want
+= The canonical tag|Point to it, on every copy and on the page itself
+= Your sitemap|List that address only
+= Your own links|Use it, in the menu and in the text
+Then wait, which is the hard part. Even after you have fixed things, Google may keep pages in the same group for up to two weeks.[8]
+Two shortcuts look clever and are not. Do not block the copies in robots.txt, because Google may still index an address it is not allowed to read. And do not put noindex on them to force the choice, because that takes the page out of Search altogether.[7]
+There is one more case. Sometimes two pages that you think are different get treated as copies. The blue kettle and the green kettle, say, with the same words and another photo. No tag will fix that. Google's advice is to make them clearly different.[8] If you cannot think of anything different to say about the blue one, perhaps Google has a point.
+## What people get wrong
+* **"The page is dead."** Its row is empty. Check the canonical before you call the time of death.
+* **"I set the tag, so it is settled."** You made a suggestion. Look at what Google selected.
+* **"Copies get you punished."** They get grouped. The cost is confusion, and it is usually yours.
+* **"Let us add up all the versions."** They are already added up. That is what the canonical is.
+## Do this once, this week
+Take the five pages you care about most. Not the five busiest: the five you would be upset to lose. Inspect each one, and write down two addresses, yours and Google's.
+If all five match, you have bought yourself a quiet year for ten minutes' work. If one does not, you have just found out why that page never seemed to respond to anything you did.
+Then make it a habit before every rewrite. It answers the question nobody thinks to ask: is this the page Google thinks I am editing?

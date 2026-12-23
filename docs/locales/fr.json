@@ -432,9 +432,9 @@
   "consent": {
     "button": "Confidentialité",
     "title": "Paramètres de confidentialité",
-    "body": "Ce site peut utiliser Google Analytics pour compter les visites et les clics vers l'App Store. C'est votre choix, modifiable ici à tout moment.",
+    "body": "Ce site peut utiliser Google Analytics et Vercel Analytics pour compter les visites et les clics vers l'App Store. C'est votre choix, modifiable ici à tout moment.",
     "analytics": "Mesure d'audience",
-    "necessary": "Vos choix de langue et de son sont enregistrés uniquement dans ce navigateur. Ils ne sont envoyés nulle part.",
+    "necessary": "Votre choix de langue est enregistré uniquement dans ce navigateur. Il n'est envoyé nulle part.",
     "allow": "Autoriser",
     "decline": "Désactiver",
     "on": "Activé",

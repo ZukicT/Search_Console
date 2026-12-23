@@ -432,9 +432,9 @@
   "consent": {
     "button": "隐私",
     "title": "隐私设置",
-    "body": "本网站可使用 Google Analytics 统计访问量和 App Store 点击量。由你决定，并可随时在此更改。",
+    "body": "本网站可使用 Google Analytics 和 Vercel Analytics 统计访问量和 App Store 点击量。由你决定，并可随时在此更改。",
     "analytics": "分析",
-    "necessary": "你的语言和声音选择仅保存在此浏览器中，不会发送到任何地方。",
+    "necessary": "你的语言选择仅保存在此浏览器中，不会发送到任何地方。",
     "allow": "允许分析",
     "decline": "关闭",
     "on": "开",

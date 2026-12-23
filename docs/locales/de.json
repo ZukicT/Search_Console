@@ -432,9 +432,9 @@
   "consent": {
     "button": "Datenschutz",
     "title": "Datenschutz-Einstellungen",
-    "body": "Diese Website kann Google Analytics nutzen, um Besuche und App-Store-Klicks zu zählen. Du entscheidest und kannst es hier jederzeit ändern.",
+    "body": "Diese Website kann Google Analytics und Vercel Analytics nutzen, um Besuche und App-Store-Klicks zu zählen. Du entscheidest und kannst es hier jederzeit ändern.",
     "analytics": "Analyse",
-    "necessary": "Deine Sprach- und Ton-Einstellungen werden nur in diesem Browser gespeichert. Sie werden nirgendwohin gesendet.",
+    "necessary": "Deine Spracheinstellung wird nur in diesem Browser gespeichert. Sie wird nirgendwohin gesendet.",
     "allow": "Analyse erlauben",
     "decline": "Ausschalten",
     "on": "An",

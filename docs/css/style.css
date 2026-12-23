@@ -3109,6 +3109,22 @@ main .feature-stack .feature-stack__item:hover {
   }
 }
 
+.privacy-control--footer {
+  position: static;
+}
+.privacy-control--footer .privacy-control__button {
+  min-height: 44px;
+  box-shadow: none;
+}
+.privacy-control--footer .privacy-card {
+  position: fixed;
+  text-align: left;
+  left: 12px;
+  right: 12px;
+  bottom: 84px;
+  width: auto;
+}
+
 @media print {
   .privacy-control {
     display: none;
@@ -3161,3 +3177,21 @@ main .feature-stack .feature-stack__item:hover {
   .release-notice-banner-text { font-size: 0.8125rem; }
   .release-notice-banner-link { display: none; }
 }
+
+/* In the footer there is room for the word, and the card keeps its own colours. */
+.privacy-control--footer .privacy-control__button {
+  width: auto;
+  padding: 0 14px;
+}
+.privacy-control--footer .privacy-control__button span:last-child {
+  display: inline;
+  position: static;
+  width: auto;
+  height: auto;
+  clip: auto;
+  clip-path: none;
+  color: inherit;
+}
+.footer .footer-bottom .privacy-control--footer span { color: inherit; }
+.privacy-control--footer .privacy-card__label { color: var(--ink); }
+.footer .footer-bottom .privacy-control--footer.is-on .privacy-card__status { color: var(--green); }

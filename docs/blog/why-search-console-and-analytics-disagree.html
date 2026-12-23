@@ -85,7 +85,7 @@
   <meta name="twitter:description" content="Search Console clicks and Analytics sessions diverge for documented reasons: privacy cuts, duplicates, a 2 to 3 day lag, Pacific Time, and JavaScript.">
   <meta name="twitter:image" content="https://www.search-console.org/og/social-card.jpg?v=5">
   <meta name="twitter:image:alt" content="Google Search Console on your iPhone. An Overview screen with clicks, a chart and four figures.">
-  <link rel="stylesheet" href="../css/style.css?v=126">
+  <link rel="stylesheet" href="../css/style.css?v=127">
   <link rel="stylesheet" href="../css/style-pages.css?v=9">
   <link rel="stylesheet" href="../css/pages.css?v=2">
   <link rel="stylesheet" href="../css/news.css?v=3">
@@ -172,64 +172,110 @@
 
 
 
+
+
 <main id="main" class="nw">
     <article class="nw-story">
       <header class="nw-head">
         <p class="nw-crumb"><a href="../blog.html">Blog</a> <span aria-hidden="true">/</span> Data</p>
         <h1>Why do two Google tools count two different yesterdays?</h1>
-        <p class="nw-stand">Search Console says one thing and Analytics another, for the same site on the same day. Here are six reasons, starting with the one that is probably yours.</p>
-        <p class="nw-byline"><span>By <a href="../about.html">Tarik Zukic</a></span> <time datetime="2026-12-23">Updated December 23, 2026</time> <span>3 min read</span></p>
+        <p class="nw-stand">Search Console says one thing and Analytics another, for the same site on the same day. Follow one invented bakery through the gap, and you will never lose a meeting to it again.</p>
+        <p class="nw-byline"><span>By <a href="../about.html">Tarik Zukic</a></span> <time datetime="2026-12-23">Updated December 23, 2026</time> <span>8 min read</span></p>
       </header>
       <div class="nw-lead">
         <figure><img src="../img/news/clock-800.webp" srcset="../img/news/clock-800.webp 800w, ../img/news/clock.webp 1600w" sizes="(min-width: 1000px) 900px, 100vw" width="1600" height="1066" alt="A repairman with an eyeglass working on a small clock" fetchpriority="high"><figcaption>Staff Sergeant C. A. Jones repairs an aircraft clock, Robins Field, Georgia, July 1943. <small>Photo: <a href="https://www.loc.gov/item/2017859823/" target="_blank" rel="noopener">Jack Delano / Library of Congress</a></small></figcaption></figure>
         <p class="nw-number"><strong>58%</strong><span>Of visitors blocked Google Analytics in one test, on a very technical audience</span></p>
       </div>
       <div class="nw-body">
-        <nav class="nw-toc" aria-label="In this article"><p>In this article</p><ol><li><a href="#1-the-script-never-ran">1. The script never ran</a></li><li><a href="#2-the-clock-is-in-california">2. The clock is in California</a></li><li><a href="#3-yesterday-is-not-finished">3. Yesterday is not finished</a></li><li><a href="#4-some-searches-are-left-out">4. Some searches are left out</a></li><li><a href="#5-copies-are-removed">5. Copies are removed</a></li><li><a href="#6-they-do-not-agree-on-what-a-click-is">6. They do not agree on what a click is</a></li><li><a href="#how-to-end-the-meeting">How to end the meeting</a></li></ol></nav>
-        <aside class="nw-short" aria-label="The short answer"><h2>The short answer</h2><p>They count different things. Search Console counts clicks on a result, inside Google. Analytics counts visits, if its script is allowed to run.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> Add a delay of two to three days, a clock set to Pacific Time and some hidden data, and a match would be a coincidence.</p><a class="nw-try" href="https://apps.apple.com/us/app/search-console/id6758431981" target="_blank" rel="noopener" data-cta="article-short">Check your own site on iPhone <span aria-hidden="true">&rarr;</span></a></aside>
+        <nav class="nw-toc" aria-label="In this article"><p>In this article</p><ol><li><a href="#a-bakery-in-berlin-has-a-problem">A bakery in Berlin has a problem</a></li><li><a href="#the-visitors-who-never-signed-the-guest-book">The visitors who never signed the guest book</a></li><li><a href="#gone-before-the-kettle-boiled">Gone before the kettle boiled</a></li><li><a href="#one-hungry-person-two-clicks">One hungry person, two clicks</a></li><li><a href="#the-clock-on-the-wall-is-in-california">The clock on the wall is in California</a></li><li><a href="#closing-the-books">Closing the books</a></li><li><a href="#and-yesterday-is-not-even-finished">And yesterday is not even finished</a></li><li><a href="#so-why-keep-both">So why keep both?</a></li><li><a href="#what-people-get-wrong">What people get wrong</a></li><li><a href="#do-this-once-this-week">Do this once, this week</a></li></ol></nav>
+        <aside class="nw-short" aria-label="The short answer"><h2>The short answer</h2><p>They count different things. Search Console counts clicks on a result, inside Google. Analytics counts visits, if its script is allowed to run.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> They also keep different clocks. A match would be a coincidence, so watch whether the gap stays steady.</p><a class="nw-try" href="https://apps.apple.com/us/app/search-console/id6758431981" target="_blank" rel="noopener" data-cta="article-short">Check your own site on iPhone <span aria-hidden="true">&rarr;</span></a></aside>
         <div class="nw-column">
           <div class="nw-text">
-          <p>Somebody in a meeting has both tabs open. One says 1,240. The other says 1,105. And now the meeting is about that.</p>
-          <p>The numbers are invented. The meeting is not. Before anybody reinstalls a tag, look at where the two tools are standing.</p>
+          <p>Until 1883, most American towns kept their own time. Noon was whatever the best clock in the place said it was: the one on the church steeple, perhaps, or the one in the jeweler's window. The next town along had a steeple too, and a different noon.<sup><a href="#source-6" aria-label="Source 6">6</a></sup></p>
+          <p>Nobody was wrong. It only became a problem when the railways arrived and people tried to compare. At noon on 18 November 1883 the railways gave up on steeples and moved to standard time, and most cities went along.<sup><a href="#source-6" aria-label="Source 6">6</a></sup></p>
+          <p>Search Console and Google Analytics have not reached 1883 yet.</p>
+          <p>They come from the same company. They look at the same website. They each keep their own clock and their own idea of what they are counting. Then somebody opens both of them in a meeting.</p>
+          </div>
+          <figure class="nw-inset"><img src="../img/news/watches-800.webp" srcset="../img/news/watches-800.webp 800w, ../img/news/watches.webp 1600w" sizes="(min-width: 1080px) 660px, 100vw" width="1600" height="1066" alt="A watch repairer beside a wall hung with dozens of pocket watches" loading="lazy" decoding="async"><figcaption>A jeweler and watch repairer in San Augustine, Texas, April 1939. Plenty of clocks, and no guarantee that any two agree. <small>Photo: <a href="https://www.loc.gov/item/2017782956/" target="_blank" rel="noopener">Russell Lee / Library of Congress</a></small></figcaption></figure>
+          <div class="nw-text">
+          <h2 id="a-bakery-in-berlin-has-a-problem">A bakery in Berlin has a problem</h2>
+          <p>Let us give the meeting something to argue about. A bakery in Berlin takes orders on its website. One Tuesday, Search Console shows 1,240 clicks. Analytics shows 1,105 visits from Google search.</p>
+          <p>The bakery is invented and so are its numbers. The missing 135 are the kind you will find in your own reports.</p>
+          <p>Someone says the tag is broken. Someone else says it was always broken. Before anybody reinstalls anything, look at where the two tools are standing.</p>
           </div>
           <ul class="nw-facts" data-count="2"><li><strong>Search Console</strong><h3>Stands at the door</h3><p>It counts the click on your result, before your page has even loaded.</p></li><li><strong>Analytics</strong><h3>Stands inside</h3><p>It counts a visit, once its script has run in the visitor's browser.</p></li></ul>
           <div class="nw-text">
-          <p>Between the door and the room, people go missing. Here is where.</p>
-          <h2 id="1-the-script-never-ran">1. The script never ran</h2>
-          <p>Google says it plainly: Analytics only tracks people whose browser runs JavaScript.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> And plenty of browsers are told not to run that particular script.</p>
-          <p>How many? Plausible, which sells a rival to Google Analytics, compared the two on one site in 2021. Google's script missed 58 percent of visitors.<sup><a href="#source-5" aria-label="Source 5">5</a></sup></p>
+          <p>Between the door and the room, people go missing. We can follow them.</p>
+          <h2 id="the-visitors-who-never-signed-the-guest-book">The visitors who never signed the guest book</h2>
+          <p>Start with the biggest group. Analytics only sees people whose browser runs its JavaScript.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> Plenty of browsers are told not to.</p>
+          <p>How many depends on who your readers are. Plausible, which sells a rival to Google Analytics, compared the two on one site in 2021 after a rush of visitors from Hacker News and Reddit. Google's script missed 58 percent of them.<sup><a href="#source-5" aria-label="Source 5">5</a></sup></p>
           </div>
-          <aside class="nw-stat"><strong>58%</strong><span>Of visitors blocked Google Analytics. They came from Hacker News and Reddit, so expect far fewer on a bakery's website.<sup><a href="#source-5" aria-label="Source 5">5</a></sup></span></aside>
+          <aside class="nw-stat"><strong>58%</strong><span>Of those visitors blocked Google Analytics. An extreme crowd, measured by a competitor, so read it as a ceiling and not a forecast.<sup><a href="#source-5" aria-label="Source 5">5</a></sup></span></aside>
           <div class="nw-text">
-          <p>Read that with both eyebrows up: a competitor, one site, very technical readers. But the direction is right. The more technical your audience, the more Analytics misses.</p>
-          <h2 id="2-the-clock-is-in-california">2. The clock is in California</h2>
-          <p>Except in the 24-hour view, each day in the report runs on Pacific Time.<sup><a href="#source-1" aria-label="Source 1">1</a></sup><sup><a href="#source-3" aria-label="Source 3">3</a></sup> If you work in Berlin, your Tuesday usually starts nine hours before Google's does.</p>
-          <p>Over a month, nobody notices. Over one day, during a sale, it can move a whole morning into another column.</p>
-          <h2 id="3-yesterday-is-not-finished">3. Yesterday is not finished</h2>
-          <p>Search Console usually takes two to three days to collect a day.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> The dotted line at the end of the chart marks figures that can still change.<sup><a href="#source-2" aria-label="Source 2">2</a></sup> Compare yesterday with yesterday and you are holding a book against a draft.</p>
+          <p>The same company had looked at gentler places before. On food and lifestyle sites, fewer than one visitor in ten blocked it. On technology sites, more than one in four did.<sup><a href="#source-5" aria-label="Source 5">5</a></sup></p>
+          <p>Then there is the banner. A visitor who says no to analytics cookies leaves a hole in the data. Google says so, and offers to fill it with an estimate, based on how similar visitors who said yes behaved.<sup><a href="#source-8" aria-label="Source 8">8</a></sup> It is a sensible idea. It also means that part of a precise-looking number may be an educated guess.</p>
+          <p>For our bakery, call it 150 people who clicked, arrived, bought a loaf perhaps, and were never written down.</p>
+          <h2 id="gone-before-the-kettle-boiled">Gone before the kettle boiled</h2>
+          <p>Next, the impatient. They tap the result, the page hangs, and they leave before the script has loaded. Search Console counted them at the door. Analytics never met them.</p>
+          <p>Thirty of those. Unlike the last group, this one is partly your fault. If the gap is much wider on phones than on computers, your page may simply be slow to open.</p>
+          <h2 id="one-hungry-person-two-clicks">One hungry person, two clicks</h2>
+          <p>The third group is a matter of definition.</p>
+          <p>Somebody searches for rye bread, taps the bakery's product page, goes back to Google, and taps the bakery's opening hours. Two different links, so Search Console counts two clicks.<sup><a href="#source-4" aria-label="Source 4">4</a></sup> For Analytics it can all be one visit, because a visit only ends after 30 minutes without activity.<sup><a href="#source-7" aria-label="Source 7">7</a></sup></p>
+          <p>Do it the other way round, tapping the same result twice, and Search Console counts it once.<sup><a href="#source-4" aria-label="Source 4">4</a></sup> Neither tool is mistaken. They were never counting the same event.</p>
+          <p>Twenty clicks disappear that way.</p>
+          <p class="nw-pull">A click is a knock on the door. A visit is an evening. You can knock twice in one evening.</p>
+          <h2 id="the-clock-on-the-wall-is-in-california">The clock on the wall is in California</h2>
+          <p>Now the strangest one, because it does not lose anybody. It moves them.</p>
+          <p>In Search Console, a day runs on Pacific Time, unless you are looking at the 24-hour view.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> Analytics uses the time zone you picked when you set it up.<sup><a href="#source-9" aria-label="Source 9">9</a></sup> For Berlin, those are usually nine hours apart.</p>
+          <p>So Google's Tuesday starts when the bakery has been open for hours. The people who looked for breakfast at seven that morning are filed under Monday. In exchange, the report picks up the early risers from Wednesday.</p>
+          </div>
+          <figure class="nw-figure"><figcaption>Where Tuesday's early customers end up</figcaption><table class="nw-table" data-columns="3"><thead><tr><th scope="col">A search at</th><th scope="col">Analytics, set to Berlin</th><th scope="col">Search Console</th></tr></thead><tbody><tr><th scope="row">Tuesday, 7 in the morning</th><td data-label="Analytics, set to Berlin">Tuesday</td><td data-label="Search Console">Monday</td></tr><tr><th scope="row">Tuesday, noon</th><td data-label="Analytics, set to Berlin">Tuesday</td><td data-label="Search Console">Tuesday</td></tr><tr><th scope="row">Wednesday, 7 in the morning</th><td data-label="Analytics, set to Berlin">Wednesday</td><td data-label="Search Console">Tuesday</td></tr></tbody></table></figure>
+          <div class="nw-text">
+          <p>On most days the swap is roughly even. This Tuesday was a holiday morning with a queue out of the door, so Analytics gained 65 more than it lost.</p>
+          <p>Over a month this disappears. Over a single day, in a bakery, it can move the whole of breakfast.</p>
+          <h2 id="closing-the-books">Closing the books</h2>
+          <p>Put the four together.</p>
+          </div>
+          <figure class="nw-figure"><figcaption>From one number to the other (invented)</figcaption><table class="nw-table" data-columns="2"><thead><tr><th scope="col">What happened</th><th scope="col">Count</th></tr></thead><tbody><tr><th scope="row">Clicks in Search Console</th><td data-label="Count">1,240</td></tr><tr><th scope="row">Blocked the script, or said no</th><td data-label="Count">-150</td></tr><tr><th scope="row">Left before the page loaded</th><td data-label="Count">-30</td></tr><tr><th scope="row">Second click in the same visit</th><td data-label="Count">-20</td></tr><tr><th scope="row">Swapped between days by the clock</th><td data-label="Count">+65</td></tr><tr><th scope="row">Visits in Analytics</th><td data-label="Count">1,105</td></tr></tbody></table></figure>
+          <div class="nw-text">
+          <p>There is the gap, to the last crumb. Nothing is broken. Nobody has to reinstall a tag.</p>
+          <p>In real life you will never get to draw this table. You cannot count the people who refused to be counted. That is the whole point: the pieces are real, they are always there, and they will not hold still for you.</p>
+          <h2 id="and-yesterday-is-not-even-finished">And yesterday is not even finished</h2>
+          <p>One more reason, and it causes more arguments than all the rest.</p>
+          <p>Search Console usually takes two to three days to collect a day.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> The newest figures are preliminary, and the chart draws them as a dotted line.<sup><a href="#source-2" aria-label="Source 2">2</a></sup> Compare yesterday with yesterday, and you are holding a printed book against a first draft.</p>
           <p class="nw-pull">The most argued-about number in the report is usually the least finished one.</p>
-          <h2 id="4-some-searches-are-left-out">4. Some searches are left out</h2>
-          <p>To protect people's privacy, searches made only a handful of times are omitted from the lists.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> If you add up search terms instead of reading the chart, you start short.</p>
-          <h2 id="5-copies-are-removed">5. Copies are removed</h2>
-          <p>Google also cleans up its data, for example by removing duplicates, and says that this can make it differ from other tools.<sup><a href="#source-1" aria-label="Source 1">1</a></sup></p>
-          <h2 id="6-they-do-not-agree-on-what-a-click-is">6. They do not agree on what a click is</h2>
-          <p>Click a result, go back, click the same one again. Search Console calls that one click.<sup><a href="#source-4" aria-label="Source 4">4</a></sup> Analytics follows its own rules about sessions. Neither is mistaken. They were never counting the same event.</p>
+          <p>Google also tidies up as it goes, for example by removing duplicates.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> Analytics does some rounding of its own. Its session figures are estimates by design,<sup><a href="#source-7" aria-label="Source 7">7</a></sup> and if a report covers very few people it may hold rows back, so that nobody can be picked out.<sup><a href="#source-10" aria-label="Source 10">10</a></sup></p>
+          <p>Two careful accountants. Two sets of house rules.</p>
+          <h2 id="so-why-keep-both">So why keep both?</h2>
+          <p>It is tempting to pick a winner. If they never agree, surely one of them is worse?</p>
+          <p>That would be like asking whether the front door or the living room is the better part of the house. One tells you how people found the place. The other tells you what they did in it.</p>
           </div>
           <figure class="nw-figure"><figcaption>Which one should you quote?</figcaption><table class="nw-table" data-columns="2"><thead><tr><th scope="col">The question</th><th scope="col">Ask</th></tr></thead><tbody><tr><th scope="row">How often did we show up in Google?</th><td data-label="Ask">Search Console</td></tr><tr><th scope="row">What did people search for?</th><td data-label="Ask">Search Console</td></tr><tr><th scope="row">What did they do on the site?</th><td data-label="Ask">Analytics</td></tr><tr><th scope="row">Did they buy anything?</th><td data-label="Ask">Analytics</td></tr><tr><th scope="row">Is our tag broken?</th><td data-label="Ask">Both, side by side, over weeks</td></tr></tbody></table></figure>
           <div class="nw-text">
-          <h2 id="how-to-end-the-meeting">How to end the meeting</h2>
-          <p>Stop looking for a match. Look at the gap instead. If Analytics is usually a tenth lower, then a tenth lower is healthy, and nobody has to do anything.</p>
-          <p>Compare weeks, not days, and leave out the last three. On the day a steady gap suddenly doubles, go and check the tag. That is a real problem, and now you will be the one who spotted it.</p>
+          <p>There is a better objection. If a gap is always normal, how would you ever notice a real fault?</p>
+          <p>Because a normal gap is boring. The same people block scripts every week. The same share says no to cookies. The clock is nine hours off on every single day of the year, apart from a few odd weeks when the clocks change. The gap has reasons, and reasons do not change overnight.</p>
+          <p>Faults do. Somebody ships a new template and forgets the tag. Somebody replaces the cookie banner. Then the gap does not drift. It jumps.</p>
+          </div>
+          <figure class="nw-figure"><figcaption>Visits for every 100 clicks, week by week</figcaption><ul class="nw-bars"><li><span>Week 1</span><i style="--w:98.9%"></i><b>89</b></li><li><span>Week 2</span><i style="--w:97.8%"></i><b>88</b></li><li><span>Week 3</span><i style="--w:100.0%"></i><b>90</b></li><li class=nw-hi><span>Week 4</span><i style="--w:67.8%"></i><b>61</b></li></ul><p>Invented, to show the shape of a real fault.</p></figure>
+          <div class="nw-text">
+          <p>Weeks one to three are the weather. Week four is a phone call.</p>
+          <h2 id="what-people-get-wrong">What people get wrong</h2>
+          <ul><li><strong>Comparing all of Analytics with Search Console.</strong> Analytics counts visitors from everywhere. Look only at organic traffic from Google, or you are comparing a bakery with a street.</li><li><strong>Comparing different websites by accident.</strong> If one tool covers only the www address and the other covers everything, no clock on earth will fix it. Check that both are looking at the same pages.</li><li><strong>Adding up search terms.</strong> Rare searches are left out to protect people's privacy, so that sum is short before you begin.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> Use the chart.</li><li><strong>Fixing the gap.</strong> The gap is not the fault. The change is.</li></ul>
+          <h2 id="do-this-once-this-week">Do this once, this week</h2>
+          <p>Take four full weeks, and leave out the last three days.</p>
+          <ol><li>Write down the Google clicks for each week from <strong>Performance</strong> in Search Console.</li><li>Write down the visits from Google's organic search for the same weeks in Analytics.</li><li>Divide visits by clicks. You will get four numbers that look alike.</li><li>Put them somewhere the whole team can see. That is your normal.</li><li>Look again on the first of every month, and after every release.</li></ol>
+          <p>The next time somebody opens both tabs in a meeting and says the numbers do not match, you can say: they never have. They are eleven percent apart, as they are every week. And on the day it is suddenly thirty-nine, you will be the first to know.</p>
+          <p>The railways needed one clock, because people had trains to catch. You do not need your two tools to agree. You only need to know how far apart they usually stand.</p>
           </div>
           <aside class="nw-app">
             <p>Connect Google Analytics in the app and its visitors appear under the search clicks, as two separate figures. They are never blended into one.</p>
             <a class="nw-cta" href="https://apps.apple.com/us/app/search-console/id6758431981" target="_blank" rel="noopener" data-cta="article-end"><span>Get Search Console for iPhone</span><span aria-hidden="true">&rarr;</span></a>
             <small>An independent app, not made by Google.</small>
           </aside>
-          <section class="nw-sources" aria-label="Sources"><h2>Sources</h2><ol><li id="source-1"><a href="https://support.google.com/webmasters/answer/17010575" target="_blank" rel="noopener">Google: troubleshooting data discrepancies</a></li><li id="source-2"><a href="https://support.google.com/webmasters/answer/17011364" target="_blank" rel="noopener">Google: about the data</a></li><li id="source-3"><a href="https://support.google.com/webmasters/answer/17011259" target="_blank" rel="noopener">Google: dimensions and data groupings</a></li><li id="source-4"><a href="https://support.google.com/webmasters/answer/7042828" target="_blank" rel="noopener">Google: what are impressions, position and clicks?</a></li><li id="source-5"><a href="https://plausible.io/blog/google-analytics-adblockers-missing-data" target="_blank" rel="noopener">Plausible: how many people block Google Analytics</a></li></ol></section>
+          <section class="nw-sources" aria-label="Sources"><h2>Sources</h2><ol><li id="source-1"><a href="https://support.google.com/webmasters/answer/17010575" target="_blank" rel="noopener">Google: troubleshooting data discrepancies</a></li><li id="source-2"><a href="https://support.google.com/webmasters/answer/17011364" target="_blank" rel="noopener">Google: about the data</a></li><li id="source-3"><a href="https://support.google.com/webmasters/answer/17011259" target="_blank" rel="noopener">Google: dimensions and data groupings</a></li><li id="source-4"><a href="https://support.google.com/webmasters/answer/7042828" target="_blank" rel="noopener">Google: what are impressions, position and clicks?</a></li><li id="source-5"><a href="https://plausible.io/blog/google-analytics-adblockers-missing-data" target="_blank" rel="noopener">Plausible: how many people block Google Analytics</a></li><li id="source-6"><a href="https://en.wikipedia.org/wiki/Standard_time_in_the_United_States" target="_blank" rel="noopener">Wikipedia: standard time in the United States</a></li><li id="source-7"><a href="https://support.google.com/analytics/answer/9191807" target="_blank" rel="noopener">Google Analytics: about sessions</a></li><li id="source-8"><a href="https://support.google.com/analytics/answer/11161109" target="_blank" rel="noopener">Google Analytics: behavioral modeling for consent mode</a></li><li id="source-9"><a href="https://support.google.com/analytics/answer/9304153" target="_blank" rel="noopener">Google Analytics: set up a property and its time zone</a></li><li id="source-10"><a href="https://support.google.com/analytics/answer/9383630" target="_blank" rel="noopener">Google Analytics: data thresholds</a></li></ol></section>
         </div>
       </div>
-      <section class="nw-related"><h2>Read next</h2><div class="nw-grid"><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-query-totals-dont-add-up.html" tabindex="-1" aria-hidden="true"><img src="../img/news/mail-800.webp" srcset="../img/news/mail-800.webp 800w, ../img/news/mail.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Data</p><h3><a href="why-query-totals-dont-add-up.html">Google hides the words behind almost half your clicks</a></h3><p class="nw-teaser__text">Add up your search terms and you will always come up short. A study of 22 billion clicks shows how much is missing. Google says why.</p><p class="nw-meta">2 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-average-position-is-not-your-rank.html" tabindex="-1" aria-hidden="true"><img src="../img/news/crowd-800.webp" srcset="../img/news/crowd-800.webp 800w, ../img/news/crowd.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Rankings</p><h3><a href="why-average-position-is-not-your-rank.html">You see number 8. Google says 5. Who is right?</a></h3><p class="nw-teaser__text">Both of you. You looked once, from one place. The report averages everyone who looked, and they did not all see the same page.</p><p class="nw-meta">8 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-the-canonical-url-gets-the-click.html" tabindex="-1" aria-hidden="true"><img src="../img/news/houses-800.webp" srcset="../img/news/houses-800.webp 800w, ../img/news/houses.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Indexing</p><h3><a href="why-the-canonical-url-gets-the-click.html">Google says 60% of the web is copies. Which copy gets your click?</a></h3><p class="nw-teaser__text">You improved one page and the traffic moved on another. Google counts a click for the address it thinks is the original, whichever one was tapped.</p><p class="nw-meta">3 min read</p></div></article></div></section>
+      <section class="nw-related"><h2>Read next</h2><div class="nw-grid"><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-query-totals-dont-add-up.html" tabindex="-1" aria-hidden="true"><img src="../img/news/mail-800.webp" srcset="../img/news/mail-800.webp 800w, ../img/news/mail.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Data</p><h3><a href="why-query-totals-dont-add-up.html">Google hides the words behind almost half your clicks</a></h3><p class="nw-teaser__text">Add up your search terms and you will always come up short. The reason has less to do with Google than with a widow in Georgia, and a file that should never have been published.</p><p class="nw-meta">8 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-average-position-is-not-your-rank.html" tabindex="-1" aria-hidden="true"><img src="../img/news/crowd-800.webp" srcset="../img/news/crowd-800.webp 800w, ../img/news/crowd.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Rankings</p><h3><a href="why-average-position-is-not-your-rank.html">You see number 8. Google says 5. Who is right?</a></h3><p class="nw-teaser__text">Both of you. You looked once, from one place. The report averages everyone who looked, and they did not all see the same page.</p><p class="nw-meta">8 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-the-canonical-url-gets-the-click.html" tabindex="-1" aria-hidden="true"><img src="../img/news/houses-800.webp" srcset="../img/news/houses-800.webp 800w, ../img/news/houses.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Indexing</p><h3><a href="why-the-canonical-url-gets-the-click.html">Google says 60% of the web is copies. Which copy gets your click?</a></h3><p class="nw-teaser__text">You improved one page and the traffic moved on another. Google counts a click for the address it thinks is the original, whichever one was tapped. Here is how it decides, and how to find out in a minute.</p><p class="nw-meta">8 min read</p></div></article></div></section>
     </article>
   </main>
   <footer class="footer">
@@ -334,9 +380,9 @@
         </div>
       </div>
     </div></footer>
-  <script src="../js/site-ui.js?v=48" defer></script>
-  <script src="../js/i18n.js?v=48" defer></script>
-  <script src="../js/site-chrome-scripts.js?v=48" defer></script>
+  <script src="../js/site-ui.js?v=49" defer></script>
+  <script src="../js/i18n.js?v=49" defer></script>
+  <script src="../js/site-chrome-scripts.js?v=49" defer></script>
   <script>if (window.SitePrivacy && window.SitePrivacy.allowed) { window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); }; var vaScript = document.createElement('script'); vaScript.defer = true; vaScript.src = '/_vercel/insights/script.js'; document.head.appendChild(vaScript); }</script>
 </body>
 </html>
