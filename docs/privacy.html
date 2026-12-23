@@ -180,6 +180,9 @@
 
 
 
+
+
+
   <main id="main">
     <section class="story-chapter page-privacy-intro" id="top">
       <div class="story-chapter__inner">
@@ -310,7 +313,7 @@
             <ul>
               <li>Language, haptics, motion, and other preferences stored locally</li>
               <li><strong>Clear Cache</strong> and sign-out remove local cached data and tokens</li>
-              <li><strong>Send Feedback</strong> or <strong>Report a Bug</strong> (optional): if you submit, the App sends your message, subject or summary, device type, OS version, app version, and an optional screenshot you attach through Discord, the messaging service the developer uses to receive support. The developer sees what you submit; nothing is sent unless you tap submit.</li>
+              <li><strong>Send Feedback</strong> or <strong>Report a Bug</strong> (optional): if you submit, the App sends your message, subject or summary, device type, OS version, app version, and an optional screenshot you attach. They go to this website's server, which passes them to Discord, the messaging service the developer uses to receive support. The server does not keep a copy. It uses your IP address for up to 10 minutes to stop abuse. The developer sees what you submit; nothing is sent unless you tap submit.</li>
             </ul>
 
             <h3>Platforms</h3>
@@ -373,7 +376,7 @@
                   </tr>
                   <tr>
                     <td>Vercel</td>
-                    <td>Hosts this website, runs its forms, counts visits and measures page speed</td>
+                    <td>Hosts this website, runs its forms, passes on feedback sent from the App, counts visits and measures page speed</td>
                     <td>Technical request data such as IP address; if statistics are on: page, referrer, approximate region, device and browser type, loading times</td>
                   </tr>
                   <tr>
@@ -694,9 +697,9 @@
       });
     })();
   </script>
-  <script src="js/site-ui.js?v=50" defer></script>
-  <script src="js/i18n.js?v=50" defer></script>
-  <script src="js/site-chrome-scripts.js?v=50" defer></script>
+  <script src="js/site-ui.js?v=51" defer></script>
+  <script src="js/i18n.js?v=51" defer></script>
+  <script src="js/site-chrome-scripts.js?v=51" defer></script>
   <script>if (window.SitePrivacy && window.SitePrivacy.allowed) { window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); }; window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); }; ['insights', 'speed-insights'].forEach(function (name) { var tool = document.createElement('script'); tool.defer = true; tool.src = '/_vercel/' + name + '/script.js'; document.head.appendChild(tool); }); }</script>
 </body>
 </html>

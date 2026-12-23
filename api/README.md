@@ -12,6 +12,7 @@ Serverless functions that post to Discord. Deploy the `api/` folder to Vercel so
 
 - `DISCORD_WEBHOOK_URL` – webhook for the contact form. **Required for the form.**.
 - `DISCORD_DOWNLOAD_WEBHOOK_URL` – webhook for Download button pings. **Required for download pings.** Set this to your Discord webhook URL; never commit it.
+- `DISCORD_APP_WEBHOOK_URL` - optional. Channel for feedback and bug reports sent from the app through `POST /api/app-feedback`. Without it they go to `DISCORD_WEBHOOK_URL`.
 - `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` – optional. When set, each download ping increments a counter and Discord messages include it (e.g. "Download button clicked #42 …"). Use [Upstash](https://upstash.com) (free tier): create a Redis database, then copy REST URL and REST Token from the dashboard into Vercel env vars. Lets you compare total pings over time.
 
 **Contact form (optional):**

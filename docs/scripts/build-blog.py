@@ -31,6 +31,9 @@ NEWS_CSS_VERSION = "5"
 LEAD = "why-query-totals-dont-add-up"
 BESIDE = ["improve-search-click-through-rate", "find-pages-losing-traffic"]
 
+# On the home page: the three questions most people arrive with.
+HOME_ARTICLES = ("find-pages-losing-traffic", "catch-indexing-issues-early", "improve-search-click-through-rate")
+
 # The front page finder: what the reader sees, and the article that explains it.
 FINDER = [
     ("My clicks dropped", "find-pages-losing-traffic"),
@@ -271,6 +274,17 @@ def front_main(articles: list[dict], by_slug: dict) -> str:
   </main>'''
 
 
+def home_previews(text: str, by_slug: dict) -> str:
+    """Three articles on the home page, from the same source as the blog."""
+    cards = "".join(teaser(by_slug[slug], "card", "blog/") for slug in HOME_ARTICLES)
+    names = list(dict.fromkeys(by_slug[slug]["photo"].split("|")[3] for slug in HOME_ARTICLES))
+    cards += f'<p class="hp-credit">Photographs by {", ".join(names[:-1])} and {names[-1]}, Library of Congress.</p>'
+    done, count = re.subn(r"(<!-- articles:start -->).*?(<!-- articles:end -->)", lambda m: m[1] + cards + m[2], text, flags=re.S)
+    if count != 1:
+        raise ValueError("The home page has no place for the articles")
+    return done
+
+
 def replace_main(text: str, main: str) -> str:
     start, end = text.index('<main id="main"'), text.index("</main>") + 7
     return text[:start] + main + text[end:]
@@ -320,6 +334,8 @@ def main() -> None:
                                          "datePublished": a["pub"], "dateModified": UPDATED}, ensure_ascii=False) for a in articles)
     text = re.sub(r'"blogPost": \[.*?\n    \]', lambda _: f'"blogPost": [\n      {posts}\n    ]', text, count=1, flags=re.S)
     path.write_text(text)
+    home = DOCS / "index.html"
+    home.write_text(home_previews(home.read_text(), by_slug))
     print(f"Built {len(articles)} articles, {sum(a['words'] for a in articles)} words.")
 
 

@@ -15,10 +15,10 @@ from pathlib import Path
 DOCS = Path(__file__).resolve().parents[1]
 APP_STORE = "https://apps.apple.com/us/app/search-console/id6758431981"
 CSS_VERSION = "130"
-JS_VERSION = "50"
+JS_VERSION = "51"
 PAGES_CSS_VERSION = "10"
 LOOK_CSS_VERSION = "6"
-HOME_CSS_VERSION = "8"
+HOME_CSS_VERSION = "10"
 LOGO_BOT = "Bot-72.png"
 
 

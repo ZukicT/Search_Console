@@ -102,7 +102,7 @@ async function guard(req, res, options) {
   }
 
   const length = parseInt(req.headers['content-length'] || '0', 10);
-  if (length > MAX_BODY_BYTES) {
+  if (length > (options.maxBytes || MAX_BODY_BYTES)) {
     res.status(413).json({ error: 'Payload too large' });
     return false;
   }

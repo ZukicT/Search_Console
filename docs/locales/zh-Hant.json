@@ -505,6 +505,13 @@
     "step4": "開啟「查詢」分頁",
     "step5": "依點擊次數差異排序",
     "appStep": "打開就好",
-    "reportCta": "用你的網站試試"
+    "reportCta": "用你的網站試試",
+    "filmTitle1": "32 秒",
+    "filmTitle2": "認識 Blink",
+    "filmBody": "查看數字、提問、比較網站並傳送報告。影片中的畫面和回答均為範例。影片為英文。",
+    "blogTitle1": "你的數字",
+    "blogTitle2": "為什麼會這樣",
+    "blogBody": "以真實研究為依據、用簡單語言講解 Google 搜尋的文章。以英文撰寫。",
+    "blogAll": "閱讀所有文章"
   }
 }
