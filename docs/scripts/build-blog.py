@@ -277,7 +277,7 @@ def front_main(articles: list[dict], by_slug: dict) -> str:
 def home_previews(text: str, by_slug: dict) -> str:
     """Three articles on the home page, from the same source as the blog."""
     cards = "".join(teaser(by_slug[slug], "card", "blog/") for slug in HOME_ARTICLES)
-    names = list(dict.fromkeys(by_slug[slug]["photo"].split("|")[3] for slug in HOME_ARTICLES))
+    names = [name for name in dict.fromkeys(by_slug[slug]["photo"].split("|")[3] for slug in HOME_ARTICLES) if name]
     cards += f'<p class="hp-credit">Photographs by {", ".join(names[:-1])} and {names[-1]}, Library of Congress.</p>'
     done, count = re.subn(r"(<!-- articles:start -->).*?(<!-- articles:end -->)", lambda m: m[1] + cards + m[2], text, flags=re.S)
     if count != 1:
