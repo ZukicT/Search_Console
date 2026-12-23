@@ -1,7 +1,7 @@
 /**
  * Shared request guard for the site's API routes.
  *
- * - CORS limited to the site's own origins (and Vercel previews, and localhost for development)
+ * - CORS limited to the site's own origins, and localhost outside production
  * - Per-IP rate limiting: Upstash Redis when configured, otherwise a per-instance memory window
  * - Body size and content-type checks
  * - A honeypot and a minimum fill time to turn away form bots
@@ -12,6 +12,7 @@
 const ALLOWED_ORIGINS = [
   'https://www.search-console.org',
   'https://search-console.org',
+  'https://search-console-nine.vercel.app',
 ];
 
 const MAX_BODY_BYTES = 8 * 1024;
@@ -20,8 +21,7 @@ const memoryWindows = new Map();
 function isAllowedOrigin(origin) {
   if (!origin) return false;
   if (ALLOWED_ORIGINS.indexOf(origin) !== -1) return true;
-  if (/^https:\/\/[a-z0-9-]+\.vercel\.app$/i.test(origin)) return true;
-  return /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
+  return process.env.VERCEL_ENV !== 'production' && /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
 }
 
 function clientIp(req) {

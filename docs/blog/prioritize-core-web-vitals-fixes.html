@@ -61,41 +61,41 @@
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="512x512" href="../favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
-  <title>How to Prioritize Core Web Vitals Fixes | Search Console</title>
+  <title>Core Web Vitals Assessment Failed? What to Fix First</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="googlebot" content="index, follow">
   <meta name="author" content="Tarik Zukic">
-  <meta name="download-ping-api" content="https://search-console-nine.vercel.app">
-  <meta name="description" content="Use Search Console field data to fix URL groups with the most impressions first, not every Poor URL equally.">
-  <meta property="og:title" content="How to Prioritize Core Web Vitals Fixes | Search Console">
-  <meta property="og:description" content="Use Search Console field data to fix URL groups with the most impressions first, not every Poor URL equally.">
+  <meta name="download-ping-api" content="https://www.search-console.org">
+  <meta name="description" content="52% of mobile sites fail the Core Web Vitals assessment. Find the one page group worth fixing first, what usually makes it slow, and what a fix is worth.">
+  <meta property="og:title" content="Core Web Vitals Assessment Failed? What to Fix First">
+  <meta property="og:description" content="52% of mobile sites fail the Core Web Vitals assessment. Find the one page group worth fixing first, what usually makes it slow, and what a fix is worth.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.search-console.org/blog/prioritize-core-web-vitals-fixes.html">
   <meta property="og:site_name" content="Search Console for iOS">
   <meta property="og:locale" content="en_US">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://www.search-console.org/sitemap.xml">
-  <meta property="og:image" content="https://www.search-console.org/og/social-card.jpg?v=5">
-  <meta property="og:image:secure_url" content="https://www.search-console.org/og/social-card.jpg?v=5">
+  <meta property="og:image" content="https://www.search-console.org/og/queue.jpg">
+  <meta property="og:image:secure_url" content="https://www.search-console.org/og/queue.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:alt" content="Google Search Console on your iPhone. An Overview screen with clicks, a chart and four figures.">
+  <meta property="og:image:alt" content="A long line of people waiting outside a door">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="How to Prioritize Core Web Vitals Fixes | Search Console">
-  <meta name="twitter:description" content="Use Search Console field data to fix URL groups with the most impressions first, not every Poor URL equally.">
-  <meta name="twitter:image" content="https://www.search-console.org/og/social-card.jpg?v=5">
-  <meta name="twitter:image:alt" content="Google Search Console on your iPhone. An Overview screen with clicks, a chart and four figures.">
-  <link rel="stylesheet" href="../css/style.css?v=128">
-  <link rel="stylesheet" href="../css/style-pages.css?v=9">
-  <link rel="stylesheet" href="../css/pages.css?v=2">
-  <link rel="stylesheet" href="../css/news.css?v=3">
+  <meta name="twitter:title" content="Core Web Vitals Assessment Failed? What to Fix First">
+  <meta name="twitter:description" content="52% of mobile sites fail the Core Web Vitals assessment. Find the one page group worth fixing first, what usually makes it slow, and what a fix is worth.">
+  <meta name="twitter:image" content="https://www.search-console.org/og/queue.jpg">
+  <meta name="twitter:image:alt" content="A long line of people waiting outside a door">
+  <link rel="stylesheet" href="../css/style.css?v=129">
+  <link rel="stylesheet" href="../css/style-pages.css?v=10">
+  <link rel="stylesheet" href="../css/pages.css?v=4">
+  <link rel="stylesheet" href="../css/news.css?v=5">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Half the mobile web fails Google's speed test. Which page should you fix first?",
-    "description": "Use Search Console field data to fix URL groups with the most impressions first, not every Poor URL equally.",
-    "image": "https://www.search-console.org/og/social-card.jpg?v=5",
+    "headline": "Core Web Vitals failed? So did half the mobile web. Here is what to fix first",
+    "description": "52% of mobile sites fail the Core Web Vitals assessment. Find the one page group worth fixing first, what usually makes it slow, and what a fix is worth.",
+    "image": "https://www.search-console.org/og/queue.jpg",
     "author": {"@type": "Person", "name": "Tarik Zukic", "url": "https://www.search-console.org/about.html"},
     "publisher": {"@type": "Person", "name": "Tarik Zukic", "url": "https://www.search-console.org/about.html"},
     "datePublished": "2026-05-29",
@@ -110,7 +110,7 @@
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.search-console.org/"},
       {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.search-console.org/blog.html"},
-      {"@type": "ListItem", "position": 3, "name": "Half the mobile web fails Google's speed test. Which page should you fix first?", "item": "https://www.search-console.org/blog/prioritize-core-web-vitals-fixes.html"}
+      {"@type": "ListItem", "position": 3, "name": "Core Web Vitals failed? So did half the mobile web. Here is what to fix first", "item": "https://www.search-console.org/blog/prioritize-core-web-vitals-fixes.html"}
     ]
   }
   </script>
@@ -175,12 +175,14 @@
 
 
 
+
+
 <main id="main" class="nw">
     <article class="nw-story">
       <header class="nw-head">
         <p class="nw-crumb"><a href="../blog.html">Blog</a> <span aria-hidden="true">/</span> Speed</p>
-        <h1>Half the mobile web fails Google's speed test. Which page should you fix first?</h1>
-        <p class="nw-stand">Not the slowest one. The slowest one that people actually visit. Here is how to find it, what usually makes it slow, and what a fix was worth to two companies that measured.</p>
+        <h1>Core Web Vitals failed? So did half the mobile web. Here is what to fix first</h1>
+        <p class="nw-stand">Not the slowest page. The slowest page that people actually visit. Here is how to find it, what usually makes it slow, and what a fix was worth to two companies that measured.</p>
         <p class="nw-byline"><span>By <a href="../about.html">Tarik Zukic</a></span> <time datetime="2026-12-23">Updated December 23, 2026</time> <span>8 min read</span></p>
       </header>
       <div class="nw-lead">
@@ -197,6 +199,7 @@
           </div>
           <figure class="nw-figure"><figcaption>Mobile sites that pass</figcaption><ul class="nw-bars"><li class=nw-hi><span>All three measurements</span><i style="--w:62.3%"></i><b>48%</b></li><li><span>Main thing appears quickly</span><i style="--w:80.5%"></i><b>62%</b></li><li><span>Taps respond quickly</span><i style="--w:100.0%"></i><b>77%</b></li></ul><p>HTTP Archive, Web Almanac 2025. &quot;Main thing appears&quot; is LCP, &quot;taps respond&quot; is INP.</p></figure>
           <div class="nw-text">
+          <p>If PageSpeed Insights told you "Core Web Vitals assessment: failed", this is what it meant. All three measurements have to be good for at least three visits in four. Miss one, and the whole assessment fails.<sup><a href="#source-8" aria-label="Source 8">8</a></sup></p>
           <p>The red is not really the problem, though. The problem is that there is so much of it, and a report cannot tell you which bit matters. So people do the natural thing. They fix the page they happen to look at most.</p>
           <p>That is very often the homepage. It is very often the wrong place to start.</p>
           <h2 id="three-letters-three-annoyances">Three letters, three annoyances</h2>
@@ -262,10 +265,10 @@
             <a class="nw-cta" href="https://apps.apple.com/us/app/search-console/id6758431981" target="_blank" rel="noopener" data-cta="article-end"><span>Get Search Console for iPhone</span><span aria-hidden="true">&rarr;</span></a>
             <small>An independent app, not made by Google.</small>
           </aside>
-          <section class="nw-sources" aria-label="Sources"><h2>Sources</h2><ol><li id="source-1"><a href="https://almanac.httparchive.org/en/2025/performance" target="_blank" rel="noopener">HTTP Archive: Web Almanac 2025, performance</a></li><li id="source-2"><a href="https://web.dev/case-studies/vodafone" target="_blank" rel="noopener">web.dev: Vodafone case study</a></li><li id="source-3"><a href="https://support.google.com/webmasters/answer/9205520" target="_blank" rel="noopener">Google: Core Web Vitals report</a></li><li id="source-4"><a href="https://web.dev/case-studies/rakuten" target="_blank" rel="noopener">web.dev: Rakuten 24 case study</a></li><li id="source-5"><a href="https://web.dev/articles/top-cwv" target="_blank" rel="noopener">web.dev: the most effective ways to improve Core Web Vitals</a></li><li id="source-6"><a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener">Google: page experience in Search results</a></li><li id="source-7"><a href="https://web.dev/articles/lab-and-field-data-differences" target="_blank" rel="noopener">web.dev: why lab and field data can be different</a></li></ol></section>
+          <section class="nw-sources" aria-label="Sources"><h2>Sources</h2><ol><li id="source-1"><a href="https://almanac.httparchive.org/en/2025/performance" target="_blank" rel="noopener">HTTP Archive: Web Almanac 2025, performance</a></li><li id="source-2"><a href="https://web.dev/case-studies/vodafone" target="_blank" rel="noopener">web.dev: Vodafone case study</a></li><li id="source-3"><a href="https://support.google.com/webmasters/answer/9205520" target="_blank" rel="noopener">Google: Core Web Vitals report</a></li><li id="source-4"><a href="https://web.dev/case-studies/rakuten" target="_blank" rel="noopener">web.dev: Rakuten 24 case study</a></li><li id="source-5"><a href="https://web.dev/articles/top-cwv" target="_blank" rel="noopener">web.dev: the most effective ways to improve Core Web Vitals</a></li><li id="source-6"><a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener">Google: page experience in Search results</a></li><li id="source-7"><a href="https://web.dev/articles/lab-and-field-data-differences" target="_blank" rel="noopener">web.dev: why lab and field data can be different</a></li><li id="source-8"><a href="https://developers.google.com/speed/docs/insights/v5/about" target="_blank" rel="noopener">Google: about PageSpeed Insights</a></li></ol></section>
         </div>
       </div>
-      <section class="nw-related"><h2>Read next</h2><div class="nw-grid"><article class="nw-teaser" data-look="card"><a class="nw-photo" href="find-pages-losing-traffic.html" tabindex="-1" aria-hidden="true"><img src="../img/news/street-800.webp" srcset="../img/news/street-800.webp 800w, ../img/news/street.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Traffic</p><h3><a href="find-pages-losing-traffic.html">Where did your clicks go? Five places to look</a></h3><p class="nw-teaser__text">Three pages lose traffic in the same month, for three different reasons. Only one of them is your fault. Here is how to tell which, before you rewrite anything.</p><p class="nw-meta">7 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="catch-indexing-issues-early.html" tabindex="-1" aria-hidden="true"><img src="../img/news/catalog-800.webp" srcset="../img/news/catalog-800.webp 800w, ../img/news/catalog.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Indexing</p><h3><a href="catch-indexing-issues-early.html">Your new page is live. Does Google know?</a></h3><p class="nw-teaser__text">Finding a page takes Google about a day. Deciding to keep it is another matter. We follow one page through the wait, and show how to tell waiting from being ignored.</p><p class="nw-meta">7 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="improve-search-click-through-rate.html" tabindex="-1" aria-hidden="true"><img src="../img/news/race-800.webp" srcset="../img/news/race-800.webp 800w, ../img/news/race.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Clicks</p><h3><a href="improve-search-click-through-rate.html">First place gets 28.5% of the clicks. What does second get?</a></h3><p class="nw-teaser__text">Barely half as much. A study of 80 million keywords shows how steep the drop is, when first place loses to second, and what two lines of text can do about it.</p><p class="nw-meta">8 min read</p></div></article></div></section>
+      <section class="nw-related"><h2>Read next</h2><div class="nw-grid"><article class="nw-teaser" data-look="card"><a class="nw-photo" href="find-pages-losing-traffic.html" tabindex="-1" aria-hidden="true"><img src="../img/news/street-800.webp" srcset="../img/news/street-800.webp 800w, ../img/news/street.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Traffic</p><h3><a href="find-pages-losing-traffic.html">Why did my website traffic drop? Five places to look</a></h3><p class="nw-teaser__text">Three pages lose traffic in the same month, for three different reasons. Only one of them is your fault. Here is how to tell which, before you rewrite anything.</p><p class="nw-meta">7 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="catch-indexing-issues-early.html" tabindex="-1" aria-hidden="true"><img src="../img/news/catalog-800.webp" srcset="../img/news/catalog-800.webp 800w, ../img/news/catalog.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Indexing</p><h3><a href="catch-indexing-issues-early.html">Why is my new page not on Google? How long it takes, and when to worry</a></h3><p class="nw-teaser__text">Finding a page takes Google about a day. Deciding to keep it is another matter. We follow one page through the wait, and show how to tell waiting from being ignored.</p><p class="nw-meta">7 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="improve-search-click-through-rate.html" tabindex="-1" aria-hidden="true"><img src="../img/news/race-800.webp" srcset="../img/news/race-800.webp 800w, ../img/news/race.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Clicks</p><h3><a href="improve-search-click-through-rate.html">What is a good click rate on Google? First place gets 28.5%</a></h3><p class="nw-teaser__text">Second place gets barely half of that. A study of 80 million keywords shows how steep the drop is, when first place loses to second, and what two lines of text can do about it.</p><p class="nw-meta">8 min read</p></div></article></div></section>
     </article>
   </main>
   <footer class="footer">

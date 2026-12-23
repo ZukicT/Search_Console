@@ -12,7 +12,7 @@
 - [Privacy policy](https://www.search-console.org/privacy.html): OAuth, analytics, subscriptions, and California privacy rights.
 - [Terms of service](https://www.search-console.org/terms.html): Subscription and usage terms.
 
-## Guides (long-tail SEO)
+## Guides
 
 - [All guides](https://www.search-console.org/guides/): Hub page listing every guide.
 - [How to use Google Search Console on iPhone](https://www.search-console.org/guides/how-to-use-google-search-console-on-iphone.html)
@@ -20,6 +20,18 @@
 - [Google Search Console mobile app options](https://www.search-console.org/guides/google-search-console-mobile-app-options.html)
 - [How to check Core Web Vitals on iPhone](https://www.search-console.org/guides/check-core-web-vitals-on-iphone.html)
 - [How to track keyword rankings from iPhone](https://www.search-console.org/guides/track-keyword-rankings-from-iphone.html)
+
+## Articles
+
+- [What is a good click rate on Google? First place gets 28.5%](https://www.search-console.org/blog/improve-search-click-through-rate.html): First place gets 28.5% of clicks and tenth gets 2.5%. See what a good CTR is for your position in Google Search Console, and how to raise a low one.
+- [Why did my website traffic drop? Five places to look](https://www.search-console.org/blog/find-pages-losing-traffic.html): Your organic traffic dropped. Before you rewrite anything, check these five places in Google Search Console to find which pages lost clicks, and why.
+- [Why is my new page not on Google? How long it takes, and when to worry](https://www.search-console.org/blog/catch-indexing-issues-early.html): How long does Google take to index a page? What the data says, what "Crawled, currently not indexed" means, and how to check your page in one minute.
+- [Core Web Vitals failed? So did half the mobile web. Here is what to fix first](https://www.search-console.org/blog/prioritize-core-web-vitals-fixes.html): 52% of mobile sites fail the Core Web Vitals assessment. Find the one page group worth fixing first, what usually makes it slow, and what a fix is worth.
+- [A record or AAAA? And what is @? Your DNS page in plain words](https://www.search-console.org/blog/what-a-aaaa-www-and-at-mean.html): What does @ mean in DNS? What is the difference between an A record and an AAAA record? Every row on your DNS page, explained in plain words.
+- [What does average position mean? You see 8, Google says 5](https://www.search-console.org/blog/why-average-position-is-not-your-rank.html): You search and see number 8. Google Search Console says 5. How average position is calculated, why it differs from what you see, and how to use it.
+- [Google hides the words behind almost half your clicks](https://www.search-console.org/blog/why-query-totals-dont-add-up.html): Google Search Console hides rare searches, called anonymized queries. A study of 22 billion clicks found 47% of traffic missing from the list. Here is why.
+- [Search Console vs Google Analytics: why the numbers never match](https://www.search-console.org/blog/why-search-console-and-analytics-disagree.html): Google Search Console says one number and Google Analytics 4 another. The reasons clicks and sessions differ, and which number to trust for what.
+- [Google chose a different canonical. Which copy gets your click?](https://www.search-console.org/blog/why-the-canonical-url-gets-the-click.html): What "Duplicate, Google chose different canonical than user" and "Alternate page with proper canonical tag" mean, which address gets the click, and the fix.
 
 ## App
 

@@ -83,7 +83,8 @@
 @media (min-width: 1000px) {
   .about-top { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: 64px; }
   .page-about #story .story-chapter__inner { display: grid; grid-template-columns: minmax(0, 0.6fr) minmax(0, 1fr); gap: 64px; align-items: start; }
-  .page-about #story .chapter-header, .page-faq .chapter-header { position: sticky; top: 130px; padding: 0; }
+  .page-about #story .chapter-header { position: sticky; top: 130px; padding: 0; }
+  .page-faq .chapter-header { position: static; padding: 0; }
   .page-faq .story-chapter__inner { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1fr); gap: 64px; align-items: start; }
   .page-faq h1.chapter-title { font-size: clamp(3rem, 5.6vw, 4.75rem); }
   .page-releases .release-card { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 48px; }
@@ -105,4 +106,9 @@
   .page-legal .legal-table td { padding: 2px 0; }
   .page-legal .legal-table td:first-child { font-weight: 600; }
   .page-legal .legal-table td:last-child { color: #525252; }
+}
+
+/* Lists of links get room for a thumb. */
+@media (max-width: 860px) {
+  .page-legal .legal-toc__list a, .page-guide .blog-sidebar a:not(.btn), .page-about .about-founder__link { display: inline-block; padding-block: 6px; }
 }

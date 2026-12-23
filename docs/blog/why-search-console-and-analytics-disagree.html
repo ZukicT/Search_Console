@@ -61,41 +61,41 @@
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="512x512" href="../favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
-  <title>Why Search Console &amp; Analytics Disagree | Search Console</title>
+  <title>Search Console vs Google Analytics: Why Numbers Differ</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="googlebot" content="index, follow">
   <meta name="author" content="Tarik Zukic">
-  <meta name="download-ping-api" content="https://search-console-nine.vercel.app">
-  <meta name="description" content="Search Console clicks and Analytics sessions diverge for documented reasons: privacy cuts, duplicates, a 2 to 3 day lag, Pacific Time, and JavaScript.">
-  <meta property="og:title" content="Why Search Console &amp; Analytics Disagree | Search Console">
-  <meta property="og:description" content="Search Console clicks and Analytics sessions diverge for documented reasons: privacy cuts, duplicates, a 2 to 3 day lag, Pacific Time, and JavaScript.">
+  <meta name="download-ping-api" content="https://www.search-console.org">
+  <meta name="description" content="Google Search Console says one number and Google Analytics 4 another. The reasons clicks and sessions differ, and which number to trust for what.">
+  <meta property="og:title" content="Search Console vs Google Analytics: Why Numbers Differ">
+  <meta property="og:description" content="Google Search Console says one number and Google Analytics 4 another. The reasons clicks and sessions differ, and which number to trust for what.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.search-console.org/blog/why-search-console-and-analytics-disagree.html">
   <meta property="og:site_name" content="Search Console for iOS">
   <meta property="og:locale" content="en_US">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://www.search-console.org/sitemap.xml">
-  <meta property="og:image" content="https://www.search-console.org/og/social-card.jpg?v=5">
-  <meta property="og:image:secure_url" content="https://www.search-console.org/og/social-card.jpg?v=5">
+  <meta property="og:image" content="https://www.search-console.org/og/clock.jpg">
+  <meta property="og:image:secure_url" content="https://www.search-console.org/og/clock.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:alt" content="Google Search Console on your iPhone. An Overview screen with clicks, a chart and four figures.">
+  <meta property="og:image:alt" content="A repairman with an eyeglass working on a small clock">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Why Search Console &amp; Analytics Disagree | Search Console">
-  <meta name="twitter:description" content="Search Console clicks and Analytics sessions diverge for documented reasons: privacy cuts, duplicates, a 2 to 3 day lag, Pacific Time, and JavaScript.">
-  <meta name="twitter:image" content="https://www.search-console.org/og/social-card.jpg?v=5">
-  <meta name="twitter:image:alt" content="Google Search Console on your iPhone. An Overview screen with clicks, a chart and four figures.">
-  <link rel="stylesheet" href="../css/style.css?v=128">
-  <link rel="stylesheet" href="../css/style-pages.css?v=9">
-  <link rel="stylesheet" href="../css/pages.css?v=2">
-  <link rel="stylesheet" href="../css/news.css?v=3">
+  <meta name="twitter:title" content="Search Console vs Google Analytics: Why Numbers Differ">
+  <meta name="twitter:description" content="Google Search Console says one number and Google Analytics 4 another. The reasons clicks and sessions differ, and which number to trust for what.">
+  <meta name="twitter:image" content="https://www.search-console.org/og/clock.jpg">
+  <meta name="twitter:image:alt" content="A repairman with an eyeglass working on a small clock">
+  <link rel="stylesheet" href="../css/style.css?v=129">
+  <link rel="stylesheet" href="../css/style-pages.css?v=10">
+  <link rel="stylesheet" href="../css/pages.css?v=4">
+  <link rel="stylesheet" href="../css/news.css?v=5">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Why do two Google tools count two different yesterdays?",
-    "description": "Search Console clicks and Analytics sessions diverge for documented reasons: privacy cuts, duplicates, a 2 to 3 day lag, Pacific Time, and JavaScript.",
-    "image": "https://www.search-console.org/og/social-card.jpg?v=5",
+    "headline": "Search Console vs Google Analytics: why the numbers never match",
+    "description": "Google Search Console says one number and Google Analytics 4 another. The reasons clicks and sessions differ, and which number to trust for what.",
+    "image": "https://www.search-console.org/og/clock.jpg",
     "author": {"@type": "Person", "name": "Tarik Zukic", "url": "https://www.search-console.org/about.html"},
     "publisher": {"@type": "Person", "name": "Tarik Zukic", "url": "https://www.search-console.org/about.html"},
     "datePublished": "2026-10-08",
@@ -110,7 +110,7 @@
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.search-console.org/"},
       {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.search-console.org/blog.html"},
-      {"@type": "ListItem", "position": 3, "name": "Why do two Google tools count two different yesterdays?", "item": "https://www.search-console.org/blog/why-search-console-and-analytics-disagree.html"}
+      {"@type": "ListItem", "position": 3, "name": "Search Console vs Google Analytics: why the numbers never match", "item": "https://www.search-console.org/blog/why-search-console-and-analytics-disagree.html"}
     ]
   }
   </script>
@@ -175,11 +175,13 @@
 
 
 
+
+
 <main id="main" class="nw">
     <article class="nw-story">
       <header class="nw-head">
         <p class="nw-crumb"><a href="../blog.html">Blog</a> <span aria-hidden="true">/</span> Data</p>
-        <h1>Why do two Google tools count two different yesterdays?</h1>
+        <h1>Search Console vs Google Analytics: why the numbers never match</h1>
         <p class="nw-stand">Search Console says one thing and Analytics another, for the same site on the same day. Follow one invented bakery through the gap, and you will never lose a meeting to it again.</p>
         <p class="nw-byline"><span>By <a href="../about.html">Tarik Zukic</a></span> <time datetime="2026-12-23">Updated December 23, 2026</time> <span>8 min read</span></p>
       </header>
@@ -276,7 +278,7 @@
           <section class="nw-sources" aria-label="Sources"><h2>Sources</h2><ol><li id="source-1"><a href="https://support.google.com/webmasters/answer/17010575" target="_blank" rel="noopener">Google: troubleshooting data discrepancies</a></li><li id="source-2"><a href="https://support.google.com/webmasters/answer/17011364" target="_blank" rel="noopener">Google: about the data</a></li><li id="source-3"><a href="https://support.google.com/webmasters/answer/17011259" target="_blank" rel="noopener">Google: dimensions and data groupings</a></li><li id="source-4"><a href="https://support.google.com/webmasters/answer/7042828" target="_blank" rel="noopener">Google: what are impressions, position and clicks?</a></li><li id="source-5"><a href="https://plausible.io/blog/google-analytics-adblockers-missing-data" target="_blank" rel="noopener">Plausible: how many people block Google Analytics</a></li><li id="source-6"><a href="https://en.wikipedia.org/wiki/Standard_time_in_the_United_States" target="_blank" rel="noopener">Wikipedia: standard time in the United States</a></li><li id="source-7"><a href="https://support.google.com/analytics/answer/9191807" target="_blank" rel="noopener">Google Analytics: about sessions</a></li><li id="source-8"><a href="https://support.google.com/analytics/answer/11161109" target="_blank" rel="noopener">Google Analytics: behavioral modeling for consent mode</a></li><li id="source-9"><a href="https://support.google.com/analytics/answer/9304153" target="_blank" rel="noopener">Google Analytics: set up a property and its time zone</a></li><li id="source-10"><a href="https://support.google.com/analytics/answer/9383630" target="_blank" rel="noopener">Google Analytics: data thresholds</a></li></ol></section>
         </div>
       </div>
-      <section class="nw-related"><h2>Read next</h2><div class="nw-grid"><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-query-totals-dont-add-up.html" tabindex="-1" aria-hidden="true"><img src="../img/news/mail-800.webp" srcset="../img/news/mail-800.webp 800w, ../img/news/mail.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Data</p><h3><a href="why-query-totals-dont-add-up.html">Google hides the words behind almost half your clicks</a></h3><p class="nw-teaser__text">Add up your search terms and you will always come up short. The reason has less to do with Google than with a widow in Georgia, and a file that should never have been published.</p><p class="nw-meta">8 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-average-position-is-not-your-rank.html" tabindex="-1" aria-hidden="true"><img src="../img/news/crowd-800.webp" srcset="../img/news/crowd-800.webp 800w, ../img/news/crowd.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Rankings</p><h3><a href="why-average-position-is-not-your-rank.html">You see number 8. Google says 5. Who is right?</a></h3><p class="nw-teaser__text">Both of you. You looked once, from one place. The report averages everyone who looked, and they did not all see the same page.</p><p class="nw-meta">8 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-the-canonical-url-gets-the-click.html" tabindex="-1" aria-hidden="true"><img src="../img/news/houses-800.webp" srcset="../img/news/houses-800.webp 800w, ../img/news/houses.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Indexing</p><h3><a href="why-the-canonical-url-gets-the-click.html">Google says 60% of the web is copies. Which copy gets your click?</a></h3><p class="nw-teaser__text">You improved one page and the traffic moved on another. Google counts a click for the address it thinks is the original, whichever one was tapped. Here is how it decides, and how to find out in a minute.</p><p class="nw-meta">8 min read</p></div></article></div></section>
+      <section class="nw-related"><h2>Read next</h2><div class="nw-grid"><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-query-totals-dont-add-up.html" tabindex="-1" aria-hidden="true"><img src="../img/news/mail-800.webp" srcset="../img/news/mail-800.webp 800w, ../img/news/mail.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Data</p><h3><a href="why-query-totals-dont-add-up.html">Google hides the words behind almost half your clicks</a></h3><p class="nw-teaser__text">Add up your search terms and you will always come up short. The reason has less to do with Google than with a widow in Georgia, and a file that should never have been published.</p><p class="nw-meta">8 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-average-position-is-not-your-rank.html" tabindex="-1" aria-hidden="true"><img src="../img/news/crowd-800.webp" srcset="../img/news/crowd-800.webp 800w, ../img/news/crowd.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Rankings</p><h3><a href="why-average-position-is-not-your-rank.html">What does average position mean? You see 8, Google says 5</a></h3><p class="nw-teaser__text">Both are true. You looked once, from one place. The report averages everyone who looked, and they did not all see the same page.</p><p class="nw-meta">8 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-the-canonical-url-gets-the-click.html" tabindex="-1" aria-hidden="true"><img src="../img/news/houses-800.webp" srcset="../img/news/houses-800.webp 800w, ../img/news/houses.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Indexing</p><h3><a href="why-the-canonical-url-gets-the-click.html">Google chose a different canonical. Which copy gets your click?</a></h3><p class="nw-teaser__text">You improved one page and the traffic moved on another. Google counts a click for the address it thinks is the original, whichever one was tapped. Here is how it decides, and how to find out in a minute.</p><p class="nw-meta">9 min read</p></div></article></div></section>
     </article>
   </main>
   <footer class="footer">

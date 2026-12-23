@@ -31,6 +31,7 @@ Edit `scripts/blog-articles.txt`, then run `python3 scripts/build-blog.py`. Neve
 - Every number links to a source that was opened and checked. Invented examples say so.
 - Articles are 1,400 words or more, open on a scene, and end with something to do.
 - Photographs come from the Library of Congress FSA/OWI collection, with "No known restrictions" on the record. The caption is true to the record, and the credit links to it. Store `img/news/<name>.webp` (1600 px) and `<name>-800.webp`.
+- `title` is what people type into Google (60 characters at most), `desc` is the text under it (160 at most), and `h1` may be the hook.
 - Articles are in English only.
 
 ## Scripts (run from `docs/`)
@@ -47,3 +48,7 @@ Edit `scripts/blog-articles.txt`, then run `python3 scripts/build-blog.py`. Neve
 ## Privacy
 
 `privacy.html` and `terms.html` are the only copies; the app links to them. Change them in the same commit as any change to what the app or site sends, and to whom. Google Analytics and Vercel's visit counter load only when `window.SitePrivacy.allowed` is true.
+
+## Security
+
+`vercel.json` holds the security headers. Inline scripts run only if their hash is listed there; `sync-site-chrome.py` writes the hashes, so run it after changing an inline script. `scripts/preview.py` sends the same headers at http://localhost:3456. Both forms go through `api/_guard.js` (own origins only, rate limit, size limit). `.vercelignore` keeps tools and notes off the public site. GitHub Pages only redirects here.

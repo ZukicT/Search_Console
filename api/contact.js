@@ -30,14 +30,20 @@ module.exports = async function handler(req, res) {
   }
 
   try {
-    await fetch(webhookUrl, {
+    // An embed holds 4,096 characters; plain content stops at 2,000 and Discord refuses the rest.
+    const sent = await fetch(webhookUrl, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        content: '**Site contact form**\n**From:** ' + name + ' (' + plain(email, 200) + ')\n**Message:** ' + message,
+        embeds: [{
+          title: 'Site contact form',
+          description: message,
+          fields: [{ name: 'From', value: name }, { name: 'Email', value: plain(email, 200) }],
+        }],
         allowed_mentions: { parse: [] },
       }),
     });
+    if (!sent.ok) return res.status(502).json({ error: 'Failed to send' });
   } catch (e) {
     return res.status(500).json({ error: 'Failed to send' });
   }

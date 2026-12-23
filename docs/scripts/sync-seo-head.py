@@ -30,7 +30,7 @@ ROOT_PAGES = [
 ]
 
 GUIDE_PAGES = list((DOCS / "guides").glob("*.html"))
-BLOG_PAGES = list((DOCS / "blog").glob("*.html"))
+# Articles are left to build-blog.py: each has its own title, text and sharing picture.
 
 COMMON_META = """
   <meta property="og:site_name" content="Search Console for iOS">
@@ -239,7 +239,7 @@ def patch_file(path: Path) -> bool:
 
 def main() -> None:
     changed = 0
-    for path in ROOT_PAGES + GUIDE_PAGES + BLOG_PAGES:
+    for path in ROOT_PAGES + GUIDE_PAGES:
         if path.exists() and patch_file(path):
             print(f"patched {path.relative_to(DOCS)}")
             changed += 1

@@ -45,7 +45,7 @@
 .nw .nw-band a.nw-cta { color: #0f62fe; }
 .nw-band .nw-cta:hover { background: #edf5ff; }
 .nw .nw-band a:focus-visible { outline-color: #fff; }
-.nw-band small { display: block; font-size: 0.8125rem; color: #d0e2ff; }
+.nw-band small { display: block; font-size: 0.8125rem; color: #ffffff; }
 .nw-band__phone { width: min(300px, 78%); height: 340px; margin: 40px auto 0; padding: 8px 8px 0; background: #161616; border-radius: 44px 44px 0 0 !important; overflow: hidden; }
 .nw-band__phone img { display: block; width: 100%; height: auto; border-radius: 36px 36px 0 0 !important; }
 .nw-credits { margin-top: 64px; padding-top: 16px; border-top: 1px solid #e0e0e0; font-size: 0.8125rem; line-height: 1.5; color: #697077; }
@@ -170,4 +170,7 @@
   .nw-table:not([data-columns="2"]) tbody :is(th, td) { border: 0; padding: 3px 0; }
   .nw-table:not([data-columns="2"]) td { display: grid !important; grid-template-columns: 6.5rem 1fr; gap: 12px; }
   .nw-table:not([data-columns="2"]) td::before { content: attr(data-label); color: #697077; }
+}
+@media (max-width: 860px) {
+  .nw-sources a { display: inline-block; padding-block: 5px; }
 }

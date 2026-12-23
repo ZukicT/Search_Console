@@ -2,19 +2,26 @@
 """Local preview of the website at http://localhost:3456.
 
 Tells the browser to keep nothing, so a page is always the file as it is on disk, and shows 404.html
-for a missing page the way the live site does.
+for a missing page the way the live site does. It sends the live security headers from vercel.json, so a
+script the policy would block is blocked here too.
 """
+import json
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parents[1]
 PORT = 3456
+LIVE = json.loads((DOCS.parent / "vercel.json").read_text())["headers"][0]["headers"]
+# These two force https, which a local server does not have.
+HEADERS = [(h["key"], h["value"].replace("; upgrade-insecure-requests", "")) for h in LIVE if h["key"] != "Strict-Transport-Security"]
 
 
 class Preview(SimpleHTTPRequestHandler):
     def end_headers(self) -> None:
         self.send_header("Cache-Control", "no-store")
+        for key, value in HEADERS:
+            self.send_header(key, value)
         super().end_headers()
 
     def send_head(self):

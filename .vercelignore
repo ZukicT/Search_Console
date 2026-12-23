@@ -1,2 +1,8 @@
-# Ignore iOS app submodule – Vercel only needs api/ and docs/
-Search Console/
+# Tools and notes that are not part of the website.
+docs/node_modules
+docs/scripts
+docs/locales/overrides
+docs/WEBSITE-PAGE-STANDARD.md
+docs/app-store-description.txt
+docs/package.json
+docs/package-lock.json

@@ -6,16 +6,19 @@ See docs/WEBSITE-PAGE-STANDARD.md for layout rules.
 
 from __future__ import annotations
 
+import base64
+import hashlib
+import json
 import re
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parents[1]
 APP_STORE = "https://apps.apple.com/us/app/search-console/id6758431981"
-CSS_VERSION = "128"
+CSS_VERSION = "129"
 JS_VERSION = "49"
-PAGES_CSS_VERSION = "9"
-LOOK_CSS_VERSION = "2"
-HOME_CSS_VERSION = "4"
+PAGES_CSS_VERSION = "10"
+LOOK_CSS_VERSION = "4"
+HOME_CSS_VERSION = "5"
 LOGO_BOT = "Bot-72.png"
 
 
@@ -424,6 +427,23 @@ def sync_page(path: Path, prefix: str, *, is_home: bool) -> None:
     print(f"synced {path.relative_to(DOCS)}")
 
 
+def sync_script_policy() -> None:
+    """Let the browser run only the inline scripts these pages contain: vercel.json lists each one's hash."""
+    hashes = set()
+    for path in DOCS.rglob("*.html"):
+        if "node_modules" in path.parts:
+            continue
+        for attributes, code in re.findall(r"<script([^>]*)>(.*?)</script>", path.read_text(encoding="utf-8"), re.S):
+            if "src=" not in attributes and "ld+json" not in attributes:
+                hashes.add("'sha256-" + base64.b64encode(hashlib.sha256(code.encode()).digest()).decode() + "'")
+    config = DOCS.parent / "vercel.json"
+    text = config.read_text(encoding="utf-8")
+    sources = " ".join(["'self'", *sorted(hashes), "https://www.googletagmanager.com", "https://www.google-analytics.com"])
+    text = re.sub(r"script-src [^;]*;", lambda _: f"script-src {sources};", text, count=1)
+    json.loads(text)
+    config.write_text(text, encoding="utf-8")
+
+
 def main() -> None:
     pages = [
         (DOCS / "index.html", "", True),
@@ -452,6 +472,7 @@ def main() -> None:
     ]
     for path, prefix, is_home in pages:
         sync_page(path, prefix, is_home=is_home)
+    sync_script_policy()
 
 
 if __name__ == "__main__":

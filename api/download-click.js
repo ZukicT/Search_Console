@@ -92,5 +92,5 @@ module.exports = async function handler(req, res) {
     return res.status(500).json({ error: 'Failed to send' });
   }
 
-  return res.status(200).json({ ok: true, count: count });
+  return res.status(200).json({ ok: true });
 };

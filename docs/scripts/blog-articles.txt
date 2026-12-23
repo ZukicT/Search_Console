@@ -1,8 +1,10 @@
 @improve-search-click-through-rate
 cat: Clicks
 pub: 2026-05-29
-h1: First place gets 28.5% of the clicks. What does second get?
-stand: Barely half as much. A study of 80 million keywords shows how steep the drop is, when first place loses to second, and what two lines of text can do about it.
+h1: What is a good click rate on Google? First place gets 28.5%
+title: What Is a Good CTR on Google? 80 Million Keywords Answer
+desc: First place gets 28.5% of clicks and tenth gets 2.5%. See what a good CTR is for your position in Google Search Console, and how to raise a low one.
+stand: Second place gets barely half of that. A study of 80 million keywords shows how steep the drop is, when first place loses to second, and what two lines of text can do about it.
 tile: 28.5%|Of searchers click the first result, on average. Tenth place gets 2.5%
 photo: race|A crowd at a rail watching horses race past|The race at Lancaster, Ohio, August 1938. Everybody remembers who came first.|Ben Shahn|https://www.loc.gov/item/2017731422/
 short: Position sets your odds. Your title and description decide whether you beat them. Sort the Pages tab by CTR, lowest first,[2] pick a page people see but skip, check which searches it appears for, and rewrite its title to answer the biggest one it can honestly answer.
@@ -117,7 +119,9 @@ First place gets 28.5 percent of the clicks. But somebody is always third, and s
 @find-pages-losing-traffic
 cat: Traffic
 pub: 2026-05-29
-h1: Where did your clicks go? Five places to look
+h1: Why did my website traffic drop? Five places to look
+title: Website Traffic Dropped Suddenly? 5 Places to Look First
+desc: Your organic traffic dropped. Before you rewrite anything, check these five places in Google Search Console to find which pages lost clicks, and why.
 stand: Three pages lose traffic in the same month, for three different reasons. Only one of them is your fault. Here is how to tell which, before you rewrite anything.
 tile: 8%|Of visits led to a click on a normal result when Google showed an AI summary. Without one it was 15%
 photo: street|An empty village street with a boarded wooden shop|The main street of Lewisburg, New York, October 1941, after everyone had left.|Jack Delano|https://www.loc.gov/item/2017796445/
@@ -206,7 +210,9 @@ Do it this week, even if nothing is wrong. Especially if nothing is wrong. Write
 @catch-indexing-issues-early
 cat: Indexing
 pub: 2026-05-29
-h1: Your new page is live. Does Google know?
+h1: Why is my new page not on Google? How long it takes, and when to worry
+title: Page Not Indexed by Google? How Long It Takes, and Why
+desc: How long does Google take to index a page? What the data says, what "Crawled, currently not indexed" means, and how to check your page in one minute.
 stand: Finding a page takes Google about a day. Deciding to keep it is another matter. We follow one page through the wait, and show how to tell waiting from being ignored.
 tile: 14%|Of pages that got indexed made it in the first week, in one tool's data
 photo: catalog|A woman crouching beside a wall of library card drawers|Jewel Mazique at the card catalog, Library of Congress, about 1942. If there is no card, nobody finds the book.||https://www.loc.gov/item/2017828946/
@@ -293,8 +299,10 @@ A few quiet days are normal. A quiet month is a message, and now you know where 
 @prioritize-core-web-vitals-fixes
 cat: Speed
 pub: 2026-05-29
-h1: Half the mobile web fails Google's speed test. Which page should you fix first?
-stand: Not the slowest one. The slowest one that people actually visit. Here is how to find it, what usually makes it slow, and what a fix was worth to two companies that measured.
+h1: Core Web Vitals failed? So did half the mobile web. Here is what to fix first
+title: Core Web Vitals Assessment Failed? What to Fix First
+desc: 52% of mobile sites fail the Core Web Vitals assessment. Find the one page group worth fixing first, what usually makes it slow, and what a fix is worth.
+stand: Not the slowest page. The slowest page that people actually visit. Here is how to find it, what usually makes it slow, and what a fix was worth to two companies that measured.
 tile: 52%|Of mobile sites did not pass Core Web Vitals in 2025
 photo: queue|A long line of people waiting outside a door|Waiting at the sugar rationing board, Detroit, spring 1942. They had no other shop to go to. Your visitors do.|Arthur S. Siegel|https://www.loc.gov/item/2017844432/
 short: Take the groups marked Poor in the Core Web Vitals report, check how often each appears in search, and start with the busiest. Fix the template they share, then press Start tracking. Google watches for 28 days before it agrees.[3]
@@ -307,6 +315,7 @@ src: web.dev: Rakuten 24 case study|https://web.dev/case-studies/rakuten
 src: web.dev: the most effective ways to improve Core Web Vitals|https://web.dev/articles/top-cwv
 src: Google: page experience in Search results|https://developers.google.com/search/docs/appearance/page-experience
 src: web.dev: why lab and field data can be different|https://web.dev/articles/lab-and-field-data-differences
+src: Google: about PageSpeed Insights|https://developers.google.com/speed/docs/insights/v5/about
 ---
 There is a small ceremony that takes place in offices all over the world. Somebody opens a speed report, sees a lot of red, says a short word, and closes it again.
 If that was you, relax. You are in the majority. The Web Almanac, a yearly check-up of the web, found that 48 percent of mobile sites had good Core Web Vitals in 2025. The other 52 percent did not.[1]
@@ -314,6 +323,7 @@ If that was you, relax. You are in the majority. The Web Almanac, a yearly check
 = All three measurements|48|48%|hi
 = Main thing appears quickly|62|62%
 = Taps respond quickly|77|77%
+If PageSpeed Insights told you "Core Web Vitals assessment: failed", this is what it meant. All three measurements have to be good for at least three visits in four. Miss one, and the whole assessment fails.[8]
 The red is not really the problem, though. The problem is that there is so much of it, and a report cannot tell you which bit matters. So people do the natural thing. They fix the page they happen to look at most.
 That is very often the homepage. It is very often the wrong place to start.
 ## Three letters, three annoyances
@@ -387,7 +397,9 @@ You will still have red in the report. So does half the web. The difference is t
 @what-a-aaaa-www-and-at-mean
 cat: Domains
 pub: 2026-10-08
-h1: What do @, www, A and AAAA mean? Your DNS page in plain words
+h1: A record or AAAA? And what is @? Your DNS page in plain words
+title: A vs AAAA Record, CNAME, www and @: DNS in Plain Words
+desc: What does @ mean in DNS? What is the difference between an A record and an AAAA record? Every row on your DNS page, explained in plain words.
 stand: You came to add one line for Google and found a wall of abbreviations. Here is what each row does, which one you need, and which ones to leave well alone.
 tile: @|One character. It means the domain itself
 photo: switchboard|A telephone operator at a tall switchboard|The operator at the airport switchboard, Washington, D.C., July 1941. DNS does her job now.|Jack Delano|https://www.loc.gov/item/2017795320/
@@ -479,8 +491,10 @@ Next time it will still be a wall of abbreviations. But you will know everybody 
 @why-average-position-is-not-your-rank
 cat: Rankings
 pub: 2026-10-08
-h1: You see number 8. Google says 5. Who is right?
-stand: Both of you. You looked once, from one place. The report averages everyone who looked, and they did not all see the same page.
+h1: What does average position mean? You see 8, Google says 5
+title: What Does Average Position Mean in Google Search Console?
+desc: You search and see number 8. Google Search Console says 5. How average position is calculated, why it differs from what you see, and how to use it.
+stand: Both are true. You looked once, from one place. The report averages everyone who looked, and they did not all see the same page.
 tile: 4 to 5|Results that differ on a page of local results, depending on where you stand
 photo: crowd|Spectators on a grandstand, a fence and the ground, all watching from different places|A county fair in central Ohio, summer 1938. One show, a hundred different views of it.|Ben Shahn|https://www.loc.gov/item/2017732605/
 short: Position is the average of your highest result across every search where you appeared.[1] Your own search is one of those, shaped by where you are and what you have looked at before. Watch which way the average moves, and never quote it as a rank.
@@ -577,6 +591,8 @@ And if you must search for yourself, go ahead. Everybody does. Just do not send 
 cat: Data
 pub: 2026-10-08
 h1: Google hides the words behind almost half your clicks
+title: Anonymized Queries: Why Search Console Clicks Don't Add Up
+desc: Google Search Console hides rare searches, called anonymized queries. A study of 22 billion clicks found 47% of traffic missing from the list. Here is why.
 stand: Add up your search terms and you will always come up short. The reason has less to do with Google than with a widow in Georgia, and a file that should never have been published.
 tile: 47%|Of search traffic came from hidden searches, across 887,534 properties
 photo: mail|Three postal workers seen from behind, sorting letters|Sorting letters at the main post office, Washington, D.C., 1938. They count the mail. They do not read it.|Arthur Rothstein|https://www.loc.gov/item/2017764849/
@@ -678,7 +694,9 @@ And when somebody offers you a complete list of every search that brought you tr
 @why-search-console-and-analytics-disagree
 cat: Data
 pub: 2026-10-08
-h1: Why do two Google tools count two different yesterdays?
+h1: Search Console vs Google Analytics: why the numbers never match
+title: Search Console vs Google Analytics: Why Numbers Differ
+desc: Google Search Console says one number and Google Analytics 4 another. The reasons clicks and sessions differ, and which number to trust for what.
 stand: Search Console says one thing and Analytics another, for the same site on the same day. Follow one invented bakery through the gap, and you will never lose a meeting to it again.
 tile: 58%|Of visitors blocked Google Analytics in one test, on a very technical audience
 photo: clock|A repairman with an eyeglass working on a small clock|Staff Sergeant C. A. Jones repairs an aircraft clock, Robins Field, Georgia, July 1943.|Jack Delano|https://www.loc.gov/item/2017859823/
@@ -791,7 +809,9 @@ The railways needed one clock, because people had trains to catch. You do not ne
 @why-the-canonical-url-gets-the-click
 cat: Indexing
 pub: 2026-10-08
-h1: Google says 60% of the web is copies. Which copy gets your click?
+h1: Google chose a different canonical. Which copy gets your click?
+title: Google Chose a Different Canonical Than You? What to Do
+desc: What "Duplicate, Google chose different canonical than user" and "Alternate page with proper canonical tag" mean, which address gets the click, and the fix.
 stand: You improved one page and the traffic moved on another. Google counts a click for the address it thinks is the original, whichever one was tapped. Here is how it decides, and how to find out in a minute.
 tile: 60%|Of the internet is duplicate, according to a slide Google showed in 2022
 photo: houses|Five identical wooden houses in a row|A row of identical houses in Cincinnati, Ohio, December 1935. The mail still has to go to one of them.|Carl Mydans|https://www.loc.gov/item/2017759064/
@@ -807,6 +827,7 @@ src: Google: what is canonicalization|https://developers.google.com/search/docs/
 src: Google: how to specify a canonical URL|https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls
 src: Google: fix canonicalization issues|https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting
 src: Google: demystifying the duplicate content penalty|https://developers.google.com/search/blog/2008/09/demystifying-duplicate-content-penalty
+src: Google: page indexing report|https://support.google.com/webmasters/answer/7440203
 ---
 You spend a morning improving a page. New title, better pictures, a paragraph you are quietly proud of. A week later its row in Search Console has not moved an inch.
 Meanwhile an old version of the same page, the one you thought you had retired two years ago, is having its best week in months.
@@ -875,6 +896,14 @@ Back to the kettle. The row for the address you edited shows 12 clicks. You susp
 + If they match and the row is still quiet, this is not your problem. Look at the searches, and at whether the page is indexed at all.
 Stay on the stored result, and do not press the live test for this one. A live test cannot tell you which copy Google would choose.[5]
 For the kettle, Google selected the address without the www. That is where the other 388 clicks are. Nothing was lost. You were reading the wrong mailbox.
+## What the report calls it
+You may have arrived here with one of these messages on the screen. They sound like accusations. Two of the three are only news.
+!table Three messages about copies, translated[10]
+= In the Page indexing report|What it means|What to do
+= Alternate page with proper canonical tag|This copy points to the main page, and the main page is indexed|Nothing. This is what success looks like
+= Duplicate without user-selected canonical|Google found a copy, you never said which one you prefer, so it chose|Nothing, if it chose well. If not, state your preference
+= Duplicate, Google chose different canonical than user|You named one page, and Google indexed another|Inspect it, and compare the two pages
+Only the last one is a disagreement, and it is the one worth your time.
 ## If Google chose the wrong one
 Pick one address. Then make everything you control say the same thing.
 !table Say it once, everywhere

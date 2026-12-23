@@ -1,16 +1,9 @@
 # search-console.org - Native iOS app for Google Search Console
 # All crawlers (search engines and AI) are explicitly allowed.
-# Last updated: 2026-05-29
+# Last updated: 2026-12-23
 
 User-agent: *
 Allow: /
-Disallow: /partials/
-Disallow: /scripts/
-Disallow: /project/
-Disallow: /WEBSITE-PAGE-STANDARD.md
-Disallow: /app-store-description.txt
-Disallow: /package.json
-Disallow: /package-lock.json
 
 User-agent: Googlebot
 Allow: /

@@ -27,7 +27,7 @@ DOCS = Path(__file__).resolve().parents[1]
 SITE = "https://www.search-console.org"
 STORE = "https://apps.apple.com/us/app/search-console/id6758431981"
 UPDATED = "2026-12-23"
-NEWS_CSS_VERSION = "3"
+NEWS_CSS_VERSION = "5"
 LEAD = "why-query-totals-dont-add-up"
 BESIDE = ["improve-search-click-through-rate", "find-pages-losing-traffic"]
 
@@ -285,6 +285,23 @@ def tidy_shell(text: str, prefix: str) -> str:
     return re.sub(r' data-i18n-(?:title|description)-key="[^"]*"', "", text)
 
 
+def set_head(text: str, article: dict) -> str:
+    """The tab title, the search and sharing text, and the article's own sharing picture (og/<photo>.jpg)."""
+    title, desc = html.escape(article["title"]), html.escape(article["desc"])
+    text = re.sub(r"<title>.*?</title>", lambda _: f"<title>{title}</title>", text, count=1)
+    for name in ("og:title", "twitter:title"):
+        text = re.sub(rf'(="{name}" content=")[^"]*', lambda m: m.group(1) + title, text)
+    for name in ("description", "og:description", "twitter:description"):
+        text = re.sub(rf'(="{name}" content=")[^"]*', lambda m: m.group(1) + desc, text)
+    text = re.sub(r'"description": "[^"]*"', lambda _: f'"description": {json.dumps(article["desc"], ensure_ascii=False)}'.replace('\\"', "'"), text, count=1)
+    photo, alt = article["photo"].split("|")[:2]
+    card = f"{SITE}/og/{photo}.jpg"
+    text = re.sub(r"https://www\.search-console\.org/og/[\w-]+\.jpg(?:\?v=\d+)?", card, text)
+    for name in ("og:image:alt", "twitter:image:alt"):
+        text = re.sub(rf'(="{name}" content=")[^"]*', lambda m: m.group(1) + html.escape(alt), text)
+    return text
+
+
 def main() -> None:
     articles = parse()
     by_slug = {article["slug"]: article for article in articles}
@@ -296,7 +313,7 @@ def main() -> None:
         text = re.sub(r'("position": 3, "name": |"position": 3,\s*"name": )"[^"]*"', lambda m: m.group(1) + headline, text)
         text = re.sub(r'"dateModified": "[^"]*"', f'"dateModified": "{UPDATED}"', text)
         text = re.sub(r'(property="article:modified_time" content=")[^"]*', rf"\g<1>{UPDATED}", text)
-        path.write_text(text)
+        path.write_text(set_head(text, article))
     path = DOCS / "blog.html"
     text = tidy_shell(replace_main(path.read_text(), front_main(articles, by_slug)), "")
     posts = ",\n      ".join(json.dumps({"@type": "BlogPosting", "headline": a["h1"], "url": f"{SITE}/blog/{a['slug']}.html",
