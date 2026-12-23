@@ -9,16 +9,14 @@ from pathlib import Path
 DOCS = Path(__file__).resolve().parents[1]
 SITE = "https://www.search-console.org"
 SITEMAP = f"{SITE}/sitemap.xml"
-OG_SOCIAL_VERSION = "4"
+OG_SOCIAL_VERSION = "5"
 OG_SOCIAL_JPG = f"{SITE}/og/social-card.jpg?v={OG_SOCIAL_VERSION}"
-OG_SOCIAL_GIF = f"{SITE}/og/social-card.gif?v={OG_SOCIAL_VERSION}"
-OG_SOCIAL_WEBP = f"{SITE}/og/social-card.webp?v={OG_SOCIAL_VERSION}"
 OG_SOCIAL_ALT = (
-    "Search Console for iOS. See how your site performs in search. "
-    "Same account. Same data. Built for iPhone."
+    "Google Search Console on your iPhone. "
+    "An Overview screen with clicks, a chart and four figures."
 )
-OG_SOCIAL_WIDTH = "2064"
-OG_SOCIAL_HEIGHT = "2064"
+OG_SOCIAL_WIDTH = "1200"
+OG_SOCIAL_HEIGHT = "630"
 
 ROOT_PAGES = [
     DOCS / "index.html",
@@ -114,7 +112,7 @@ def replace_social_card_og_block(html: str) -> str:
     )
     html = re.sub(
         r'<meta name="twitter:image" content="[^"]*">',
-        f'<meta name="twitter:image" content="{OG_SOCIAL_GIF}">',
+        f'<meta name="twitter:image" content="{OG_SOCIAL_JPG}">',
         html,
     )
     return html
@@ -133,7 +131,7 @@ def ensure_twitter(html: str) -> str:
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{title}">
   <meta name="twitter:description" content="{description}">
-  <meta name="twitter:image" content="{OG_SOCIAL_GIF}">
+  <meta name="twitter:image" content="{OG_SOCIAL_JPG}">
   <meta name="twitter:image:alt" content="{OG_SOCIAL_ALT}">""".strip()
         anchor_match = re.search(r'<meta property="og:image(?::alt)?"[^>]*>', html)
         if anchor_match:
@@ -162,7 +160,7 @@ def ensure_twitter(html: str) -> str:
     if 'name="twitter:image"' in html:
         html = re.sub(
             r'<meta name="twitter:image" content="[^"]*">',
-            f'<meta name="twitter:image" content="{OG_SOCIAL_GIF}">',
+            f'<meta name="twitter:image" content="{OG_SOCIAL_JPG}">',
             html,
             count=1,
         )
@@ -172,7 +170,7 @@ def ensure_twitter(html: str) -> str:
             html = insert_after_first(
                 html,
                 tw_desc.group(0),
-                f'  <meta name="twitter:image" content="{OG_SOCIAL_GIF}">',
+                f'  <meta name="twitter:image" content="{OG_SOCIAL_JPG}">',
             )
 
     if 'name="twitter:image:alt"' not in html:

@@ -74,31 +74,32 @@
   <meta property="og:site_name" content="Search Console for iOS">
   <meta property="og:locale" content="en_US">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://www.search-console.org/sitemap.xml">
-  <meta property="og:image" content="https://www.search-console.org/og/social-card.jpg?v=4">
-  <meta property="og:image:secure_url" content="https://www.search-console.org/og/social-card.jpg?v=4">
-  <meta property="og:image:width" content="2064">
-  <meta property="og:image:height" content="2064">
+  <meta property="og:image" content="https://www.search-console.org/og/social-card.jpg?v=5">
+  <meta property="og:image:secure_url" content="https://www.search-console.org/og/social-card.jpg?v=5">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:alt" content="Search Console for iOS. See how your site performs in search. Same account. Same data. Built for iPhone.">
+  <meta property="og:image:alt" content="Google Search Console on your iPhone. An Overview screen with clicks, a chart and four figures.">
 <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Why Search Console Query Rows Do Not Add Up | Search Console blog">
   <meta name="twitter:description" content="The Queries table omits rare queries and stops at 1,000 rows. The chart total still includes them. Google documents both limits.">
-  <meta name="twitter:image" content="https://www.search-console.org/og/social-card.gif?v=4">
-  <meta name="twitter:image:alt" content="Search Console for iOS. See how your site performs in search. Same account. Same data. Built for iPhone.">
-  <link rel="stylesheet" href="../css/style.css?v=124">
-  <link rel="stylesheet" href="../css/style-pages.css?v=8">
-  <link rel="stylesheet" href="../css/blog-visuals.css?v=30">
+  <meta name="twitter:image" content="https://www.search-console.org/og/social-card.jpg?v=5">
+  <meta name="twitter:image:alt" content="Google Search Console on your iPhone. An Overview screen with clicks, a chart and four figures.">
+  <link rel="stylesheet" href="../css/style.css?v=126">
+  <link rel="stylesheet" href="../css/style-pages.css?v=9">
+  <link rel="stylesheet" href="../css/pages.css?v=2">
+  <link rel="stylesheet" href="../css/news.css?v=3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Why Search Console Query Rows Do Not Add Up",
+    "headline": "Google hides the words behind almost half your clicks",
     "description": "The Queries table omits rare queries and stops at 1,000 rows. The chart total still includes them. Google documents both limits.",
-    "image": "https://www.search-console.org/og/social-card.jpg?v=4",
+    "image": "https://www.search-console.org/og/social-card.jpg?v=5",
     "author": {"@type": "Person", "name": "Tarik Zukic", "url": "https://www.search-console.org/about.html"},
     "publisher": {"@type": "Person", "name": "Tarik Zukic", "url": "https://www.search-console.org/about.html"},
     "datePublished": "2026-10-08",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-22",
     "mainEntityOfPage": "https://www.search-console.org/blog/why-query-totals-dont-add-up.html"
   }
   </script>
@@ -109,12 +110,12 @@
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.search-console.org/"},
       {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.search-console.org/blog.html"},
-      {"@type": "ListItem", "position": 3, "name": "Why Search Console Query Rows Do Not Add Up", "item": "https://www.search-console.org/blog/why-query-totals-dont-add-up.html"}
+      {"@type": "ListItem", "position": 3, "name": "Google hides the words behind almost half your clicks", "item": "https://www.search-console.org/blog/why-query-totals-dont-add-up.html"}
     ]
   }
   </script>
 </head>
-<body class="page-guide page-blog-post" data-i18n-title-key="blogPostQueries.metaTitle" data-i18n-description-key="blogPostQueries.metaDescription">
+<body class="page-guide page-blog-post">
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main" data-i18n="aria.skipToContent">Skip to content</a>
   <header class="header">
@@ -143,9 +144,9 @@
         </button>
       </div>
     </div>
-    <div class="release-notice-banner" id="release-notice-banner" data-expires="2026-06-27T00:00:00Z" role="status">
+    <div class="release-notice-banner" id="release-notice-banner" data-expires="2027-01-15T00:00:00Z" role="status">
       <div class="container">
-        <span class="release-notice-banner-text" data-i18n="banner.releaseNotice">Version 2.5 is live. Meet Blink.</span>
+        <span class="release-notice-banner-text" data-i18n="banner.releaseNotice">Version 2.6 is on its way to the App Store.</span>
         <a href="../releases.html" class="release-notice-banner-link" data-i18n="banner.learnMore">See what changed</a>
       </div>
     </div>
@@ -168,149 +169,61 @@
     </div>
   </nav>
   </div>
-  <aside class="blog-app-promo-banner" aria-label="Search Console app promotion">
-    <div class="container">
-      <div class="blog-app-promo-banner__inner">
-        <img src="../app-icon.jpg" alt="" width="44" height="44" class="blog-app-promo-banner__icon" aria-hidden="true">
-        <div class="blog-app-promo-banner__copy">
-          <p class="blog-app-promo-banner__eyebrow" data-i18n="blog.promoEyebrow">Search Console on iPhone</p>
-          <p class="blog-app-promo-banner__title" data-i18n="blog.promoTitle">Check your data on the go</p>
-        </div>
-        <a href="https://apps.apple.com/us/app/search-console/id6758431981" class="blog-app-promo-banner__cta" target="_blank" rel="noopener" data-i18n-aria-label="nav.download">
-          <svg class="blog-app-promo-banner__cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3v12"/>
-            <path d="m7 10 5 5 5-5"/>
-            <path d="M5 21h14"/>
-          </svg>
-          <span class="blog-app-promo-banner__cta-label" data-i18n="nav.download">Download</span>
-        </a>
+
+
+<main id="main" class="nw">
+    <article class="nw-story">
+      <header class="nw-head">
+        <p class="nw-crumb"><a href="../blog.html">Blog</a> <span aria-hidden="true">/</span> Data</p>
+        <h1>Google hides the words behind almost half your clicks</h1>
+        <p class="nw-stand">Add up your search terms and you will always come up short. A study of 22 billion clicks shows how much is missing. Google says why.</p>
+        <p class="nw-byline"><span>By <a href="../about.html">Tarik Zukic</a></span> <time datetime="2026-12-22">Updated December 22, 2026</time> <span>2 min read</span></p>
+      </header>
+      <div class="nw-lead">
+        <figure><img src="../img/news/mail-800.webp" srcset="../img/news/mail-800.webp 800w, ../img/news/mail.webp 1600w" sizes="(min-width: 1000px) 900px, 100vw" width="1600" height="1066" alt="Three postal workers seen from behind, sorting letters" fetchpriority="high"><figcaption>Sorting letters at the main post office, Washington, D.C., 1938. They count the mail. They do not read it. <small>Photo: <a href="https://www.loc.gov/item/2017764849/" target="_blank" rel="noopener">Arthur Rothstein / Library of Congress</a></small></figcaption></figure>
+        <p class="nw-number"><strong>47%</strong><span>Of search traffic came from hidden searches, across 887,534 properties</span></p>
       </div>
-    </div>
-  </aside>
-<main id="main">
-    <article class="blog-article section">
-      <div class="container blog-article-layout reveal-stagger reveal-stagger--tight" data-reveal>
-        <div class="blog-article-main">
-        <p class="guide-back"><a href="../blog.html" data-i18n="blog.backToBlog">&larr; Back to blog</a></p>
-        <header class="blog-article-header">
-          <p class="blog-article-meta">
-            <span class="blog-article-category" data-i18n="blogCommon.categoryPerformance">Performance</span>
-            <time datetime="2026-10-08">October 8, 2026</time>
-          </p>
-          <h1 class="guide-title" data-i18n="blogPostQueries.title">Why Search Console Query Rows Do Not Add Up</h1>
-        </header>
-
-        <figure class="blog-visual reveal" data-reveal>
-          <figcaption class="blog-visual__caption" data-i18n="blogPostQueries.visualCaption">Illustration. The table cap is 1,000 rows. The bar length is not a measured share.</figcaption>
-          <div class="blog-visual__panel">
-            <div class="motion-cap">
-              <div class="motion-cap__row">
-                <span class="motion-cap__name" data-i18n="blogPostQueries.visualChart">Chart</span>
-                <span class="motion-cap__track"><span class="motion-cap__listed"></span><span class="motion-cap__anon"></span></span>
-                <span class="motion-cap__count" data-i18n="blogPostQueries.visualChartValue">All</span>
-              </div>
-              <div class="motion-cap__row">
-                <span class="motion-cap__name" data-i18n="blogPostQueries.visualTable">Table</span>
-                <span class="motion-cap__track"><span class="motion-cap__listed"></span></span>
-                <span class="motion-cap__count">1,000 rows</span>
-              </div>
-              <p class="motion-cap__gap" data-i18n="blogPostQueries.visualGap"><strong>Anonymized queries</strong> stay in the chart and leave the table. The table also stops at 1,000 rows.</p>
-            </div>
+      <div class="nw-body">
+        <nav class="nw-toc" aria-label="In this article"><p>In this article</p><ol><li><a href="#who-is-being-protected">Who is being protected?</a></li><li><a href="#and-then-the-list-just-stops">And then the list just stops</a></li><li><a href="#the-trap-that-catches-careful-people">The trap that catches careful people</a></li><li><a href="#so-which-number-do-you-use">So which number do you use?</a></li></ol></nav>
+        <aside class="nw-short" aria-label="The short answer"><h2>The short answer</h2><p>The chart counts everything. The table leaves out rare searches, to protect the people who typed them, and stops at 1,000 rows.<sup><a href="#source-2" aria-label="Source 2">2</a></sup><sup><a href="#source-3" aria-label="Source 3">3</a></sup> Use the chart for totals and the table for ideas, and never add up the table.</p><a class="nw-try" href="https://apps.apple.com/us/app/search-console/id6758431981" target="_blank" rel="noopener" data-cta="article-short">Check your own site on iPhone <span aria-hidden="true">&rarr;</span></a></aside>
+        <div class="nw-column">
+          <div class="nw-text">
+          <p>Try it. Export your searches, select the clicks column and read the sum. Then look at the chart. The spreadsheet is smaller. You check the dates. Still smaller.</p>
+          <p>It is not a bug, and it is not a small leak either. The SEO company Ahrefs added up 22 billion clicks from 887,534 Search Console properties in April 2025. Hidden searches made up 46.77 percent of the traffic.<sup><a href="#source-1" aria-label="Source 1">1</a></sup></p>
           </div>
-        </figure>
-        <nav class="blog-toc blog-toc--lead" data-blog-toc hidden aria-labelledby="blog-toc-lead-title-queries">
-          <p id="blog-toc-lead-title-queries" class="blog-toc__title" data-i18n="blog.contentsHeading">On this page</p>
-          <ol class="blog-toc__list"></ol>
-        </nav>
-        <div class="blog-article-body">
-        <p class="guide-body-text" data-i18n="blogPostQueries.pIntro">You add the clicks in the Queries table. The sum lands under the chart. For a minute it looks like traffic went missing.</p>
-        <p class="guide-body-text" data-i18n="blogPostQueries.pIntro2">That gap is not missing traffic. The chart is the property total. The table is a shorter list, with rare queries removed on purpose. The next question is which cut removed them.</p>
-
-        <h2 class="guide-heading" data-i18n="blogPostQueries.h2Rare">Rare queries stay in the chart and leave the table</h2>
-        <p class="guide-body-text" data-i18n="blogPostQueries.pRare">Google calls these anonymized queries. <a href="https://support.google.com/webmasters/answer/17011259" target="_blank" rel="noopener noreferrer">The dimensions article</a> says some queries are omitted from the report to protect user privacy. They are included in chart totals, unless you apply a query filter such as "queries containing" or "queries not containing".</p>
-        <p class="guide-body-text" data-i18n="blogPostQueries.pTrouble">The <a href="https://support.google.com/webmasters/answer/17010575" target="_blank" rel="noopener noreferrer">troubleshooting article</a> says the same thing as a chart-versus-table rule: on the query tab, anonymized results are omitted from the table and included in the chart totals, unless a query filter is applied.</p>
-
-        <h2 class="guide-heading" data-i18n="blogPostQueries.h2Cap">The table stops at 1,000 rows</h2>
-        <p class="guide-body-text" data-i18n="blogPostQueries.pCap">The same troubleshooting page sets a hard cap. The table can display a maximum of 1,000 rows, so some rare or long tail rows are omitted from the table and still included in the chart total. Exporting the on-screen table does not recover the rows the screen never showed.</p>
-
-        <h2 class="guide-heading" data-i18n="blogPostQueries.h2Stored">Not every query is stored</h2>
-        <p class="guide-body-text" data-i18n="blogPostQueries.pStored">Privacy filtering is not the only cut. Google says that, because of internal limits, Search Console stores and shows the most important rows. Not all queries beyond the anonymized ones appear in the table. The most complete list Google points to is the bulk data export.</p>
-
-        <h2 class="guide-heading" data-i18n="blogPostQueries.h2Filters">Two filters will not add back to the unfiltered total</h2>
-        <p class="guide-body-text" data-i18n="blogPostQueries.pFilters">Filter by page or by query, then add the "matches" total to the "does not match" total. Google says those two may not equal the unfiltered total, because anonymized queries and truncated rows are left out of both sides.</p>
-        <p class="guide-body-text" data-i18n="blogPostQueries.pFilterChart">A query filter also changes the chart. Once the filter is on, anonymized queries drop out of the chart total. A smaller chart after you type a filter is not a traffic drop.</p>
-
-        <figure class="blog-visual reveal" data-reveal>
-          <figcaption class="blog-visual__caption" data-i18n="blogPostQueries.visualCaptionFilter">Illustration. A query filter drops anonymized queries from the chart. The bar length is not a measured loss.</figcaption>
-          <div class="blog-visual__panel">
-            <div class="motion-cap motion-cap--filter">
-              <div class="motion-cap__row">
-                <span class="motion-cap__name" data-i18n="blogPostQueries.visualOpen">Open</span>
-                <span class="motion-cap__track"><span class="motion-cap__listed"></span><span class="motion-cap__anon"></span></span>
-                <span class="motion-cap__count" data-i18n="blogPostQueries.visualChartValue">All</span>
-              </div>
-              <div class="motion-cap__row motion-cap__row--filter">
-                <span class="motion-cap__name" data-i18n="blogPostQueries.visualFilter">Filter</span>
-                <span class="motion-cap__track"><span class="motion-cap__listed"></span><span class="motion-cap__anon"></span></span>
-                <span class="motion-cap__count" data-i18n="blogPostQueries.visualFilterValue">Less</span>
-              </div>
-              <p class="motion-cap__gap" data-i18n="blogPostQueries.visualFilterGap"><strong>Rare queries drop out</strong> of the chart once a query filter is on. That is not a traffic loss.</p>
-            </div>
+          <figure class="nw-figure"><figcaption>Where the clicks came from</figcaption><ul class="nw-bars"><li><span>Searches Google shows you</span><i style="--w:100.0%"></i><b>53.2%</b></li><li class=nw-hi><span>Searches Google hides</span><i style="--w:88.0%"></i><b>46.8%</b></li></ul><p>Ahrefs, 887,534 properties, 22 billion clicks, April 2025.</p></figure>
+          <div class="nw-text">
+          <p>For most sites in the study, the hidden share was somewhere between 45 and 80 percent.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> So if yours is missing more than half its words, you have not done anything wrong. You are normal.</p>
+          <h2 id="who-is-being-protected">Who is being protected?</h2>
+          <p>The people searching. If only a handful ever typed something, the words alone could point to one of them. Think of what people ask Google at two in the morning, with their own name in it.</p>
+          <p>So Google leaves rare searches out of the table. It calls them anonymized queries, and it still counts them on the chart.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> You are told that somebody came. You are not told what they asked.</p>
+          <p class="nw-pull">The gap is not lost traffic. It is somebody's privacy.</p>
+          <h2 id="and-then-the-list-just-stops">And then the list just stops</h2>
+          <p>There is a second cut. The table shows 1,000 rows and no more.<sup><a href="#source-2" aria-label="Source 2">2</a></sup> A small site may never notice. A large one can have most of its searches below the line, each worth a click or two. Exporting does not bring them back.</p>
           </div>
-        </figure>
-
-        <h2 class="guide-heading" data-i18n="blogPostQueries.h2Brand">The branded filter is a label, not a ranking change</h2>
-        <p class="guide-body-text" data-i18n="blogPostQueries.pBrand">The branded and non-branded filter splits queries by whether the search included your brand name. Google says it is not available for sites with a low number of impressions. The history is 16 months, starting from when the filter was introduced in March 2025. The labels are for information only. They do not affect ranking, and some queries can be marked branded or non-branded incorrectly.</p>
-
-        <figure class="blog-visual reveal" data-reveal>
-          <figcaption class="blog-visual__caption" data-i18n="blogPostQueries.visualCaptionBrand">Branded filter: a label, not a rank change</figcaption>
-          <div class="blog-visual__panel">
-            <div class="motion-split">
-              <div class="motion-split__cols">
-                <div class="motion-split__col motion-split__col--on"><strong data-i18n="blogPostQueries.visualBranded">Branded</strong></div>
-                <div class="motion-split__col"><strong data-i18n="blogPostQueries.visualNonBrand">Non-branded</strong></div>
-              </div>
-              <p class="motion-split__note" data-i18n="blogPostQueries.visualBrandNote">Information only. The split does not affect ranking, and some queries can be marked wrong.</p>
-            </div>
+          <figure class="nw-figure"><figcaption>Which clicks end up where</figcaption><table class="nw-table" data-columns="3"><thead><tr><th scope="col">What</th><th scope="col">On the chart</th><th scope="col">In the table</th></tr></thead><tbody><tr><th scope="row">Common searches</th><td data-label="On the chart">Yes</td><td data-label="In the table">Yes</td></tr><tr><th scope="row">Very rare searches</th><td data-label="On the chart">Yes</td><td data-label="In the table">No</td></tr><tr><th scope="row">Anything past row 1,000</th><td data-label="On the chart">Yes</td><td data-label="In the table">No</td></tr></tbody></table></figure>
+          <div class="nw-text">
+          <p>Even below that limit, Google keeps the most important rows rather than all of them. The fullest list it offers is the bulk data export.<sup><a href="#source-3" aria-label="Source 3">3</a></sup></p>
+          <h2 id="the-trap-that-catches-careful-people">The trap that catches careful people</h2>
+          <p>Now filter the report to searches containing one word. The line on the chart drops at once. Panic?</p>
+          <p>No. The moment you filter by search, the hidden ones vanish from the chart as well.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> Nothing happened to your traffic. You asked for a shorter list.</p>
+          <p>It gets better. Count the searches that contain "shoes", then the ones that do not, and add the two together. You will not get back to the whole. Google says so itself: the hidden rows are missing from both halves.<sup><a href="#source-2" aria-label="Source 2">2</a></sup></p>
           </div>
-        </figure>
-
-        <h2 class="guide-heading" data-i18n="blogPostQueries.h2Trust">What to trust</h2>
-        <p class="guide-body-text" data-i18n="blogPostQueries.pTrust">Use the chart, with no query filter, when you want total clicks and impressions. Use the table to find queries worth opening: high impressions, unexpected terms, weak CTR. Do not sum the visible rows and call the gap lost traffic. That gap is the part Google does not list.</p>
+          <aside class="nw-stat"><strong>Half + half</strong><span>Is not one, once a filter is on. Do not put that sum in a report.</span></aside>
+          <div class="nw-text">
+          <h2 id="so-which-number-do-you-use">So which number do you use?</h2>
+          <ul><li><strong>How many clicks did we get?</strong> The chart, with no search filter on.</li><li><strong>What are people looking for?</strong> The table, from the top. It is a very good sample of what matters most.</li><li><strong>How is this page doing?</strong> Filter by page, not by search.</li><li><strong>Why do the numbers not match?</strong> Send them this page.</li></ul>
+          <p>And when somebody offers you a complete list of every search that brought you traffic, ask them where they got it. Google does not have one to give.</p>
+          </div>
+          <aside class="nw-app">
+            <p>The app takes totals from the property and searches from the list, so the two are never added together by mistake.</p>
+            <a class="nw-cta" href="https://apps.apple.com/us/app/search-console/id6758431981" target="_blank" rel="noopener" data-cta="article-end"><span>Get Search Console for iPhone</span><span aria-hidden="true">&rarr;</span></a>
+            <small>An independent app, not made by Google.</small>
+          </aside>
+          <section class="nw-sources" aria-label="Sources"><h2>Sources</h2><ol><li id="source-1"><a href="https://ahrefs.com/blog/gsc-anonymized-queries/" target="_blank" rel="noopener">Ahrefs: anonymized queries study</a></li><li id="source-2"><a href="https://support.google.com/webmasters/answer/17010575" target="_blank" rel="noopener">Google: troubleshooting data discrepancies</a></li><li id="source-3"><a href="https://support.google.com/webmasters/answer/17011259" target="_blank" rel="noopener">Google: dimensions and data groupings</a></li></ol></section>
         </div>
-        <aside class="blog-sources" aria-labelledby="blog-sources-queries">
-          <h2 id="blog-sources-queries" class="blog-sources__title" data-i18n="blogCommon.sourcesTitle">Google documentation</h2>
-          <ul class="blog-sources__list">
-            <li><a href="https://support.google.com/webmasters/answer/17011259" target="_blank" rel="noopener noreferrer">Performance report (Search results): Dimensions and data groupings - Search Console Help</a></li>
-            <li><a href="https://support.google.com/webmasters/answer/17010575" target="_blank" rel="noopener noreferrer">Performance report (Search results): Troubleshooting data discrepancies - Search Console Help</a></li>
-          </ul>
-        </aside>
-        <div class="blog-related">
-          <h2 class="blog-related__title" data-i18n="blog.relatedHeading">More on the blog</h2>
-          <ul class="guide-list guide-list--related">
-            <li><a href="../blog.html" data-i18n="blog.backToBlog">Back to blog</a></li>
-            <li><a href="why-average-position-is-not-your-rank.html">Why Average Position Is Not the Rank You See</a></li>
-            <li><a href="improve-search-click-through-rate.html" data-i18n="blogPostTraffic.relatedCtr">How to Improve Search Click-Through Rate Using Query Data</a></li>
-          </ul>
-        </div>
-        </div>
-        <aside class="blog-sidebar" aria-label="Sidebar">
-          <nav class="blog-toc blog-toc--rail" data-blog-toc hidden aria-labelledby="blog-toc-rail-title-blogPostQueries">
-            <p id="blog-toc-rail-title-blogPostQueries" class="blog-toc__title" data-i18n="blog.contentsHeading">On this page</p>
-            <ol class="blog-toc__list"></ol>
-          </nav>
-          <div class="blog-app-promo">
-            <div class="blog-app-promo__inner surface-card">
-              <img src="../Bot-96.png" alt="" width="48" height="48" class="blog-app-promo__mark" aria-hidden="true">
-              <p class="blog-app-promo__eyebrow" data-i18n="blog.promoEyebrow">Search Console on iPhone</p>
-              <h2 class="blog-app-promo__title" data-i18n="blog.promoTitle">Check your data on the go</h2>
-              <p class="blog-app-promo__desc" data-i18n="blog.promoDesc">Independent iOS app connected to Google's Search Console API. Same Google account and properties, in a native app.</p>
-              <a href="https://apps.apple.com/us/app/search-console/id6758431981" class="btn btn-primary blog-app-promo__cta" target="_blank" rel="noopener" data-i18n="blog.promoCta">Get the app</a>
-              <p class="blog-app-promo__note" data-i18n="blog.promoNote">Not made by or affiliated with Google.</p>
-            </div>
-          </div>
-        </aside>
       </div>
+      <section class="nw-related"><h2>Read next</h2><div class="nw-grid"><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-search-console-and-analytics-disagree.html" tabindex="-1" aria-hidden="true"><img src="../img/news/clock-800.webp" srcset="../img/news/clock-800.webp 800w, ../img/news/clock.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Data</p><h3><a href="why-search-console-and-analytics-disagree.html">Why do two Google tools count two different yesterdays?</a></h3><p class="nw-teaser__text">Search Console says one thing and Analytics another, for the same site on the same day. Here are six reasons, starting with the one that is probably yours.</p><p class="nw-meta">3 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-average-position-is-not-your-rank.html" tabindex="-1" aria-hidden="true"><img src="../img/news/crowd-800.webp" srcset="../img/news/crowd-800.webp 800w, ../img/news/crowd.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Rankings</p><h3><a href="why-average-position-is-not-your-rank.html">You see number 8. Google says 5. Who is right?</a></h3><p class="nw-teaser__text">Both of you. You looked once, from one place. The report averages everyone who looked, and they did not all see the same page.</p><p class="nw-meta">2 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="improve-search-click-through-rate.html" tabindex="-1" aria-hidden="true"><img src="../img/news/race-800.webp" srcset="../img/news/race-800.webp 800w, ../img/news/race.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Clicks</p><h3><a href="improve-search-click-through-rate.html">First place gets 28.5% of the clicks. What does second get?</a></h3><p class="nw-teaser__text">Barely half as much. A study of 80 million keywords shows how steep the drop is, and why your two lines of text matter more than you think.</p><p class="nw-meta">3 min read</p></div></article></div></section>
     </article>
   </main>
   <footer class="footer">
@@ -334,7 +247,7 @@
         <div class="footer-download-copy">
           <span class="footer-eyebrow" data-i18n="footer.getApp">Get the app</span>
           <p class="footer-download-title" data-i18n="footer.downloadTitle">Take Search Console with you</p>
-          <p class="footer-download-desc" data-i18n="footer.downloadDesc">3-day free trial. Pro unlocks every property and Blink.</p>
+          <p class="footer-download-desc" data-i18n="footer.downloadDesc">Free to see your last 7 days. Pro unlocks the rest.</p>
         </div>
         <a href="https://apps.apple.com/us/app/search-console/id6758431981" class="btn btn-primary footer-app-cta" target="_blank" rel="noopener" data-i18n="footer.downloadAppStore">Download on the App Store</a>
       </div>
@@ -415,13 +328,9 @@
         </div>
       </div>
     </div></footer>
-  <script src="../js/hero-dot-wave.js?v=47" defer></script>
-  <script src="../js/blog-visuals.js?v=57" defer></script>
   <script src="../js/site-ui.js?v=48" defer></script>
-  <script src="../js/i18n.js?v=47" defer></script>
-  <script src="../js/blog-toc.js?v=5" defer></script>
-  <script src="../js/site-chrome-scripts.js?v=47" defer></script>
-  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
-  <script defer src="/_vercel/insights/script.js"></script>
+  <script src="../js/i18n.js?v=48" defer></script>
+  <script src="../js/site-chrome-scripts.js?v=48" defer></script>
+  <script>if (window.SitePrivacy && window.SitePrivacy.allowed) { window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); }; var vaScript = document.createElement('script'); vaScript.defer = true; vaScript.src = '/_vercel/insights/script.js'; document.head.appendChild(vaScript); }</script>
 </body>
 </html>

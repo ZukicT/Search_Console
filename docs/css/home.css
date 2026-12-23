@@ -1,0 +1,125 @@
+/* Home page only. Two-line headlines (light, then semibold), one idea per section, real pictures of the app. */
+.hp-wrap { max-width: calc(var(--layout-wide) + 2 * var(--layout-gutter)); margin: 0 auto; padding: 0 var(--layout-gutter); }
+.hp h1, .hp h2 { font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: inherit; margin: 0; text-wrap: balance; }
+.hp h1 { font-size: clamp(2.5rem, 5.2vw, 4rem); }
+.hp h2 { font-size: clamp(2rem, 3.8vw, 3rem); }
+.hp h1 span, .hp h2 span { display: block; }
+.hp h1 span + span, .hp h2 span + span { font-weight: 600; }
+.hp-lead { font-size: 1.125rem; line-height: 1.55; margin-top: 20px; max-width: 34rem; text-wrap: pretty; }
+.hp-sec { padding: clamp(64px, 8vw, 112px) 0; }
+.hp-sec--grey { background: #f2f4f8; }
+.hp-sec--navy { background: #001141; color: #fff; }
+.hp-sec--blue, .hp-hero { background: var(--accent); color: #fff; }
+.hp-sec .hp-lead { color: var(--muted); }
+.hp-sec--navy .hp-lead, .hp-sec--blue .hp-lead { color: #d0e2ff; }
+
+/* Buttons: 52px high, square, label left and arrow right, like the app. */
+.hp-cta { display: flex; justify-content: space-between; align-items: center; gap: 32px; min-height: 52px; padding: 0 16px; min-width: 280px; font-size: 1rem; font-weight: 500; text-decoration: none; background: #fff; color: var(--accent); transition: background 0.12s; }
+.hp-cta:hover { background: #edf5ff; }
+.hp-cta:active { background: #d0e2ff; }
+.hp-cta:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.hp-cta--blue { background: var(--accent); color: #fff; }
+.hp-cta--blue:hover { background: #0043ce; }
+.hp-cta--blue:active { background: #002d9c; }
+.hp-cta--blue:focus-visible { outline-color: var(--accent); }
+
+.hp-hero { overflow: hidden; }
+.hp-hero .hp-wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 48px; align-items: center; }
+.hp-hero__copy { padding: 72px 0; }
+.hp-hero .hp-lead { color: #fff; }
+.hp-get { display: flex; align-items: center; gap: 24px; margin-top: 32px; }
+.hp-note { font-size: 0.8125rem; margin-top: 16px; color: #d0e2ff; max-width: 30rem; }
+.hp-qr { display: flex; align-items: center; gap: 12px; font-size: 0.8125rem; line-height: 1.35; max-width: 190px; }
+.hp-qr img { width: 84px; height: 84px; flex: none; }
+
+/* A phone: ink edge and the screen's own rounded corners. The only round shape on the page. */
+.hp-phone { width: 100%; max-width: 330px; border: 8px solid #161616; border-radius: 52px !important; overflow: hidden; background: #fff; }
+.hp-phone img { display: block; width: 100%; height: auto; }
+.hp-hero__phones { position: relative; height: 620px; align-self: end; }
+.hp-hero__phones .hp-phone { position: absolute; top: 56px; }
+.hp-hero__phones .hp-phone:first-child { right: 0; top: 128px; max-width: 280px; }
+.hp-hero__phones .hp-phone:last-child { left: 0; }
+
+.hp-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 7vw, 96px); align-items: center; }
+.hp-row--flip > :first-child { order: 2; }
+/* The top of the screen says it all: the rest of the phone runs off the section. */
+.hp-crop { height: 560px; overflow: hidden; display: flex; justify-content: center; }
+.hp-crop .hp-phone { align-self: flex-start; }
+/* Shows the lower half of the screen instead, running up out of the section. */
+.hp-sec--low { padding-top: 0; padding-bottom: clamp(64px, 8vw, 112px); }
+.hp-sec--low .hp-crop .hp-phone { align-self: flex-end; }
+.hp-sec--low .hp-copy { padding: clamp(64px, 8vw, 112px) 0 0; }
+.hp-sec--crop { padding-bottom: 0; }
+.hp-sec--crop .hp-copy { padding-bottom: clamp(64px, 8vw, 112px); }
+
+.hp-pages { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 56px; max-width: 900px; }
+.hp-pages img { display: block; width: 100%; height: auto; }
+.hp-pages img:first-child { outline: 1px solid #0f62fe; }
+.hp-widgets { display: grid; gap: 20px; }
+.hp-widgets img { display: block; width: 100%; max-width: 440px; height: auto; margin-left: auto; }
+
+.hp-list { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 32px; }
+.hp-list li { border-top: 1px solid var(--line); padding: 18px 0; font-size: 1.0625rem; }
+
+.hp-plans { width: 100%; border-collapse: collapse; margin-top: 40px; font-size: 1rem; }
+.hp-plans th, .hp-plans td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+.hp-plans th:not(:first-child), .hp-plans td { width: 22%; padding-left: 16px; }
+.hp-plans thead th, .hp-plans thead td { font-weight: 600; border-bottom: 1px solid var(--ink); }
+.hp-plans .hp-pro { background: var(--accent-soft); }
+.hp-plans svg { width: 20px; height: 20px; color: var(--accent); display: block; }
+.hp-plans .hp-none { color: #697077; }
+.hp-plans-foot { display: flex; align-items: center; gap: 32px; margin-top: 32px; }
+.hp-plans-foot p { font-size: 0.875rem; color: var(--muted); max-width: 36rem; }
+.hp-faq { margin-top: 32px; border-top: 1px solid var(--line); }
+.hp-faq details { border-bottom: 1px solid var(--line); }
+.hp-faq summary { cursor: pointer; padding: 18px 0; font-size: 1.0625rem; font-weight: 500; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.hp-faq summary::-webkit-details-marker { display: none; }
+.hp-faq summary::after { content: "+"; font-weight: 300; font-size: 1.5rem; line-height: 1; color: var(--accent); }
+.hp-faq details[open] summary::after { content: "\2212"; }
+.hp-faq p { padding: 0 40px 22px 0; color: var(--muted); font-size: 1rem; line-height: 1.6; max-width: 46rem; }
+.hp-more { display: inline-flex; min-height: 44px; align-items: center; margin-top: 16px; color: var(--accent); font-weight: 500; }
+
+/* What makes people hesitate before they connect an account, answered under the first button. */
+.hp-trust { border-bottom: 1px solid #e0e0e0; }
+.hp-trust ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; list-style: none; padding-block: 28px; }
+.hp-trust strong { display: block; font-size: 1.0625rem; font-weight: 600; }
+.hp-trust li > span { display: block; margin-top: 4px; font-size: 0.9375rem; line-height: 1.5; color: #525252; }
+
+/* The same question, answered in both places. */
+.hp-intro { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px clamp(40px, 7vw, 96px); align-items: end; }
+.hp-intro .hp-lead { margin: 0; }
+.hp-versus { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; margin-top: clamp(32px, 5vw, 64px); }
+.hp-versus > div { padding: 28px clamp(20px, 3vw, 40px) 40px 0; border-top: 1px solid #161616; }
+.hp-versus > .hp-versus__app { padding-left: clamp(20px, 3vw, 40px); padding-right: clamp(20px, 3vw, 40px); background: var(--accent); border-color: var(--accent); color: #fff; }
+.hp-versus h3 { font-size: 1rem; font-weight: 600; }
+.hp-versus ol { list-style: none; margin: 16px 0 0; padding: 0; counter-reset: s; }
+.hp-versus li { counter-increment: s; display: flex; gap: 20px; padding: 13px 0; border-top: 1px solid #e0e0e0; font-size: clamp(1.0625rem, 1.5vw, 1.25rem); line-height: 1.4; }
+.hp-versus li::before { content: counter(s); min-width: 1ch; color: #697077; }
+.hp-versus__app li { border-color: rgb(255 255 255 / 0.35); font-weight: 600; }
+.hp-versus__app li::before { color: #d0e2ff; font-weight: 400; }
+.hp-versus__app img { display: block; width: 100%; height: auto; margin-top: 20px; }
+.hp-report__cta { width: fit-content; margin-top: 48px; }
+
+@media (max-width: 800px) {
+  .hp-hero .hp-wrap, .hp-row { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .hp-row--flip > :first-child { order: 0; }
+  .hp-trust ul { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .hp-intro, .hp-versus { grid-template-columns: minmax(0, 1fr); }
+  .hp-versus > div { padding-right: 0; }
+  .hp-versus > .hp-versus__app { margin-inline: calc(-1 * var(--layout-gutter)); padding-inline: var(--layout-gutter); }
+  .hp-report__cta { width: 100%; }
+  .hp-hero__copy { padding: 40px 0 0; }
+  .hp-cta { width: 100%; }
+  .hp-qr { display: none; }
+  .hp-hero__phones { height: 440px; }
+  .hp-hero__phones .hp-phone:last-child { top: 0; left: 50%; transform: translateX(-50%); }
+  .hp-hero__phones .hp-phone:first-child { display: none; }
+  .hp-sec--crop .hp-copy { padding-bottom: 0; }
+  .hp-crop { height: 460px; }
+  .hp-pages { grid-template-columns: minmax(0, 1fr); margin-top: 40px; }
+  .hp-widgets img { margin: 0 auto; }
+  .hp-list { grid-template-columns: minmax(0, 1fr); }
+  .hp-plans { font-size: 0.9375rem; }
+  .hp-plans th:not(:first-child), .hp-plans td { padding-left: 12px; }
+  .hp-plans-foot { flex-direction: column; align-items: stretch; gap: 16px; }
+}

@@ -23,7 +23,7 @@ EXCLUDE_FILES = {"404.html"}
 
 HOMEPAGE_IMAGES = [
     {
-        "loc": f"{SITE_ORIGIN}/AppAssetsWebsite/Image1.imageset/Image1.png",
+        "loc": f"{SITE_ORIGIN}/img/overview.webp",
         "title": "Search Console iOS app overview dashboard on iPhone",
         "caption": "Overview dashboard with site visits and performance summary",
     },

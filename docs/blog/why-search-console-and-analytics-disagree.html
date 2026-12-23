@@ -74,31 +74,32 @@
   <meta property="og:site_name" content="Search Console for iOS">
   <meta property="og:locale" content="en_US">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://www.search-console.org/sitemap.xml">
-  <meta property="og:image" content="https://www.search-console.org/og/social-card.jpg?v=4">
-  <meta property="og:image:secure_url" content="https://www.search-console.org/og/social-card.jpg?v=4">
-  <meta property="og:image:width" content="2064">
-  <meta property="og:image:height" content="2064">
+  <meta property="og:image" content="https://www.search-console.org/og/social-card.jpg?v=5">
+  <meta property="og:image:secure_url" content="https://www.search-console.org/og/social-card.jpg?v=5">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:alt" content="Search Console for iOS. See how your site performs in search. Same account. Same data. Built for iPhone.">
+  <meta property="og:image:alt" content="Google Search Console on your iPhone. An Overview screen with clicks, a chart and four figures.">
 <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Why Search Console &amp; Analytics Disagree | Search Console">
   <meta name="twitter:description" content="Search Console clicks and Analytics sessions diverge for documented reasons: privacy cuts, duplicates, a 2 to 3 day lag, Pacific Time, and JavaScript.">
-  <meta name="twitter:image" content="https://www.search-console.org/og/social-card.gif?v=4">
-  <meta name="twitter:image:alt" content="Search Console for iOS. See how your site performs in search. Same account. Same data. Built for iPhone.">
-  <link rel="stylesheet" href="../css/style.css?v=124">
-  <link rel="stylesheet" href="../css/style-pages.css?v=8">
-  <link rel="stylesheet" href="../css/blog-visuals.css?v=30">
+  <meta name="twitter:image" content="https://www.search-console.org/og/social-card.jpg?v=5">
+  <meta name="twitter:image:alt" content="Google Search Console on your iPhone. An Overview screen with clicks, a chart and four figures.">
+  <link rel="stylesheet" href="../css/style.css?v=126">
+  <link rel="stylesheet" href="../css/style-pages.css?v=9">
+  <link rel="stylesheet" href="../css/pages.css?v=2">
+  <link rel="stylesheet" href="../css/news.css?v=3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Why Search Console Clicks and Analytics Do Not Match",
+    "headline": "Why do two Google tools count two different yesterdays?",
     "description": "Search Console clicks and Analytics sessions diverge for documented reasons: privacy cuts, duplicates, a 2 to 3 day lag, Pacific Time, and JavaScript.",
-    "image": "https://www.search-console.org/og/social-card.jpg?v=4",
+    "image": "https://www.search-console.org/og/social-card.jpg?v=5",
     "author": {"@type": "Person", "name": "Tarik Zukic", "url": "https://www.search-console.org/about.html"},
     "publisher": {"@type": "Person", "name": "Tarik Zukic", "url": "https://www.search-console.org/about.html"},
     "datePublished": "2026-10-08",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-22",
     "mainEntityOfPage": "https://www.search-console.org/blog/why-search-console-and-analytics-disagree.html"
   }
   </script>
@@ -109,12 +110,12 @@
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.search-console.org/"},
       {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.search-console.org/blog.html"},
-      {"@type": "ListItem", "position": 3, "name": "Why Search Console Clicks and Analytics Do Not Match", "item": "https://www.search-console.org/blog/why-search-console-and-analytics-disagree.html"}
+      {"@type": "ListItem", "position": 3, "name": "Why do two Google tools count two different yesterdays?", "item": "https://www.search-console.org/blog/why-search-console-and-analytics-disagree.html"}
     ]
   }
   </script>
 </head>
-<body class="page-guide page-blog-post" data-i18n-title-key="blogPostAnalytics.metaTitle" data-i18n-description-key="blogPostAnalytics.metaDescription">
+<body class="page-guide page-blog-post">
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main" data-i18n="aria.skipToContent">Skip to content</a>
   <header class="header">
@@ -143,9 +144,9 @@
         </button>
       </div>
     </div>
-    <div class="release-notice-banner" id="release-notice-banner" data-expires="2026-06-27T00:00:00Z" role="status">
+    <div class="release-notice-banner" id="release-notice-banner" data-expires="2027-01-15T00:00:00Z" role="status">
       <div class="container">
-        <span class="release-notice-banner-text" data-i18n="banner.releaseNotice">Version 2.5 is live. Meet Blink.</span>
+        <span class="release-notice-banner-text" data-i18n="banner.releaseNotice">Version 2.6 is on its way to the App Store.</span>
         <a href="../releases.html" class="release-notice-banner-link" data-i18n="banner.learnMore">See what changed</a>
       </div>
     </div>
@@ -168,147 +169,66 @@
     </div>
   </nav>
   </div>
-  <aside class="blog-app-promo-banner" aria-label="Search Console app promotion">
-    <div class="container">
-      <div class="blog-app-promo-banner__inner">
-        <img src="../app-icon.jpg" alt="" width="44" height="44" class="blog-app-promo-banner__icon" aria-hidden="true">
-        <div class="blog-app-promo-banner__copy">
-          <p class="blog-app-promo-banner__eyebrow" data-i18n="blog.promoEyebrow">Search Console on iPhone</p>
-          <p class="blog-app-promo-banner__title" data-i18n="blog.promoTitle">Check your data on the go</p>
-        </div>
-        <a href="https://apps.apple.com/us/app/search-console/id6758431981" class="blog-app-promo-banner__cta" target="_blank" rel="noopener" data-i18n-aria-label="nav.download">
-          <svg class="blog-app-promo-banner__cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3v12"/>
-            <path d="m7 10 5 5 5-5"/>
-            <path d="M5 21h14"/>
-          </svg>
-          <span class="blog-app-promo-banner__cta-label" data-i18n="nav.download">Download</span>
-        </a>
+
+
+<main id="main" class="nw">
+    <article class="nw-story">
+      <header class="nw-head">
+        <p class="nw-crumb"><a href="../blog.html">Blog</a> <span aria-hidden="true">/</span> Data</p>
+        <h1>Why do two Google tools count two different yesterdays?</h1>
+        <p class="nw-stand">Search Console says one thing and Analytics another, for the same site on the same day. Here are six reasons, starting with the one that is probably yours.</p>
+        <p class="nw-byline"><span>By <a href="../about.html">Tarik Zukic</a></span> <time datetime="2026-12-22">Updated December 22, 2026</time> <span>3 min read</span></p>
+      </header>
+      <div class="nw-lead">
+        <figure><img src="../img/news/clock-800.webp" srcset="../img/news/clock-800.webp 800w, ../img/news/clock.webp 1600w" sizes="(min-width: 1000px) 900px, 100vw" width="1600" height="1066" alt="A repairman with an eyeglass working on a small clock" fetchpriority="high"><figcaption>Staff Sergeant C. A. Jones repairs an aircraft clock, Robins Field, Georgia, July 1943. <small>Photo: <a href="https://www.loc.gov/item/2017859823/" target="_blank" rel="noopener">Jack Delano / Library of Congress</a></small></figcaption></figure>
+        <p class="nw-number"><strong>58%</strong><span>Of visitors blocked Google Analytics in one test, on a very technical audience</span></p>
       </div>
-    </div>
-  </aside>
-<main id="main">
-    <article class="blog-article section">
-      <div class="container blog-article-layout reveal-stagger reveal-stagger--tight" data-reveal>
-        <div class="blog-article-main">
-        <p class="guide-back"><a href="../blog.html" data-i18n="blog.backToBlog">&larr; Back to blog</a></p>
-        <header class="blog-article-header">
-          <p class="blog-article-meta">
-            <span class="blog-article-category" data-i18n="blogCommon.categoryPerformance">Performance</span>
-            <time datetime="2026-10-08">October 8, 2026</time>
-          </p>
-          <h1 class="guide-title" data-i18n="blogPostAnalytics.title">Why Search Console Clicks and Analytics Do Not Match</h1>
-        </header>
-
-        <figure class="blog-visual reveal" data-reveal>
-          <figcaption class="blog-visual__caption" data-i18n="blogPostAnalytics.visualCaption">Five reasons Google gives for the gap</figcaption>
-          <div class="blog-visual__panel">
-            <div class="motion-reasons">
-              <div class="motion-reasons__row" style="--i: 0"><span class="motion-reasons__mark" aria-hidden="true"></span><span data-i18n="blogPostAnalytics.visualPrivacy">Privacy: rare queries are omitted</span></div>
-              <div class="motion-reasons__row" style="--i: 1"><span class="motion-reasons__mark" aria-hidden="true"></span><span data-i18n="blogPostAnalytics.visualDupes">Processing: duplicates are removed</span></div>
-              <div class="motion-reasons__row" style="--i: 2"><span class="motion-reasons__mark" aria-hidden="true"></span><span data-i18n="blogPostAnalytics.visualLag">Lag: usually 2 to 3 days</span><span class="motion-cap__count" data-i18n="blogPostAnalytics.visualLagTag">Wait</span></div>
-              <div class="motion-reasons__row" style="--i: 3"><span class="motion-reasons__mark" aria-hidden="true"></span><span data-i18n="blogPostAnalytics.visualZone">Clock: daily dates use Pacific Time</span></div>
-              <div class="motion-reasons__row" style="--i: 4"><span class="motion-reasons__mark" aria-hidden="true"></span><span data-i18n="blogPostAnalytics.visualJs">Analytics only counts JavaScript</span></div>
-            </div>
+      <div class="nw-body">
+        <nav class="nw-toc" aria-label="In this article"><p>In this article</p><ol><li><a href="#1-the-script-never-ran">1. The script never ran</a></li><li><a href="#2-the-clock-is-in-california">2. The clock is in California</a></li><li><a href="#3-yesterday-is-not-finished">3. Yesterday is not finished</a></li><li><a href="#4-some-searches-are-left-out">4. Some searches are left out</a></li><li><a href="#5-copies-are-removed">5. Copies are removed</a></li><li><a href="#6-they-do-not-agree-on-what-a-click-is">6. They do not agree on what a click is</a></li><li><a href="#how-to-end-the-meeting">How to end the meeting</a></li></ol></nav>
+        <aside class="nw-short" aria-label="The short answer"><h2>The short answer</h2><p>They count different things. Search Console counts clicks on a result, inside Google. Analytics counts visits, if its script is allowed to run.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> Add a delay of two to three days, a clock set to Pacific Time and some hidden data, and a match would be a coincidence.</p><a class="nw-try" href="https://apps.apple.com/us/app/search-console/id6758431981" target="_blank" rel="noopener" data-cta="article-short">Check your own site on iPhone <span aria-hidden="true">&rarr;</span></a></aside>
+        <div class="nw-column">
+          <div class="nw-text">
+          <p>Somebody in a meeting has both tabs open. One says 1,240. The other says 1,105. And now the meeting is about that.</p>
+          <p>The numbers are invented. The meeting is not. Before anybody reinstalls a tag, look at where the two tools are standing.</p>
           </div>
-        </figure>
-        <nav class="blog-toc blog-toc--lead" data-blog-toc hidden aria-labelledby="blog-toc-lead-title-analytics">
-          <p id="blog-toc-lead-title-analytics" class="blog-toc__title" data-i18n="blog.contentsHeading">On this page</p>
-          <ol class="blog-toc__list"></ol>
-        </nav>
-        <div class="blog-article-body">
-        <p class="guide-body-text" data-i18n="blogPostAnalytics.pIntro">You pull yesterday in Search Console and yesterday in Analytics. The click count and the session count are not the same, and neither screen shows an error.</p>
-        <p class="guide-body-text" data-i18n="blogPostAnalytics.pIntro2">Google lists the reasons they diverge. A broken tag can still be real. It is not the first explanation. The question is which of those reasons is sitting in front of you.</p>
-
-        <h2 class="guide-heading" data-i18n="blogPostAnalytics.h2Privacy">Privacy removes some queries</h2>
-        <p class="guide-body-text" data-i18n="blogPostAnalytics.pPrivacy">The <a href="https://support.google.com/webmasters/answer/17010575" target="_blank" rel="noopener noreferrer">troubleshooting page</a> says the Performance report does not show all data, to protect user privacy. One example: it omits some queries that are searched a very small number of times. The page names Analytics as a tool that can disagree for that reason.</p>
-
-        <h2 class="guide-heading" data-i18n="blogPostAnalytics.h2Dupes">Search Console drops duplicates</h2>
-        <p class="guide-body-text" data-i18n="blogPostAnalytics.pDupes">The same page says some processing of the source data can make the stats differ from other tools. The example it gives is eliminating duplicates. A separate rule, on the <a href="https://support.google.com/webmasters/answer/7042828" target="_blank" rel="noopener noreferrer">impressions article</a>, is inside Search Console: clicking a result, returning, and clicking the same link again counts as one click. Clicking a different link counts once per link.</p>
-
-        <h2 class="guide-heading" data-i18n="blogPostAnalytics.h2Lag">The clicks usually land 2 to 3 days later</h2>
-        <p class="guide-body-text" data-i18n="blogPostAnalytics.pLag">The troubleshooting page says collected Performance data is usually available in 2 to 3 days. A recent day can still be missing, or only partly present, in Search Console.</p>
-        <p class="guide-body-text" data-i18n="blogPostAnalytics.pPrelim">Newer points can also be preliminary. The <a href="https://support.google.com/webmasters/answer/17011364" target="_blank" rel="noopener noreferrer">data article</a> says that means the numbers are still being collected and may change in the next few hours. Preliminary data is drawn as a dotted line. The report shows complete days by default. You only see a partial day when you pick it in the date filter, and that is usually today, sometimes yesterday.</p>
-
-        <figure class="blog-visual reveal" data-reveal>
-          <figcaption class="blog-visual__caption" data-i18n="blogPostAnalytics.visualCaptionClock">Lag and the clock Search Console uses</figcaption>
-          <div class="blog-visual__panel">
-            <div class="motion-clock">
-              <div class="motion-clock__days">
-                <div class="motion-clock__day">0<span data-i18n="blogPostAnalytics.visualClicks">Search clicks</span></div>
-                <div class="motion-clock__day motion-clock__day--wait">1<span data-i18n="blogPostAnalytics.visualLagTag">Wait</span></div>
-                <div class="motion-clock__day motion-clock__day--wait">2<span data-i18n="blogPostAnalytics.visualLagTag">Wait</span></div>
-                <div class="motion-clock__day motion-clock__day--in">PT<span data-i18n="blogPostAnalytics.visualPt">Daily date label</span></div>
-              </div>
-              <p class="motion-clock__note" data-i18n="blogPostAnalytics.visualDays">Days until data shows</p>
-            </div>
+          <ul class="nw-facts" data-count="2"><li><strong>Search Console</strong><h3>Stands at the door</h3><p>It counts the click on your result, before your page has even loaded.</p></li><li><strong>Analytics</strong><h3>Stands inside</h3><p>It counts a visit, once its script has run in the visitor's browser.</p></li></ul>
+          <div class="nw-text">
+          <p>Between the door and the room, people go missing. Here is where.</p>
+          <h2 id="1-the-script-never-ran">1. The script never ran</h2>
+          <p>Google says it plainly: Analytics only tracks people whose browser runs JavaScript.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> And plenty of browsers are told not to run that particular script.</p>
+          <p>How many? Plausible, which sells a rival to Google Analytics, compared the two on one site in 2021. Google's script missed 58 percent of visitors.<sup><a href="#source-5" aria-label="Source 5">5</a></sup></p>
           </div>
-        </figure>
-
-        <h2 class="guide-heading" data-i18n="blogPostAnalytics.h2Zone">Daily totals use Pacific Time</h2>
-        <p class="guide-body-text" data-i18n="blogPostAnalytics.pZone">Except for the 24-hour view, the Performance report tracks and labels each day in Pacific Time. The troubleshooting page says that if another system uses a different time zone, the daily views may not match. The <a href="https://support.google.com/webmasters/answer/17011259" target="_blank" rel="noopener noreferrer">dimensions article</a> adds the exception: the 24-hour view uses the browser's local time. Every other view stays on Pacific Time.</p>
-
-        <h2 class="guide-heading" data-i18n="blogPostAnalytics.h2Js">Analytics misses people without JavaScript</h2>
-        <p class="guide-body-text" data-i18n="blogPostAnalytics.pJs">The troubleshooting page names Analytics. It tracks traffic only from users who have JavaScript enabled in the browser. Search Console counts the click on the search result. A visit with JavaScript off can be a click in Search Console and absent in Analytics.</p>
-
-        <figure class="blog-visual reveal" data-reveal>
-          <figcaption class="blog-visual__caption" data-i18n="blogPostAnalytics.visualCaptionPair">Two products, two counts</figcaption>
-          <div class="blog-visual__panel">
-            <div class="motion-pair">
-              <div class="motion-pair__row">
-                <span class="motion-pair__name" data-i18n="blogPostAnalytics.visualClicks">Search clicks</span>
-                <span class="motion-pair__track"><span class="motion-pair__fill motion-pair__fill--full"></span></span>
-                <span class="motion-pair__count" data-i18n="blogPostQueries.visualChartValue">All</span>
-              </div>
-              <div class="motion-pair__row">
-                <span class="motion-pair__name" data-i18n="blogPostAnalytics.visualSessions">Analytics sessions</span>
-                <span class="motion-pair__track"><span class="motion-pair__fill motion-pair__fill--short"></span></span>
-                <span class="motion-pair__count">JS</span>
-              </div>
-              <p class="motion-pair__gap" data-i18n="blogPostAnalytics.visualPairNote">Search Console counts the search click. Analytics, in Google's example, counts users with JavaScript enabled. The shorter bar is a drawing of that difference, not a measured gap.</p>
-            </div>
+          <aside class="nw-stat"><strong>58%</strong><span>Of visitors blocked Google Analytics. They came from Hacker News and Reddit, so expect far fewer on a bakery's website.<sup><a href="#source-5" aria-label="Source 5">5</a></sup></span></aside>
+          <div class="nw-text">
+          <p>Read that with both eyebrows up: a competitor, one site, very technical readers. But the direction is right. The more technical your audience, the more Analytics misses.</p>
+          <h2 id="2-the-clock-is-in-california">2. The clock is in California</h2>
+          <p>Except in the 24-hour view, each day in the report runs on Pacific Time.<sup><a href="#source-1" aria-label="Source 1">1</a></sup><sup><a href="#source-3" aria-label="Source 3">3</a></sup> If you work in Berlin, your Tuesday usually starts nine hours before Google's does.</p>
+          <p>Over a month, nobody notices. Over one day, during a sale, it can move a whole morning into another column.</p>
+          <h2 id="3-yesterday-is-not-finished">3. Yesterday is not finished</h2>
+          <p>Search Console usually takes two to three days to collect a day.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> The dotted line at the end of the chart marks figures that can still change.<sup><a href="#source-2" aria-label="Source 2">2</a></sup> Compare yesterday with yesterday and you are holding a book against a draft.</p>
+          <p class="nw-pull">The most argued-about number in the report is usually the least finished one.</p>
+          <h2 id="4-some-searches-are-left-out">4. Some searches are left out</h2>
+          <p>To protect people's privacy, searches made only a handful of times are omitted from the lists.<sup><a href="#source-1" aria-label="Source 1">1</a></sup> If you add up search terms instead of reading the chart, you start short.</p>
+          <h2 id="5-copies-are-removed">5. Copies are removed</h2>
+          <p>Google also cleans up its data, for example by removing duplicates, and says that this can make it differ from other tools.<sup><a href="#source-1" aria-label="Source 1">1</a></sup></p>
+          <h2 id="6-they-do-not-agree-on-what-a-click-is">6. They do not agree on what a click is</h2>
+          <p>Click a result, go back, click the same one again. Search Console calls that one click.<sup><a href="#source-4" aria-label="Source 4">4</a></sup> Analytics follows its own rules about sessions. Neither is mistaken. They were never counting the same event.</p>
           </div>
-        </figure>
-
-        <h2 class="guide-heading" data-i18n="blogPostAnalytics.h2Use">What to compare instead</h2>
-        <p class="guide-body-text" data-i18n="blogPostAnalytics.pUse">Use Search Console for the search result: clicks, impressions, queries, pages. Use Analytics for what happened after the visit. When you do line them up, wait until the Search Console day is no longer dotted, and remember the day boundary is Pacific Time. A mismatch on those terms is the documented behavior.</p>
+          <figure class="nw-figure"><figcaption>Which one should you quote?</figcaption><table class="nw-table" data-columns="2"><thead><tr><th scope="col">The question</th><th scope="col">Ask</th></tr></thead><tbody><tr><th scope="row">How often did we show up in Google?</th><td data-label="Ask">Search Console</td></tr><tr><th scope="row">What did people search for?</th><td data-label="Ask">Search Console</td></tr><tr><th scope="row">What did they do on the site?</th><td data-label="Ask">Analytics</td></tr><tr><th scope="row">Did they buy anything?</th><td data-label="Ask">Analytics</td></tr><tr><th scope="row">Is our tag broken?</th><td data-label="Ask">Both, side by side, over weeks</td></tr></tbody></table></figure>
+          <div class="nw-text">
+          <h2 id="how-to-end-the-meeting">How to end the meeting</h2>
+          <p>Stop looking for a match. Look at the gap instead. If Analytics is usually a tenth lower, then a tenth lower is healthy, and nobody has to do anything.</p>
+          <p>Compare weeks, not days, and leave out the last three. On the day a steady gap suddenly doubles, go and check the tag. That is a real problem, and now you will be the one who spotted it.</p>
+          </div>
+          <aside class="nw-app">
+            <p>Connect Google Analytics in the app and its visitors appear under the search clicks, as two separate figures. They are never blended into one.</p>
+            <a class="nw-cta" href="https://apps.apple.com/us/app/search-console/id6758431981" target="_blank" rel="noopener" data-cta="article-end"><span>Get Search Console for iPhone</span><span aria-hidden="true">&rarr;</span></a>
+            <small>An independent app, not made by Google.</small>
+          </aside>
+          <section class="nw-sources" aria-label="Sources"><h2>Sources</h2><ol><li id="source-1"><a href="https://support.google.com/webmasters/answer/17010575" target="_blank" rel="noopener">Google: troubleshooting data discrepancies</a></li><li id="source-2"><a href="https://support.google.com/webmasters/answer/17011364" target="_blank" rel="noopener">Google: about the data</a></li><li id="source-3"><a href="https://support.google.com/webmasters/answer/17011259" target="_blank" rel="noopener">Google: dimensions and data groupings</a></li><li id="source-4"><a href="https://support.google.com/webmasters/answer/7042828" target="_blank" rel="noopener">Google: what are impressions, position and clicks?</a></li><li id="source-5"><a href="https://plausible.io/blog/google-analytics-adblockers-missing-data" target="_blank" rel="noopener">Plausible: how many people block Google Analytics</a></li></ol></section>
         </div>
-        <aside class="blog-sources" aria-labelledby="blog-sources-analytics">
-          <h2 id="blog-sources-analytics" class="blog-sources__title" data-i18n="blogCommon.sourcesTitle">Google documentation</h2>
-          <ul class="blog-sources__list">
-            <li><a href="https://support.google.com/webmasters/answer/17010575" target="_blank" rel="noopener noreferrer">Performance report (Search results): Troubleshooting data discrepancies - Search Console Help</a></li>
-            <li><a href="https://support.google.com/webmasters/answer/17011364" target="_blank" rel="noopener noreferrer">Performance report (Search results): About the data - Search Console Help</a></li>
-            <li><a href="https://support.google.com/webmasters/answer/17011259" target="_blank" rel="noopener noreferrer">Performance report (Search results): Dimensions and data groupings - Search Console Help</a></li>
-            <li><a href="https://support.google.com/webmasters/answer/7042828" target="_blank" rel="noopener noreferrer">What are impressions, position, and clicks? - Search Console Help</a></li>
-          </ul>
-        </aside>
-        <div class="blog-related">
-          <h2 class="blog-related__title" data-i18n="blog.relatedHeading">More on the blog</h2>
-          <ul class="guide-list guide-list--related">
-            <li><a href="../blog.html" data-i18n="blog.backToBlog">Back to blog</a></li>
-            <li><a href="why-the-canonical-url-gets-the-click.html">Why the Canonical URL Gets the Click</a></li>
-            <li><a href="why-query-totals-dont-add-up.html">Why Search Console Query Rows Do Not Add Up</a></li>
-          </ul>
-        </div>
-        </div>
-
-        <aside class="blog-sidebar" aria-label="Sidebar">
-          <nav class="blog-toc blog-toc--rail" data-blog-toc hidden aria-labelledby="blog-toc-rail-title-blogPostAnalytics">
-            <p id="blog-toc-rail-title-blogPostAnalytics" class="blog-toc__title" data-i18n="blog.contentsHeading">On this page</p>
-            <ol class="blog-toc__list"></ol>
-          </nav>
-          <div class="blog-app-promo">
-            <div class="blog-app-promo__inner surface-card">
-              <img src="../Bot-96.png" alt="" width="48" height="48" class="blog-app-promo__mark" aria-hidden="true">
-              <p class="blog-app-promo__eyebrow" data-i18n="blog.promoEyebrow">Search Console on iPhone</p>
-              <h2 class="blog-app-promo__title" data-i18n="blog.promoTitle">Check your data on the go</h2>
-              <p class="blog-app-promo__desc" data-i18n="blog.promoDesc">Independent iOS app connected to Google's Search Console API. Same Google account and properties, in a native app.</p>
-              <a href="https://apps.apple.com/us/app/search-console/id6758431981" class="btn btn-primary blog-app-promo__cta" target="_blank" rel="noopener" data-i18n="blog.promoCta">Get the app</a>
-              <p class="blog-app-promo__note" data-i18n="blog.promoNote">Not made by or affiliated with Google.</p>
-            </div>
-          </div>
-        </aside>
       </div>
+      <section class="nw-related"><h2>Read next</h2><div class="nw-grid"><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-query-totals-dont-add-up.html" tabindex="-1" aria-hidden="true"><img src="../img/news/mail-800.webp" srcset="../img/news/mail-800.webp 800w, ../img/news/mail.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Data</p><h3><a href="why-query-totals-dont-add-up.html">Google hides the words behind almost half your clicks</a></h3><p class="nw-teaser__text">Add up your search terms and you will always come up short. A study of 22 billion clicks shows how much is missing. Google says why.</p><p class="nw-meta">2 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-average-position-is-not-your-rank.html" tabindex="-1" aria-hidden="true"><img src="../img/news/crowd-800.webp" srcset="../img/news/crowd-800.webp 800w, ../img/news/crowd.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Rankings</p><h3><a href="why-average-position-is-not-your-rank.html">You see number 8. Google says 5. Who is right?</a></h3><p class="nw-teaser__text">Both of you. You looked once, from one place. The report averages everyone who looked, and they did not all see the same page.</p><p class="nw-meta">2 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="why-the-canonical-url-gets-the-click.html" tabindex="-1" aria-hidden="true"><img src="../img/news/houses-800.webp" srcset="../img/news/houses-800.webp 800w, ../img/news/houses.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Indexing</p><h3><a href="why-the-canonical-url-gets-the-click.html">Google says 60% of the web is copies. Which copy gets your click?</a></h3><p class="nw-teaser__text">You improved one page and the traffic moved on another. Google counts a click for the address it thinks is the original, whichever one was tapped.</p><p class="nw-meta">3 min read</p></div></article></div></section>
     </article>
   </main>
   <footer class="footer">
@@ -332,7 +252,7 @@
         <div class="footer-download-copy">
           <span class="footer-eyebrow" data-i18n="footer.getApp">Get the app</span>
           <p class="footer-download-title" data-i18n="footer.downloadTitle">Take Search Console with you</p>
-          <p class="footer-download-desc" data-i18n="footer.downloadDesc">3-day free trial. Pro unlocks every property and Blink.</p>
+          <p class="footer-download-desc" data-i18n="footer.downloadDesc">Free to see your last 7 days. Pro unlocks the rest.</p>
         </div>
         <a href="https://apps.apple.com/us/app/search-console/id6758431981" class="btn btn-primary footer-app-cta" target="_blank" rel="noopener" data-i18n="footer.downloadAppStore">Download on the App Store</a>
       </div>
@@ -413,13 +333,9 @@
         </div>
       </div>
     </div></footer>
-  <script src="../js/hero-dot-wave.js?v=47" defer></script>
-  <script src="../js/blog-visuals.js?v=57" defer></script>
   <script src="../js/site-ui.js?v=48" defer></script>
-  <script src="../js/i18n.js?v=47" defer></script>
-  <script src="../js/blog-toc.js?v=5" defer></script>
-  <script src="../js/site-chrome-scripts.js?v=47" defer></script>
-  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
-  <script defer src="/_vercel/insights/script.js"></script>
+  <script src="../js/i18n.js?v=48" defer></script>
+  <script src="../js/site-chrome-scripts.js?v=48" defer></script>
+  <script>if (window.SitePrivacy && window.SitePrivacy.allowed) { window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); }; var vaScript = document.createElement('script'); vaScript.defer = true; vaScript.src = '/_vercel/insights/script.js'; document.head.appendChild(vaScript); }</script>
 </body>
 </html>

@@ -1,0 +1,108 @@
+/* About, FAQ, releases, guides and legal pages: the home page's scale and the blog's serif, no boxes. */
+:is(.page-about, .page-faq, .page-releases, .page-guide, .page-legal, .page-404) { --news: ui-serif, "New York", Georgia, "Times New Roman", serif; }
+:is(.page-about, .page-faq, .page-releases, .page-legal) .story-chapter { background: #fff; border: 0; padding-block: clamp(40px, 6vw, 88px); }
+:is(.page-about, .page-faq, .page-releases, .page-legal) .story-chapter + .story-chapter { padding-top: 0; }
+:is(.page-about, .page-faq, .page-releases, .page-legal) .chapter-header { max-width: none; margin-bottom: 0; }
+:is(.page-about, .page-faq, .page-releases, .page-legal) h1.chapter-title { max-width: 14ch; font-size: clamp(3rem, 8vw, 6.25rem); font-weight: 300; line-height: 0.98; letter-spacing: -0.045em; text-wrap: balance; }
+:is(.page-about, .page-faq, .page-releases, .page-legal) h2.chapter-title { font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 300; line-height: 1.06; letter-spacing: -0.03em; text-wrap: balance; }
+:is(.page-about, .page-faq, .page-releases, .page-legal) .chapter-lead { max-width: 40rem; margin-top: 24px; font-size: clamp(1.125rem, 1.8vw, 1.375rem); line-height: 1.5; color: #393939; }
+
+/* About: the person first, then the story in reading type. */
+.about-top { display: grid; gap: 40px; align-items: end; }
+.about-top img { display: block; width: 100%; height: auto; }
+.about-top .about-founder__link { margin-top: 28px; }
+.page-about .chapter-body { max-width: 41rem; margin: 0; }
+.page-about .chapter-body p { font: 400 1.1875rem/1.62 var(--news); color: #262626; margin-bottom: 1.1em; }
+.page-about .chapter-body > p:first-child::first-letter { float: left; padding: 0.07em 0.09em 0 0; font-size: 4.3em; line-height: 0.74; font-weight: 500; color: #0f62fe; }
+.page-about .chapter-subtitle { margin: 40px 0 14px; font: 600 1.75rem/1.15 var(--news); }
+.page-about .chapter-pull-quote { margin: 36px 0; padding: 20px 0; border: 0; border-block: 1px solid #161616; background: none; }
+.page-about .chapter-pull-quote p { margin: 0; font: italic 400 clamp(1.5rem, 2.8vw, 2rem)/1.25 var(--news); color: #161616; }
+.page-about .feature-stack { display: grid; gap: 0 40px; margin: 32px 0 40px; padding: 0; border: 0; list-style: none; }
+.page-about .feature-stack__item { display: block; padding: 18px 0 28px; border: 0; border-top: 1px solid #161616; background: none; }
+.page-about .feature-stack__item h3 { font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+.page-about .feature-stack__item p { margin-top: 10px; font-size: 1rem; line-height: 1.6; color: #393939; }
+
+/* FAQ: the title stays in view while the answers open beside it. */
+.page-faq .faq-grid { max-width: none; margin: 0; border-top: 1px solid #161616; }
+.page-faq .faq-item { padding: 0; }
+
+/* Releases: the version is the headline. */
+.page-releases .release-timeline { padding: 0; }
+.page-releases .release-timeline::before, .page-releases .release-dot { display: none; }
+.page-releases .release-item { margin: 0; padding: 0; }
+.page-releases .release-card { padding: 28px 0 40px; background: none; border: 0; border-top: 1px solid #161616; box-shadow: none; }
+.page-releases .release-header { padding: 0; border: 0; background: none; }
+.page-releases .release-version { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 300; line-height: 1.05; letter-spacing: -0.03em; }
+.page-releases .release-item:first-child .release-version { font-size: clamp(3.25rem, 7vw, 5.5rem); }
+.page-releases .release-title { display: block; }
+.page-releases .release-badge { display: inline-block; margin-top: 12px; padding: 0; background: none; border: 0; color: #0f62fe; font-size: 0.875rem; font-weight: 600; }
+.page-releases .release-date { margin-top: 6px; font-size: 0.875rem; color: #525252; }
+.page-releases .release-body { padding: 20px 0 0; }
+.page-releases .release-list li { font-size: 1.0625rem; line-height: 1.55; }
+.release-lead { max-width: 40rem; font: 400 clamp(1.25rem, 2vw, 1.5rem)/1.45 var(--news); }
+.release-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 2vw, 28px); margin: 32px 0; padding: clamp(20px, 4vw, 48px) clamp(16px, 4vw, 48px) 0; background: #0f62fe; overflow: hidden; }
+.release-shots img { display: block; width: 100%; height: auto; aspect-ratio: 720 / 1180; object-fit: cover; object-position: top; border: 5px solid #161616; border-bottom: 0; border-radius: clamp(16px, 3vw, 34px) clamp(16px, 3vw, 34px) 0 0 !important; }
+
+/* Guides read like the articles. */
+.page-guide .guide-content { max-width: 46rem; }
+.page-guide .guide-title { font: 500 clamp(2.375rem, 6vw, 4.25rem)/1.02 var(--news); letter-spacing: -0.035em; text-wrap: balance; }
+.page-guide :is(.guide-byline, .guide-updated) { display: inline-block; margin: 20px 20px 0 0; font-size: 0.875rem; color: #525252; }
+.page-guide .guide-lead { margin-top: 20px; padding-top: 20px; border-top: 3px double #161616; font: 400 1.375rem/1.5 var(--news); color: #262626; }
+.page-guide .guide-disclaimer { margin: 16px 0 0; padding: 0; background: none; border: 0; font-size: 0.875rem; color: #697077; }
+.page-guide .guide-content .guide-heading { margin: 44px 0 12px; padding: 0; border: 0; font: 600 clamp(1.625rem, 2.6vw, 2.125rem)/1.12 var(--news); letter-spacing: -0.02em; }
+.page-guide .guide-content :is(.guide-body-text, .guide-steps li, .guide-list li) { font: 400 1.1875rem/1.62 var(--news); color: #262626; }
+.page-guide .guide-figure { margin: 40px 0; padding: 32px 0 0; background: #0f62fe; border: 0; overflow: hidden; }
+.page-guide .guide-figure img { display: block; width: min(280px, 70%); height: auto; aspect-ratio: 720 / 1200; object-fit: cover; object-position: top; margin: 0 auto; border: 7px solid #161616; border-bottom: 0; border-radius: 42px 42px 0 0 !important; box-shadow: none; }
+.page-guide .guide-figure figcaption { margin: 0; padding: 10px 14px; background: #fff; font-size: 0.8125rem; text-align: left; color: #697077; }
+.page-guide .blog-feed .chapter-title { max-width: 14ch; font: 500 clamp(3rem, 7vw, 5.5rem)/0.98 var(--news); letter-spacing: -0.04em; }
+.page-guide .blog-feed .blog-card { display: block; padding: 24px 0 28px; background: none; border: 0; border-top: 1px solid #161616; box-shadow: none; }
+.page-guide .blog-feed .blog-card__excerpt { margin: 12px 0; font-size: 1rem; line-height: 1.55; color: #393939; }
+.page-guide .blog-feed .blog-card__category { font-size: 0.8125rem; font-weight: 600; color: #0f62fe; }
+.page-guide .blog-feed .blog-card__title { margin-top: 8px; font: 500 1.625rem/1.15 var(--news); letter-spacing: -0.015em; }
+.page-guide .blog-feed .blog-card--featured .blog-card__title { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.05; }
+.page-guide .blog-feed .blog-card:hover .blog-card__title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.14em; }
+.page-guide .blog-app-promo .blog-app-promo__inner { padding: 24px; background: #0f62fe; border: 0; box-shadow: none; }
+.page-guide .blog-app-promo__inner :is(h2, p) { color: #fff; }
+.page-guide .blog-app-promo__mark { display: none; }
+.page-guide .blog-app-promo__cta { background: #fff; color: #0f62fe; }
+.page-guide .blog-sidebar-panel { padding: 16px 0; background: none; border: 0; border-top: 1px solid #161616; }
+
+/* Legal: contents beside the text, and the short version up front. */
+.page-legal .legal-toc { padding: 0; background: none; border: 0; }
+.page-legal .legal-toc__list { padding-left: 2em; }
+.page-legal .legal-toc__title { font-size: 0.875rem; font-weight: 600; color: #0f62fe; }
+.page-legal .legal-section { max-width: 46rem; padding: 32px 0; border: 0; border-top: 1px solid #161616; background: none; scroll-margin-top: 90px; }
+.page-legal .legal-section h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; }
+.page-legal .legal-section :is(p, li) { font-size: 1.0625rem; line-height: 1.6; color: #262626; }
+.page-legal .legal-section h3 { margin-top: 24px; font-size: 1.0625rem; font-weight: 600; }
+.page-legal #summary { margin-top: 0; padding: 28px; border: 0; background: #edf5ff; }
+
+.page-404 .error-title, .page-404 h1 { font-size: clamp(2.75rem, 7vw, 5rem); font-weight: 300; letter-spacing: -0.04em; line-height: 1; }
+
+@media (min-width: 700px) { .page-about .feature-stack { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1000px) {
+  .about-top { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: 64px; }
+  .page-about #story .story-chapter__inner { display: grid; grid-template-columns: minmax(0, 0.6fr) minmax(0, 1fr); gap: 64px; align-items: start; }
+  .page-about #story .chapter-header, .page-faq .chapter-header { position: sticky; top: 130px; padding: 0; }
+  .page-faq .story-chapter__inner { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1fr); gap: 64px; align-items: start; }
+  .page-faq h1.chapter-title { font-size: clamp(3rem, 5.6vw, 4.75rem); }
+  .page-releases .release-card { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 48px; }
+  .page-releases .release-item:first-child .release-card { grid-template-columns: 15rem minmax(0, 1fr); }
+  .page-releases details.release-card { display: block; }
+  .page-releases .release-body { padding: 4px 0 0; }
+  .page-guide .blog-feed .blog-grid { gap: 0 40px; }
+  .page-legal .legal-doc { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 72px; align-items: start; }
+  .page-legal .legal-toc { position: sticky; top: 100px; max-height: calc(100vh - 130px); overflow-y: auto; }
+  .page-legal .legal-toc__list { columns: 1; display: block; }
+}
+@media (max-width: 640px) {
+  /* Three columns do not fit a phone: each row becomes a short list. */
+  .page-legal .legal-table-wrap { overflow: visible; border: 0; }
+  .page-legal .legal-table { display: block; min-width: 0; border: 0; }
+  .page-legal .legal-table thead { position: absolute; clip-path: inset(50%); height: 1px; overflow: hidden; }
+  .page-legal .legal-table :is(tbody, tr, td) { display: block; border: 0; }
+  .page-legal .legal-table tr { padding: 14px 0; border-top: 1px solid #c6c6c6; }
+  .page-legal .legal-table td { padding: 2px 0; }
+  .page-legal .legal-table td:first-child { font-weight: 600; }
+  .page-legal .legal-table td:last-child { color: #525252; }
+}

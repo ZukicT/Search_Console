@@ -5,7 +5,7 @@
   "rewrites": [
     {
       "source": "/og/social-card",
-      "destination": "/api/og-social-card"
+      "destination": "/og/social-card.jpg"
     }
   ],
   "headers": [
@@ -43,7 +43,7 @@
       ]
     },
     {
-      "source": "/og/social-card.(gif|webp|jpg)",
+      "source": "/og/social-card.jpg",
       "headers": [
         {
           "key": "Cache-Control",
@@ -115,15 +115,6 @@
       ]
     },
     {
-      "source": "/icon-192.png",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400"
-        }
-      ]
-    },
-    {
       "source": "/app-icon:rest(.*)",
       "headers": [
         {
@@ -169,7 +160,7 @@
       ]
     },
     {
-      "source": "/media/(.*)",
+      "source": "/img/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

@@ -11,13 +11,12 @@ from pathlib import Path
 
 DOCS = Path(__file__).resolve().parents[1]
 APP_STORE = "https://apps.apple.com/us/app/search-console/id6758431981"
-CSS_VERSION = "124"
-JS_VERSION = "47"
-CHART_CSS_VERSION = "15"
-BLOG_VISUALS_CSS_VERSION = "17"
-PAGES_CSS_VERSION = "7"
+CSS_VERSION = "126"
+JS_VERSION = "48"
+PAGES_CSS_VERSION = "9"
+LOOK_CSS_VERSION = "2"
+HOME_CSS_VERSION = "4"
 LOGO_BOT = "Bot-72.png"
-PROMO_BOT = "Bot-96.png"
 
 
 def scroll_progress_block() -> str:
@@ -58,9 +57,9 @@ def header_block(prefix: str, *, is_home: bool) -> str:
         </button>
       </div>
     </div>
-    <div class="release-notice-banner" id="release-notice-banner" data-expires="2026-06-27T00:00:00Z" role="status">
+    <div class="release-notice-banner" id="release-notice-banner" data-expires="2027-01-15T00:00:00Z" role="status">
       <div class="container">
-        <span class="release-notice-banner-text" data-i18n="banner.releaseNotice">Version 2.5 is live. Meet Blink.</span>
+        <span class="release-notice-banner-text" data-i18n="banner.releaseNotice">Version 2.6 is on its way to the App Store.</span>
         <a href="{prefix}releases.html" class="release-notice-banner-link" data-i18n="banner.learnMore">See what changed</a>
       </div>
     </div>
@@ -85,61 +84,6 @@ def header_block(prefix: str, *, is_home: bool) -> str:
   </div>"""
 
 
-def blog_promo_banner_block(prefix: str) -> str:
-    icon_src = f"{prefix}app-icon.jpg"
-    return f"""  <aside class="blog-app-promo-banner" aria-label="Search Console app promotion">
-    <div class="container">
-      <div class="blog-app-promo-banner__inner">
-        <img src="{icon_src}" alt="" width="44" height="44" class="blog-app-promo-banner__icon" aria-hidden="true">
-        <div class="blog-app-promo-banner__copy">
-          <p class="blog-app-promo-banner__eyebrow" data-i18n="blog.promoEyebrow">Search Console on iPhone</p>
-          <p class="blog-app-promo-banner__title" data-i18n="blog.promoTitle">Check your data on the go</p>
-        </div>
-        <a href="{APP_STORE}" class="blog-app-promo-banner__cta" target="_blank" rel="noopener" data-i18n-aria-label="nav.download">
-          <svg class="blog-app-promo-banner__cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3v12"/>
-            <path d="m7 10 5 5 5-5"/>
-            <path d="M5 21h14"/>
-          </svg>
-          <span class="blog-app-promo-banner__cta-label" data-i18n="nav.download">Download</span>
-        </a>
-      </div>
-    </div>
-  </aside>"""
-
-
-BLOG_PROMO_BANNER = re.compile(
-    r"\s*<aside class=\"blog-app-promo-banner\"[\s\S]*?</aside>\s*",
-    re.S,
-)
-
-
-def sync_blog_promo_banner(text: str, prefix: str) -> str:
-    if "blog-app-promo" not in text:
-        return BLOG_PROMO_BANNER.sub("\n", text)
-    banner = blog_promo_banner_block(prefix) + "\n"
-    if 'class="blog-app-promo-banner"' in text:
-        return BLOG_PROMO_BANNER.sub("\n" + banner, text, count=1)
-    return re.sub(r"(\n\s*<main id=\"main\">)", "\n\n" + banner + r"\1", text, count=1)
-
-
-def sync_bot_assets(text: str, prefix: str) -> str:
-    text = re.sub(
-        rf'src="{re.escape(prefix)}Bot\.png" alt="" width="48" height="48" class="blog-app-promo__mark"',
-        f'src="{prefix}{PROMO_BOT}" alt="" width="48" height="48" class="blog-app-promo__mark"',
-        text,
-    )
-    text = re.sub(
-        rf'src="{re.escape(prefix)}Bot\.png\?v=1"',
-        f'src="{prefix}Bot-200.png"',
-        text,
-    )
-    text = re.sub(
-        rf'src="{re.escape(prefix)}Bot\.png" alt="" width="72" height="72"',
-        f'src="{prefix}Bot-144.png" alt="" width="72" height="72"',
-        text,
-    )
-    return text
 
 
 def footer_block(prefix: str) -> str:
@@ -165,7 +109,7 @@ def footer_block(prefix: str) -> str:
         <div class="footer-download-copy">
           <span class="footer-eyebrow" data-i18n="footer.getApp">Get the app</span>
           <p class="footer-download-title" data-i18n="footer.downloadTitle">Take Search Console with you</p>
-          <p class="footer-download-desc" data-i18n="footer.downloadDesc">Free for one website. Pro unlocks every property and Blink.</p>
+          <p class="footer-download-desc" data-i18n="footer.downloadDesc">Free to see your last 7 days. Pro unlocks the rest.</p>
         </div>
         <a href="{APP_STORE}" class="btn btn-primary footer-app-cta" target="_blank" rel="noopener" data-i18n="footer.downloadAppStore">Download on the App Store</a>
       </div>
@@ -248,22 +192,17 @@ def footer_block(prefix: str) -> str:
     </div>"""
 
 
-def scripts_block(prefix: str, *, include_performance_chart: bool = False, include_blog_visuals: bool = False) -> str:
-    lines = [f'  <script src="{prefix}js/hero-dot-wave.js?v={JS_VERSION}" defer></script>']
-    if include_performance_chart:
-        lines.append(f'  <script src="{prefix}js/site-charts.js?v={JS_VERSION}" defer></script>')
-    if include_blog_visuals:
-        lines.append(f'  <script src="{prefix}js/blog-visuals.js?v={JS_VERSION}" defer></script>')
-    lines.extend(
+def scripts_block(prefix: str) -> str:
+    return "\n".join(
         [
             f'  <script src="{prefix}js/site-ui.js?v={JS_VERSION}" defer></script>',
             f'  <script src="{prefix}js/i18n.js?v={JS_VERSION}" defer></script>',
             f'  <script src="{prefix}js/site-chrome-scripts.js?v={JS_VERSION}" defer></script>',
-            '  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>',
-            '  <script defer src="/_vercel/insights/script.js"></script>',
+            # Vercel's visit counter follows the same choice as Google Analytics.
+            "  <script>if (window.SitePrivacy && window.SitePrivacy.allowed) { window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); }; "
+            "var vaScript = document.createElement('script'); vaScript.defer = true; vaScript.src = '/_vercel/insights/script.js'; document.head.appendChild(vaScript); }</script>",
         ]
     )
-    return "\n".join(lines)
 
 
 def replace_block(text: str, start_marker: str, end_marker: str, replacement: str) -> str:
@@ -308,93 +247,11 @@ def sync_stylesheet_version(text: str, prefix: str) -> str:
 
 
 def sync_pages_stylesheet(text: str, prefix: str, *, include: bool) -> str:
+    text = re.sub(r'  <link rel="stylesheet" href="[^"]*css/style-pages\.css[^"]*">\n', "", text)
+    if not include:
+        return text
     link = f'  <link rel="stylesheet" href="{prefix}css/style-pages.css?v={PAGES_CSS_VERSION}">\n'
-    pattern = re.compile(
-        rf'  <link rel="stylesheet" href="{re.escape(prefix)}css/style-pages\.css\?v=\d+">\n'
-    )
-    if include:
-        if pattern.search(text):
-            return pattern.sub(link, text)
-        return re.sub(
-            rf'(  <link rel="stylesheet" href="{re.escape(prefix)}css/style\.css\?v={CSS_VERSION}">\n)',
-            r"\1" + link,
-            text,
-            count=1,
-        )
-    return pattern.sub("", text)
-
-
-def sync_chart_stylesheet(text: str, prefix: str, *, include: bool) -> str:
-    link = f'  <link rel="stylesheet" href="{prefix}css/performance-chart.css?v={CHART_CSS_VERSION}">\n'
-    pattern = re.compile(
-        rf'  <link rel="stylesheet" href="{re.escape(prefix)}css/performance-chart\.css\?v=\d+">\n'
-    )
-    if include:
-        if pattern.search(text):
-            return pattern.sub(link, text)
-        return re.sub(
-            rf'(  <link rel="stylesheet" href="{re.escape(prefix)}css/style\.css\?v={CSS_VERSION}">\n)',
-            r"\1" + link,
-            text,
-            count=1,
-        )
-    return pattern.sub("", text)
-
-
-def sync_blog_visuals_stylesheet(text: str, prefix: str, *, include: bool) -> str:
-    link = f'  <link rel="stylesheet" href="{prefix}css/blog-visuals.css?v={BLOG_VISUALS_CSS_VERSION}">\n'
-    pattern = re.compile(
-        rf'  <link rel="stylesheet" href="{re.escape(prefix)}css/blog-visuals\.css\?v=\d+">\n'
-    )
-    if include:
-        if pattern.search(text):
-            return pattern.sub(link, text)
-        chart_pattern = re.compile(
-            rf'  <link rel="stylesheet" href="{re.escape(prefix)}css/performance-chart\.css\?v=\d+">\n'
-        )
-        if chart_pattern.search(text):
-            return chart_pattern.sub(lambda m: m.group(0) + link, text, count=1)
-        return re.sub(
-            rf'(  <link rel="stylesheet" href="{re.escape(prefix)}css/style\.css\?v={CSS_VERSION}">\n)',
-            r"\1" + link,
-            text,
-            count=1,
-        )
-    return pattern.sub("", text)
-
-
-def sync_script_versions(text: str, prefix: str) -> str:
-    text = re.sub(
-        rf'src="{re.escape(prefix)}js/hero-dot-wave\.js(?:\?v=\d+)?"(?: defer)?',
-        f'src="{prefix}js/hero-dot-wave.js?v={JS_VERSION}" defer',
-        text,
-    )
-    text = re.sub(
-        rf'src="{re.escape(prefix)}js/site-ui\.js(?:\?v=\d+)?"(?: defer)?',
-        f'src="{prefix}js/site-ui.js?v={JS_VERSION}" defer',
-        text,
-    )
-    text = re.sub(
-        rf'src="{re.escape(prefix)}js/i18n\.js(?:\?v=\d+)?"(?: defer)?',
-        f'src="{prefix}js/i18n.js?v={JS_VERSION}" defer',
-        text,
-    )
-    text = re.sub(
-        rf'src="{re.escape(prefix)}js/site-chrome-scripts\.js(?:\?v=\d+)?"(?: defer)?',
-        f'src="{prefix}js/site-chrome-scripts.js?v={JS_VERSION}" defer',
-        text,
-    )
-    text = re.sub(
-        rf'src="{re.escape(prefix)}js/site-charts\.js(?:\?v=\d+)?"(?: defer)?',
-        f'src="{prefix}js/site-charts.js?v={JS_VERSION}" defer',
-        text,
-    )
-    text = re.sub(
-        rf'src="{re.escape(prefix)}js/blog-visuals\.js(?:\?v=\d+)?"(?: defer)?',
-        f'src="{prefix}js/blog-visuals.js?v={JS_VERSION}" defer',
-        text,
-    )
-    return text
+    return re.sub(r'(  <link rel="stylesheet" href="[^"]*css/style\.css[^"]*">\n)', lambda m: m.group(1) + link, text, count=1)
 
 
 def sync_scroll_progress(text: str) -> str:
@@ -408,32 +265,24 @@ def sync_scroll_progress(text: str) -> str:
     )
 
 
-def sync_scripts(text: str, prefix: str, *, include_performance_chart: bool, include_blog_visuals: bool = False) -> str:
-    block = scripts_block(
-        prefix,
-        include_performance_chart=include_performance_chart,
-        include_blog_visuals=include_blog_visuals,
-    )
+SCRIPTS = re.compile(
+    r'  <script src="[^"]*js/(?:hero-dot-wave|site-charts|blog-visuals|performance-chart|site-ui|i18n|site-chrome-scripts)\.js[^"]*"[^>]*></script>\n'
+    r'|  <script>(?:window\.va|if \(window\.SitePrivacy)[^\n]*</script>\n'
+    r'|  <script defer src="/_vercel/insights/script\.js"></script>\n'
+)
 
-    pattern = re.compile(
-        r"(?:  <script src=\""
-        + re.escape(prefix)
-        + r"js/(?:hero-dot-wave|site-charts|blog-visuals|performance-chart|site-ui|i18n|site-chrome-scripts)\.js(?:\?v=\d+)?\"></script>\n?)+",
-        re.S,
-    )
-    if pattern.search(text):
-        text = pattern.sub(block + "\n", text, count=1)
 
-    orphan = re.compile(
-        rf"  <script src=\"{re.escape(prefix)}js/(?:hero-dot-wave|site-charts|blog-visuals|performance-chart|site-ui|i18n|site-chrome-scripts)\.js(?:\?v=\d+)?\"></script>\n",
-    )
-    while orphan.search(text):
-        text = orphan.sub("", text, count=1)
+def sync_scripts(text: str, prefix: str) -> str:
+    return SCRIPTS.sub("", text).replace("</body>", scripts_block(prefix) + "\n</body>", 1)
 
-    if f'{prefix}js/site-ui.js' not in text:
-        text = text.replace("</body>", block + "\n</body>", 1)
 
-    return text
+def sync_look_stylesheet(text: str, prefix: str, *, is_home: bool) -> str:
+    """The home page has home.css; every other page gets pages.css right after style-pages.css."""
+    if is_home:
+        return re.sub(r'css/home\.css\?v=\d+', f"css/home.css?v={HOME_CSS_VERSION}", text)
+    text = re.sub(r'  <link rel="stylesheet" href="[^"]*css/pages\.css[^"]*">\n', "", text)
+    link = f'  <link rel="stylesheet" href="{prefix}css/pages.css?v={LOOK_CSS_VERSION}">\n'
+    return re.sub(r'(  <link rel="stylesheet" href="[^"]*css/style-pages\.css[^"]*">\n)', lambda m: m.group(1) + link, text, count=1)
 
 
 def sync_theme_color(text: str) -> str:
@@ -539,13 +388,6 @@ def sync_gtag(text: str) -> str:
 
 def sync_page(path: Path, prefix: str, *, is_home: bool) -> None:
     text = path.read_text()
-    include_performance_chart = (
-        "data-performance-chart" in text
-        or "data-sparkline-chart" in text
-        or "data-query-chart" in text
-        or "data-vitals-chart" in text
-    )
-    include_blog_visuals = "data-blog-visual" in text
     text = STANDALONE_BANNER.sub("\n", text, count=1)
     text = remove_orphan_mobile_nav(text)
     text = re.sub(r"</header>\s*</div>\s*", "</header>\n\n", text)
@@ -563,29 +405,20 @@ def sync_page(path: Path, prefix: str, *, is_home: bool) -> None:
     if count != 1:
         raise ValueError(f"Could not replace header in {path}")
     text = remove_orphan_mobile_nav(updated)
-    text = sync_blog_promo_banner(text, prefix)
 
     text = replace_block(text, "<footer class=\"footer\">", "</footer>", footer_block(prefix))
 
     if "<main>" in text and "id=\"main\"" not in text:
         text = text.replace("<main>", "<main id=\"main\">", 1)
 
-    text = sync_bot_assets(text, prefix)
     text = sync_stylesheet_version(text, prefix)
     text = sync_pages_stylesheet(text, prefix, include=not is_home)
     text = sync_theme_color(text)
     text = sync_smart_app_banner(text)
     text = sync_gtag(text)
-    text = sync_chart_stylesheet(text, prefix, include=include_performance_chart)
-    text = sync_blog_visuals_stylesheet(text, prefix, include=include_blog_visuals)
-    text = sync_script_versions(text, prefix)
+    text = sync_look_stylesheet(text, prefix, is_home=is_home)
     text = sync_scroll_progress(text)
-    text = sync_scripts(
-        text,
-        prefix,
-        include_performance_chart=include_performance_chart,
-        include_blog_visuals=include_blog_visuals,
-    )
+    text = sync_scripts(text, prefix)
 
     path.write_text(text)
     print(f"synced {path.relative_to(DOCS)}")

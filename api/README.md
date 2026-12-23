@@ -6,11 +6,11 @@ Serverless functions that post to Discord. Deploy the `api/` folder to Vercel so
 
 1. Push this repo to GitHub (if not already).
 2. Go to [vercel.com](https://vercel.com), sign in, and import the repo. Set the root directory to this repo (Vercel will detect `api/` as serverless functions).
-3. Deploy. You get e.g. `https://your-project.vercel.app/api/waitlist` and `https://your-project.vercel.app/api/download-click`.
+3. Deploy. You get e.g. `https://your-project.vercel.app/api/download-click`.
 
 **Environment variables (Vercel project → Settings → Environment Variables):**
 
-- `DISCORD_WEBHOOK_URL` – webhook for waitlist/contact (optional; fallback is in code).
+- `DISCORD_WEBHOOK_URL` – webhook for the contact form. **Required for the form.**.
 - `DISCORD_DOWNLOAD_WEBHOOK_URL` – webhook for Download button pings. **Required for download pings.** Set this to your Discord webhook URL; never commit it.
 - `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` – optional. When set, each download ping increments a counter and Discord messages include it (e.g. "Download button clicked #42 …"). Use [Upstash](https://upstash.com) (free tier): create a Redis database, then copy REST URL and REST Token from the dashboard into Vercel env vars. Lets you compare total pings over time.
 
@@ -19,11 +19,6 @@ Serverless functions that post to Discord. Deploy the `api/` folder to Vercel so
 - In `docs/*.html`, set `<meta name="download-ping-api" content="https://your-project.vercel.app">` (same base URL for contact and download pings).
 - Contact form posts to `POST /api/contact` (uses `DISCORD_WEBHOOK_URL` on the server only; never put webhook URLs in HTML).
 - Download links call `POST /api/download-click` (uses `DISCORD_DOWNLOAD_WEBHOOK_URL`).
-
-**Waitlist (optional):**
-
-- In `docs/index.html`, set the waitlist form’s `data-api-url` to `https://your-project.vercel.app/api/waitlist` if you use it.
-- Optional: set `DISCORD_WEBHOOK_URL` in Vercel to override the default waitlist webhook.
 
 **Not getting pings?**
 

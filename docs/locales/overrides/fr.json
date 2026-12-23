@@ -7,15 +7,9 @@
     "faq": "Questions"
   },
   "aria": {
-    "heroMeta": "Points forts de l'app",
-    "heroStats": "Ce qui est inclus",
-    "valuePropsList": "Pourquoi utiliser l'app sur iPhone",
-    "screenshotRail": "Captures d'écran de l'app",
     "closeMenu": "Fermer le menu",
     "skipToContent": "Aller au contenu",
     "primaryNav": "Navigation principale",
-    "appIcon": "Icône de l'app",
-    "gettingStartedSteps": "Étapes de démarrage",
     "shareX": "Partager sur X",
     "shareFacebook": "Partager sur Facebook",
     "shareLinkedIn": "Partager sur LinkedIn",
@@ -24,100 +18,18 @@
   "banner": {
     "releaseNotice": "La version 2.0 est disponible."
   },
-  "hero": {
-    "role": "Vous faites déjà confiance à Search Console sur ordinateur. Ici, c'est le même compte et les mêmes données, adaptés à iOS pour obtenir la réponse avant que le moment passe.",
-    "statApiValue": "Trafic de recherche",
-    "statApiLabel": "Clics, impressions, requêtes",
-    "statVitalsValue": "Expérience de page",
-    "statVitalsLabel": "Core Web Vitals et pages principales",
-    "statWidgetsValue": "Alertes et widgets",
-    "statWidgetsLabel": "Voir quand la performance évolue",
-    "offer": "Essayez Pro gratuitement pendant 3 jours. Annulez à tout moment dans l'App Store.",
-    "eyebrow": "Pour iPhone et iPad",
-    "deck": "Une app native indépendante connectée à l'API Search Console de Google. Consultez clics, impressions, requêtes et expérience de page sans ouvrir Safari.",
-    "point1": "Clics, impressions, CTR, requêtes et position moyenne",
-    "point2": "Core Web Vitals, pages principales et inspection d'URL",
-    "point3": "Connexion Google sécurisée. Vos données restent dans votre compte.",
-    "screenCaption": "Vue d'ensemble des performances",
-    "metaApi": "API Search Console officielle",
-    "metaOAuth": "Connexion OAuth",
-    "metaPrivacy": "Les données restent dans votre compte Google"
-  },
   "chart": {
-    "eyebrow": "Aperçu des performances",
-    "title": "7 derniers jours · Site exemple",
-    "metricClicks": "Clics totaux",
-    "legendClicks": "Clics quotidiens",
-    "legendImpressions": "Affichages",
-    "insightPeak": "Meilleur jour : dim. · 6 clics",
-    "insightTemplate": "Meilleur jour : {{day}} · {{clicks}} clics",
-    "days": {
-      "mon": "Lun",
-      "tue": "Mar",
-      "wed": "Mer",
-      "thu": "Jeu",
-      "fri": "Ven",
-      "sat": "Sam",
-      "sun": "Dim"
-    },
     "kpiClicks": "Clics",
     "kpiImpressions": "Aff.",
     "kpiCtr": "Taux clic",
     "kpiPosition": "Rang",
-    "sparklineCtrEyebrow": "Tendance CTR",
-    "sparklinePositionEyebrow": "Position moy.",
-    "sparklinePeriod": "7 derniers jours",
-    "queriesEyebrow": "Principales requêtes",
-    "queriesTitle": "7 derniers jours · Site exemple",
-    "queriesSrOnly": "Graphique en barres animé des principales requêtes de recherche par clics.",
-    "vitalsEyebrow": "Expérience de page",
-    "vitalsTitle": "Vue d'ensemble Core Web Vitals",
-    "vitalsGood": "Bon",
-    "vitalsNeeds": "À améliorer",
-    "vitalsSrOnly": "Scores Core Web Vitals animés pour LCP, INP et CLS.",
     "srOnly": "Exemple de graphique animé montrant les clics quotidiens Search Console sur sept jours."
   },
-  "valueProps": {
-    "eyebrow": "Chapitre 1",
-    "title": "Quand la question arrive loin du bureau",
-    "desc": "Le trafic baisse. Une requête explose. Quelqu'un demande des chiffres avant un appel. Search Console sur le web mobile peut répondre, mais avec trop de friction."
-  },
   "story": {
-    "proofEyebrow": "Chapitre 2",
-    "proofTitle": "Une tendance fiable en un coup d'œil",
-    "proofDesc": "La performance desktop, repensée pour l'écran d'un téléphone. Assez de contexte pour savoir si aujourd'hui mérite une analyse plus profonde.",
-    "proofQuote": "Repérez le creux du mardi avant que le rapport du vendredi ne l'explique.",
-    "bridgeToProof": "Continuer · Voir les chiffres",
-    "bridgeToStart": "Continuer · Vos deux premières minutes",
-    "bridgeToFeatures": "Continuer · Ce que chaque vue répond",
-    "bridgeToScreens": "Continuer · Parcourir l'app",
-    "bridgeToFaq": "Continuer · Avant d'installer"
-  },
-  "stats": {
-    "eyebrow": "Ce que cela coûte",
-    "title": "Des conditions claires avant l'inscription",
-    "desc": "Aucun palier. Aucun engagement annuel. Commencez par un essai et gardez l'app seulement si elle correspond à votre workflow."
-  },
-  "howTo": {
-    "eyebrow": "Chapitre 3"
-  },
-  "features": {
-    "eyebrow": "Chapitre 4"
+    "bridgeToFeatures": "Continuer · Ce que chaque vue répond"
   },
   "screenshots": {
-    "eyebrow": "Chapitre 5",
-    "hint": "Balayez pour parcourir · touchez pour agrandir",
-    "performance": "Performances",
-    "pages": "Pages web",
-    "vitals": "Web Vitals",
-    "search": "Recherche",
-    "coreWebVitals": "Core Web Vitals",
-    "urlInspection": "Inspection d'URL",
-    "settings": "Réglages"
-  },
-  "pricing": {
-    "eyebrow": "Tarification",
-    "note": "iOS · toutes les propriétés de votre compte"
+    "coreWebVitals": "Core Web Vitals"
   },
   "faq": {
     "eyebrow": "Avant d'installer",
@@ -135,28 +47,16 @@
     "termsOfService": "Conditions d'utilisation"
   },
   "about": {
-    "heroKicker": "À propos",
-    "founderEyebrow": "Derrière l'app",
-    "founderTitle": "Qui la construit",
     "linkedin": "LinkedIn",
     "founderPhotoAlt": "Tarik Zukic, développeur de Search Console pour iOS",
     "linkedinAria": "Tarik Zukic sur LinkedIn",
-    "bridgeToStory": "Continuer · Pourquoi le mobile semblait inadapté",
-    "storyEyebrow": "Pourquoi elle existe",
     "storyMidTitle": "Commencer petit, continuer à construire",
     "storyP6": "La première version était pour moi. Un changement de mot-clé un mardi calme. Une alerte Vitals avant un déploiement. La preuve qu'une baisse de trafic était réelle, pas un bug de cache. Si l'app répondait vite à ces questions, elle méritait sa place sur l'écran d'accueil.",
     "storyP7": "Je l'utilise toujours chaque jour et je continue de l'améliorer. La version 2.0 a apporté des erreurs plus claires, des graphiques plus fluides et des réglages qui restent discrets. Certains rapports ouvrent encore le web pour l'instant. Votre abonnement m'aide à combler cet écart plutôt que courir après la pub.",
-    "storyP8": "L'objectif long terme est un seul endroit sur mon iPhone pour les informations de site dont j'ai besoin, sans ouvrir une pile d'onglets navigateur. Search Console pour iOS est indépendante. Pas Google. Pas un deck d'agence. Un développeur, une app, construite pour les personnes qui font déjà confiance à Search Console et veulent l'avoir à portée sur iOS.",
-    "bridgeToValues": "Continuer · Ce sur quoi je ne transige pas",
-    "valuesEyebrow": "Ce que je défends",
-    "bridgeToReleases": "Continuer · Voir ce qui est sorti"
+    "storyP8": "L'objectif long terme est un seul endroit sur mon iPhone pour les informations de site dont j'ai besoin, sans ouvrir une pile d'onglets navigateur. Search Console pour iOS est indépendante. Pas Google. Pas un deck d'agence. Un développeur, une app, construite pour les personnes qui font déjà confiance à Search Console et veulent l'avoir à portée sur iOS."
   },
   "releases": {
-    "changelogEyebrow": "Journal des versions",
-    "changelogTitle": "Ce qui est sorti",
-    "changelogLead": "D'abord la suite, puis chaque version du lancement à aujourd'hui.",
     "bridgeToFeatures": "Continuer · Explorer les fonctionnalités",
-    "badgeLatest": "Dernière",
     "badgeUpcoming": "En exploration",
     "badgeStable": "Validée",
     "nextTitle": "La suite",
@@ -165,9 +65,6 @@
     "nextSectionTitle": "Sur la liste",
     "nextIdea1": "Pulse visiteurs en direct : l'app peut-elle montrer qui est sur votre site maintenant ? Les données Search Console sont décalées, donc j'étudie si une autre source ou une estimation quasi temps réel est possible. Rien de sûr pour l'instant.",
     "nextIdea2": "Plus de rapports natifs : intégrer indexation, liens et contrôles de sécurité dans l'app au lieu d'ouvrir Safari pour chaque réponse.",
-    "nextIdea3": "Comparer les périodes : cette semaine vs la semaine dernière sur un seul écran, sans passer d'abord par un tableur.",
-    "nextIdea4": "Digest Overview plus intelligent : un résumé court de ce qui a changé à l'ouverture d'une propriété.",
-    "nextIdea5": "Widgets plus riches : plus de métriques en un coup d'œil sur l'écran d'accueil et l'écran verrouillé.",
     "nextFeedback": "Lequel vous aiderait le plus ? Un manque important ? <a href=\"#contact-form\">Envoyer un retour</a> ci-dessous ou utiliser le feedback in-app dans Réglages.",
     "v200Date": "Mai 2026",
     "v200Imp1": "Améliorations de performance et de fiabilité sur Overview, Search et les détails de propriété",

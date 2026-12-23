@@ -1,34 +1,46 @@
-Search Console 2.5 puts your Google Search Console data in a fast native iPhone app, and adds Blink: an on-device assistant that answers questions about your own search traffic. This is an independent app. It is not made by Google.
+Know what changed on your site before you open a laptop.
 
-MEET BLINK
-• Ask in your own words: "Why did traffic drop?" Blink reads your Search Console data and answers with the figures, a chart and what to look at next.
-• Nothing made up: Every figure comes from your data. Blink tells you what changed and says so when the data cannot explain why.
-• Private: Blink runs on your device. Your questions do not leave your iPhone. Requires a device with Apple Intelligence.
-• Reports: Ask for a report, preview the PDF and share it in one tap.
-• Switch sites: Type @ to pick a property, or compare two.
+Search Console shows your clicks, impressions, CTR and positions from Google Search in a fast app for iPhone and iPad. It points to the searches worth your time, so you do not have to dig for them.
 
-KEY FEATURES
-• Overview: Clicks, impressions, CTR and average position with the change against the previous period, and a chart you can scrub.
-• Search queries and top pages: See what drives traffic; sort by clicks, CTR or position.
-• Core Web Vitals: Test LCP, CLS and INP on mobile and desktop.
-• URL Inspection: See how Google indexes a URL.
-• Sitemaps: View submitted sitemaps and their status.
-• Integrations: Link Google Analytics and AdMob to a site to see visitors and revenue alongside search.
-• Widgets: Small, medium and large home screen widgets.
+This is an independent app. It is not made by, endorsed by or affiliated with Google.
 
-ALERTS THAT MEAN SOMETHING
-• Performance alerts arrive only when clicks really move, with the figures.
-• Daily, weekly or monthly summaries carry your latest numbers.
-• Tap an alert and Blink shows you what changed.
+START FREE
+Sign in and see your last 7 days for each of your sites: clicks, impressions, CTR, position, a chart and your top 3 searches. The free view shows one ad. You can also try the demo without an account.
 
-A NEW LOOK
-Version 2.5 is redesigned from top to bottom: a clean white interface, clear tables and charts, and motion and sound that tell you what just happened.
+LOOK AT THIS TODAY
+Up to three searches to check: one that lost clicks, one just off page one, one that people see but rarely click. Each comes with its figures and one thing to look at.
 
-PRIVACY AND SECURITY
-Sign in with Google using OAuth. The app talks directly to Google's Search Console API. We do not store or sell your Search Console data.
+ALERTS WHEN CLICKS MOVE
+Get a notification when a site's weekly clicks move by 20% or more, up or down. iOS decides when apps may check in the background, so an alert can arrive later the same day or the next.
 
-PLANS
-• Pro: All properties, Blink, Core Web Vitals and URL Inspection, with no ads. Try it free for 3 days. Cancel anytime in your Apple ID settings.
+DID THAT CHANGE WORK?
+Watch a search and mark the day you edited the page. The app sets the 14 days before beside the 14 days after. It also tells you when a watched search reaches page one or leaves it.
 
-GET STARTED
-Download Search Console, sign in with your Google account, pick a property and ask Blink your first question.
+COMPARE YOUR SITES
+Put all your sites, or the ones you pick, side by side over 7, 28 or 90 days. See which one grew, which one fell and by how much.
+
+REPORTS YOU CAN SEND
+A PDF with the answer first, then the charts, what to check next and the figures behind it.
+
+ASK BLINK
+Blink is an assistant that answers from your own data, on your device. It tells you what changed, and says so when the data cannot explain why. Written answers need a device with Apple Intelligence. Built-in commands work without it.
+
+ALSO IN PRO
+- Every search, page, country and device
+- Home Screen and Lock Screen widgets
+- Core Web Vitals, URL Inspection and sitemaps
+- CSV export
+- Google Analytics visitors and AdMob revenue beside your search figures, if you link them
+- No ads
+
+PRIVATE
+Your search data goes from Google to your device. We do not store it, sell it or pass it to advertisers. The app never sees your Google password, and you can remove its access at any time in your Google account.
+
+PRO SUBSCRIPTION
+Search Console Pro is a weekly or monthly subscription. Monthly starts with a 3-day free trial for new subscribers. The price in your currency is shown before you buy. Payment is charged to your Apple Account. The subscription renews automatically unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings.
+
+Terms of Service: https://search-console.org/terms.html
+Privacy Policy: https://search-console.org/privacy.html
+Questions: info@quackdb.app
+
+Google, Google Search Console, Google Analytics and AdMob are trademarks of Google LLC.
