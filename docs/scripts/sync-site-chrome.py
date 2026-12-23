@@ -14,11 +14,11 @@ from pathlib import Path
 
 DOCS = Path(__file__).resolve().parents[1]
 APP_STORE = "https://apps.apple.com/us/app/search-console/id6758431981"
-CSS_VERSION = "129"
+CSS_VERSION = "130"
 JS_VERSION = "50"
 PAGES_CSS_VERSION = "10"
-LOOK_CSS_VERSION = "5"
-HOME_CSS_VERSION = "7"
+LOOK_CSS_VERSION = "6"
+HOME_CSS_VERSION = "8"
 LOGO_BOT = "Bot-72.png"
 
 

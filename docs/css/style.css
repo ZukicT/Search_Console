@@ -2814,27 +2814,6 @@ summary:focus-visible,
    Review fixes: feature cards, current nav item, footer Blink
    ========================================================================== */
 
-/* Feature cards sit directly on the band: one ruled grid, no white sheet showing between them. */
-main .feature-stack {
-  gap: 0 !important;
-  background: transparent !important;
-  border-top: 2px solid var(--ink);
-  border-left: 1px solid var(--line);
-}
-
-main .feature-stack .feature-stack__item {
-  margin: 0 !important;
-  background: #ffffff !important;
-  border: 0 !important;
-  border-right: 1px solid var(--line) !important;
-  border-bottom: 1px solid var(--line) !important;
-  box-shadow: none !important;
-}
-
-main .feature-stack .feature-stack__item:hover {
-  background: var(--accent-soft) !important;
-}
-
 /* Current page in the header: ink text on a blue underline, no box. */
 .header .nav-links a:not(.nav-cta),
 .header .nav-links a:not(.nav-cta)[aria-current="true"],
