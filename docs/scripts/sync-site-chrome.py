@@ -201,9 +201,10 @@ def scripts_block(prefix: str) -> str:
             f'  <script src="{prefix}js/site-ui.js?v={JS_VERSION}" defer></script>',
             f'  <script src="{prefix}js/i18n.js?v={JS_VERSION}" defer></script>',
             f'  <script src="{prefix}js/site-chrome-scripts.js?v={JS_VERSION}" defer></script>',
-            # Vercel's visit counter follows the same choice as Google Analytics.
+            # Vercel's visit counter and Speed Insights follow the same choice as Google Analytics.
             "  <script>if (window.SitePrivacy && window.SitePrivacy.allowed) { window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); }; "
-            "var vaScript = document.createElement('script'); vaScript.defer = true; vaScript.src = '/_vercel/insights/script.js'; document.head.appendChild(vaScript); }</script>",
+            "window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); }; "
+            "['insights', 'speed-insights'].forEach(function (name) { var tool = document.createElement('script'); tool.defer = true; tool.src = '/_vercel/' + name + '/script.js'; document.head.appendChild(tool); }); }</script>",
         ]
     )
 

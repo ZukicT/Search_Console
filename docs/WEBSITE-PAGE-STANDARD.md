@@ -47,7 +47,7 @@ Edit `scripts/blog-articles.txt`, then run `python3 scripts/build-blog.py`. Neve
 
 ## Privacy
 
-`privacy.html` and `terms.html` are the only copies; the app links to them. Change them in the same commit as any change to what the app or site sends, and to whom. Google Analytics and Vercel's visit counter load only when `window.SitePrivacy.allowed` is true.
+`privacy.html` and `terms.html` are the only copies; the app links to them. Change them in the same commit as any change to what the app or site sends, and to whom. Google Analytics, Vercel's visit counter and Vercel Speed Insights load only when `window.SitePrivacy.allowed` is true.
 
 ## Security
 
