@@ -1,9 +1,12 @@
+# Tells Bing and the other IndexNow search engines about the public pages after a website update.
+# Vercel publishes docs/, so this waits until the live sitemap is the one in this commit.
 name: Submit deployed public URLs to IndexNow
 on:
-  workflow_run:
-    workflows: [Deploy static content to Pages]
-    types: [completed]
+  push:
     branches: [main]
+    paths:
+      - docs/sitemap.xml
+      - .github/workflows/indexnow.yml
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,15 +15,23 @@ concurrency:
   cancel-in-progress: true
 jobs:
   submit:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Wait for live key and submit sitemap URLs
-        run: node docs/scripts/indexnow.mjs --wait
+      - name: Wait until this sitemap is live
+        run: |
+          for attempt in $(seq 1 40); do
+            if curl -fsS https://www.search-console.org/sitemap.xml | cmp -s - docs/sitemap.xml; then
+              echo "Live after $attempt checks"
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "The live sitemap does not match this commit after 10 minutes. Nothing was submitted."
+          exit 1
+      - name: Submit the sitemap URLs
+        run: node docs/scripts/indexnow.mjs
