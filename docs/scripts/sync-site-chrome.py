@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOCS = Path(__file__).resolve().parents[1]
 APP_STORE = "https://apps.apple.com/us/app/search-console/id6758431981"
-CSS_VERSION = "127"
+CSS_VERSION = "128"
 JS_VERSION = "49"
 PAGES_CSS_VERSION = "9"
 LOOK_CSS_VERSION = "2"

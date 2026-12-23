@@ -2763,7 +2763,7 @@ h1 strong,
 .footer .footer-col-title,
 .footer .social-label,
 .footer .footer-bottom,
-.footer .footer-bottom span {
+.footer .footer-bottom > span {
   color: #a8a8a8 !important;
 }
 
@@ -3193,5 +3193,5 @@ main .feature-stack .feature-stack__item:hover {
   color: inherit;
 }
 .footer .footer-bottom .privacy-control--footer span { color: inherit; }
-.privacy-control--footer .privacy-card__label { color: var(--ink); }
+.footer .footer-bottom .privacy-control--footer .privacy-card__label { color: var(--ink); }
 .footer .footer-bottom .privacy-control--footer.is-on .privacy-card__status { color: var(--green); }
