@@ -26,7 +26,7 @@ from pathlib import Path
 DOCS = Path(__file__).resolve().parents[1]
 SITE = "https://www.search-console.org"
 STORE = "https://apps.apple.com/us/app/search-console/id6758431981"
-UPDATED = "2026-12-22"
+UPDATED = "2026-12-23"
 NEWS_CSS_VERSION = "3"
 LEAD = "why-query-totals-dont-add-up"
 BESIDE = ["improve-search-click-through-rate", "find-pages-losing-traffic"]

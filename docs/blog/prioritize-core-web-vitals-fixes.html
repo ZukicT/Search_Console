@@ -99,7 +99,7 @@
     "author": {"@type": "Person", "name": "Tarik Zukic", "url": "https://www.search-console.org/about.html"},
     "publisher": {"@type": "Person", "name": "Tarik Zukic", "url": "https://www.search-console.org/about.html"},
     "datePublished": "2026-05-29",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "mainEntityOfPage": "https://www.search-console.org/blog/prioritize-core-web-vitals-fixes.html"
   }
   </script>
@@ -171,61 +171,95 @@
   </div>
 
 
+
 <main id="main" class="nw">
     <article class="nw-story">
       <header class="nw-head">
         <p class="nw-crumb"><a href="../blog.html">Blog</a> <span aria-hidden="true">/</span> Speed</p>
         <h1>Half the mobile web fails Google's speed test. Which page should you fix first?</h1>
-        <p class="nw-stand">Not the slowest one. The slowest one that people actually visit. Here is how to find it, and what a fix was worth to one company that measured.</p>
-        <p class="nw-byline"><span>By <a href="../about.html">Tarik Zukic</a></span> <time datetime="2026-12-22">Updated December 22, 2026</time> <span>3 min read</span></p>
+        <p class="nw-stand">Not the slowest one. The slowest one that people actually visit. Here is how to find it, what usually makes it slow, and what a fix was worth to two companies that measured.</p>
+        <p class="nw-byline"><span>By <a href="../about.html">Tarik Zukic</a></span> <time datetime="2026-12-23">Updated December 23, 2026</time> <span>8 min read</span></p>
       </header>
       <div class="nw-lead">
         <figure><img src="../img/news/queue-800.webp" srcset="../img/news/queue-800.webp 800w, ../img/news/queue.webp 1600w" sizes="(min-width: 1000px) 900px, 100vw" width="1600" height="1066" alt="A long line of people waiting outside a door" fetchpriority="high"><figcaption>Waiting at the sugar rationing board, Detroit, spring 1942. They had no other shop to go to. Your visitors do. <small>Photo: <a href="https://www.loc.gov/item/2017844432/" target="_blank" rel="noopener">Arthur S. Siegel / Library of Congress</a></small></figcaption></figure>
         <p class="nw-number"><strong>52%</strong><span>Of mobile sites did not pass Core Web Vitals in 2025</span></p>
       </div>
       <div class="nw-body">
-        <nav class="nw-toc" aria-label="In this article"><p>In this article</p><ol><li><a href="#is-it-worth-it">Is it worth it?</a></li><li><a href="#what-the-three-letters-measure">What the three letters measure</a></li><li><a href="#so-which-page-first">So, which page first?</a></li><li><a href="#fix-it-once">Fix it once</a></li></ol></nav>
+        <nav class="nw-toc" aria-label="In this article"><p>In this article</p><ol><li><a href="#three-letters-three-annoyances">Three letters, three annoyances</a></li><li><a href="#is-it-worth-a-week-of-anybody-s-time">Is it worth a week of anybody's time?</a></li><li><a href="#let-us-fix-a-shop">Let us fix a shop</a></li><li><a href="#the-homepage-trap">The homepage trap</a></li><li><a href="#it-is-probably-not-the-photo">It is probably not the photo</a></li><li><a href="#two-tools-two-answers-no-contradiction">Two tools, two answers, no contradiction</a></li><li><a href="#press-the-button-then-leave-it-alone">Press the button, then leave it alone</a></li><li><a href="#this-week-in-an-hour">This week, in an hour</a></li></ol></nav>
         <aside class="nw-short" aria-label="The short answer"><h2>The short answer</h2><p>Take the groups marked Poor in the Core Web Vitals report, check how often each appears in search, and start with the busiest. Fix the template they share, then press Start tracking. Google watches for 28 days before it agrees.<sup><a href="#source-3" aria-label="Source 3">3</a></sup></p><a class="nw-try" href="https://apps.apple.com/us/app/search-console/id6758431981" target="_blank" rel="noopener" data-cta="article-short">Check your own site on iPhone <span aria-hidden="true">&rarr;</span></a></aside>
         <div class="nw-column">
           <div class="nw-text">
-          <p>If your speed report is red, relax. You are in the majority.</p>
-          <p>The Web Almanac, a yearly check-up of the web, found that 48 percent of mobile sites had good Core Web Vitals in 2025. The other 52 percent did not.<sup><a href="#source-1" aria-label="Source 1">1</a></sup></p>
+          <p>There is a small ceremony that takes place in offices all over the world. Somebody opens a speed report, sees a lot of red, says a short word, and closes it again.</p>
+          <p>If that was you, relax. You are in the majority. The Web Almanac, a yearly check-up of the web, found that 48 percent of mobile sites had good Core Web Vitals in 2025. The other 52 percent did not.<sup><a href="#source-1" aria-label="Source 1">1</a></sup></p>
           </div>
           <figure class="nw-figure"><figcaption>Mobile sites that pass</figcaption><ul class="nw-bars"><li class=nw-hi><span>All three measurements</span><i style="--w:62.3%"></i><b>48%</b></li><li><span>Main thing appears quickly</span><i style="--w:80.5%"></i><b>62%</b></li><li><span>Taps respond quickly</span><i style="--w:100.0%"></i><b>77%</b></li></ul><p>HTTP Archive, Web Almanac 2025. &quot;Main thing appears&quot; is LCP, &quot;taps respond&quot; is INP.</p></figure>
           <div class="nw-text">
-          <p>Speed is where most of them trip: the main picture or headline simply arrives too late.</p>
-          <h2 id="is-it-worth-it">Is it worth it?</h2>
-          <p>Vodafone wondered the same thing, so it ran a proper test. Two versions of one landing page, alike except that one was tuned to load better, each with around 34,000 visits a day.<sup><a href="#source-2" aria-label="Source 2">2</a></sup></p>
-          <p>The tuned page showed its main content 31 percent sooner. It also brought in 8 percent more sales.<sup><a href="#source-2" aria-label="Source 2">2</a></sup></p>
-          </div>
-          <aside class="nw-stat"><strong>+8%</strong><span>Sales on Vodafone's faster page. One company, one page, one test, so not a promise. But it was a real A/B test.<sup><a href="#source-2" aria-label="Source 2">2</a></sup></span></aside>
-          <div class="nw-text">
-          <p>And here is the encouraging part. The "fast" version still took 5.7 seconds, down from 8.3.<sup><a href="#source-2" aria-label="Source 2">2</a></sup> By Google's standards that is still poor. They did not have to win. They had to improve.</p>
-          <h2 id="what-the-three-letters-measure">What the three letters measure</h2>
+          <p>The red is not really the problem, though. The problem is that there is so much of it, and a report cannot tell you which bit matters. So people do the natural thing. They fix the page they happen to look at most.</p>
+          <p>That is very often the homepage. It is very often the wrong place to start.</p>
+          <h2 id="three-letters-three-annoyances">Three letters, three annoyances</h2>
+          <p>Behind the abbreviations are three things that have irritated you personally.</p>
           </div>
           <figure class="nw-figure"><figcaption>The three measurements, and where Google draws the lines</figcaption><table class="nw-table" data-columns="3"><thead><tr><th scope="col">What it measures</th><th scope="col">Good</th><th scope="col">Poor</th></tr></thead><tbody><tr><th scope="row">LCP: when the main thing appears</th><td data-label="Good">2.5 s or less</td><td data-label="Poor">Over 4 s</td></tr><tr><th scope="row">INP: how fast a tap gets a response</th><td data-label="Good">200 ms or less</td><td data-label="Poor">Over 500 ms</td></tr><tr><th scope="row">CLS: how much the page jumps around</th><td data-label="Good">0.1 or less</td><td data-label="Poor">Over 0.25</td></tr></tbody></table></figure>
           <div class="nw-text">
-          <p>Search Console sorts your pages into groups of similar addresses, using what real Chrome visitors experienced over 28 days.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> And it marks hard: a group gets the status of its worst figure. Two greens and a red is a red.<sup><a href="#source-3" aria-label="Source 3">3</a></sup></p>
-          <p>That sounds unfair until a page loads instantly and then moves the button just as you tap it.</p>
+          <p>LCP is the blank screen. INP is the button that ignores you. CLS is the moment the page shuffles down just as your thumb lands, and you buy a sofa.</p>
+          <p>Two rules decide the color. First, it is not an average. Google looks at the last 28 days of visits by real people, and three quarters of them have to have had it that good, or better.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> Picture four customers at the door. Three must be happy. The fourth is on a train in a tunnel, and Google lets that one go.</p>
+          <p>Second, a page gets the status of its worst figure.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> Two greens and a red is a red.</p>
           <p class="nw-pull">Good, Good, Poor is Poor.</p>
-          <h2 id="so-which-page-first">So, which page first?</h2>
-          <p>Google suggests starting with whatever is marked Poor, then with the issues that touch the most addresses, or your most important ones.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> It cannot know which are important. Performance can tell you. Note the pattern of a slow group, then see how often that part of your site appears in search.</p>
+          <h2 id="is-it-worth-a-week-of-anybody-s-time">Is it worth a week of anybody's time?</h2>
+          <p>Fair question. Speed is the kind of thing everyone agrees is important and nobody wants to pay for.</p>
+          <p>Vodafone tested it properly. Two versions of one landing page, alike except that one was tuned to load better, each with around 34,000 visits a day. The tuned page showed its main content 31 percent sooner, and brought in 8 percent more sales.<sup><a href="#source-2" aria-label="Source 2">2</a></sup></p>
           </div>
-          <figure class="nw-figure"><figcaption>Three slow groups, one obvious winner</figcaption><ul class="nw-bars"><li class=nw-hi><span>/guides/</span><i style="--w:100.0%"></i><b>18.2K views in search</b></li><li><span>/blog/</span><i style="--w:22.5%"></i><b>4.1K views</b></li><li><span>/faq</span><i style="--w:15.4%"></i><b>2.8K views</b></li></ul><p>Invented impressions, to show the idea.</p></figure>
+          <aside class="nw-stat"><strong>+8%</strong><span>Sales on Vodafone's faster page. The "fast" version still took 5.7 seconds, down from 8.3.<sup><a href="#source-2" aria-label="Source 2">2</a></sup> By Google's limits that is still poor. They did not have to win. They had to improve.</span></aside>
           <div class="nw-text">
-          <p>All three are slow. One is seen more than twice as often as the other two together. That is your Monday.</p>
-          <h2 id="fix-it-once">Fix it once</h2>
-          <p>Google assumes that pages in a group share a framework, so a bad result probably has a shared cause.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> Good news: one oversized header picture, fixed once, can repair every page that uses it.</p>
-          <p>Its general advice is refreshingly concrete. Keep a page and everything it loads under 500 KB, and stick to 50 files on mobile.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> One uncompressed photo can spend the whole budget.</p>
-          <p>Use PageSpeed Insights to find the culprit, not to choose the page. It tests one address, while the report describes a group, and the two will often disagree.<sup><a href="#source-3" aria-label="Source 3">3</a></sup></p>
-          <p>When the fix is live, press <strong>Start tracking</strong>. Google watches for 28 days, and one bad address is enough to fail the group.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> Put it in the calendar and go and do something else.</p>
+          <p>Rakuten 24, an online shop in Japan, did much the same for a month and sent half of the visitors to each version. The tuned page earned 53 percent more per visitor.<sup><a href="#source-4" aria-label="Source 4">4</a></sup></p>
+          <p>Now put your sceptical hat on. Both stories are published on web.dev, which is Google's own site for developers. Nobody writes a case study called "We made it faster and nothing happened". Eight percent and fifty-three percent are also a long way apart, which tells you how much depends on the page. Take them as proof that speed can pay. Do not take them as a forecast.</p>
+          <p>And if you are doing it only for the rankings, lower your hopes. Google does use Core Web Vitals in ranking. It also says it will show the most relevant page even when the experience is not great, and that chasing a perfect score just for SEO may be a poor use of your time.<sup><a href="#source-6" aria-label="Source 6">6</a></sup></p>
+          <p>So the reason to fix a slow page is the person waiting for it. Which brings us back to the question. Which person, on which page?</p>
+          <h2 id="let-us-fix-a-shop">Let us fix a shop</h2>
+          <p>Take an invented shop that sells walking boots. It has a homepage, 40 product pages, and a blog that somebody was keen on for a while. All the numbers from here to the end of the story are made up. The method is not.</p>
+          <p>The report shows three slow groups. Search Console lumps similar addresses together, because pages that look alike tend to be slow for the same reason.<sup><a href="#source-3" aria-label="Source 3">3</a></sup></p>
+          </div>
+          <figure class="nw-figure"><figcaption>The suspects, slowest first</figcaption><table class="nw-table" data-columns="3"><thead><tr><th scope="col">Group</th><th scope="col">Main thing appears</th><th scope="col">Status</th></tr></thead><tbody><tr><th scope="row">/blog/</th><td data-label="Main thing appears">6.2 s</td><td data-label="Status">Poor</td></tr><tr><th scope="row">/boots/</th><td data-label="Main thing appears">4.6 s</td><td data-label="Status">Poor</td></tr><tr><th scope="row">Homepage</th><td data-label="Main thing appears">3.4 s</td><td data-label="Status">Needs improvement</td></tr></tbody></table></figure>
+          <div class="nw-text">
+          <p>The blog is the slowest. It is practically asking for it. Meanwhile the owner wants the homepage done, because that is the page the owner sees.</p>
+          <p>Google's advice is to begin with everything marked Poor, then with the issues that touch the most addresses, or your most important ones.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> That already lets the homepage off for now. But it leaves the word "important" to you, since Google has no idea what you sell.</p>
+          <p>Your own search data does. Open <strong>Performance</strong>, filter by page, and see how often each part of the site was shown.</p>
+          </div>
+          <figure class="nw-figure"><figcaption>The same suspects, by how often Google showed them</figcaption><ul class="nw-bars"><li class=nw-hi><span>/boots/</span><i style="--w:100.0%"></i><b>18.2K views in search</b></li><li><span>Homepage</span><i style="--w:22.5%"></i><b>4.1K views</b></li><li><span>/blog/</span><i style="--w:15.4%"></i><b>2.8K views</b></li></ul><p>Invented figures for 28 days.</p></figure>
+          <div class="nw-text">
+          <p>There it is. The boots are seen more than twice as often as the other two together. They are not the slowest pages on the site. They are the slowest pages that anybody visits.</p>
+          <p class="nw-pull">Do not fix the worst page. Fix the worst page with a crowd in front of it.</p>
+          <h2 id="the-homepage-trap">The homepage trap</h2>
+          <p>A word in defence of the owner. Homepages really are a struggle. Across the web, 45 percent of them had good vitals on mobile, against 56 percent of the pages behind them.<sup><a href="#source-1" aria-label="Source 1">1</a></sup></p>
+          <p>But look at that from the other side. The homepage is often the hardest page to fix, and it is a single page. A product template is one repair that shows up in 40 places. If you have one free week, that is not a difficult sum.</p>
+          <h2 id="it-is-probably-not-the-photo">It is probably not the photo</h2>
+          <p>So we open one boot page, run it through PageSpeed Insights, and look for what is late. The main thing on the page is a large picture of a boot. Everyone in the room says the same words at once: "Make the picture smaller."</p>
+          <p>Sometimes that is right. Google suggests keeping a page and everything it loads under 500 KB, and stopping at 50 files on mobile.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> A photo straight from a camera can spend that budget on its own.</p>
+          <p>But here is the surprise. When the Chrome team looked at sites with a poor LCP, most of them spent less than 10 percent of that time downloading the picture.<sup><a href="#source-5" aria-label="Source 5">5</a></sup> The rest went on waiting for it to start.</p>
+          <p>Why would a picture wait? Usually because somebody told it to.</p>
+          <ul><li><strong>It was told to be lazy.</strong> Lazy loading means a picture stays away until the visitor scrolls near it. Lovely for the pictures at the bottom. For the big one at the top it is a mistake, and about 16 percent of web pages make it.<sup><a href="#source-1" aria-label="Source 1">1</a></sup></li><li><strong>Nobody can see it coming.</strong> If a script adds the picture, the browser only finds out once that script has run. A plain image tag in the page lets it start straight away.<sup><a href="#source-5" aria-label="Source 5">5</a></sup></li><li><strong>Everything is urgent.</strong> Chat bubbles, trackers and three kinds of slider all arrive at once, and the boot has to queue behind them.</li><li><strong>The jump.</strong> No width and height on an image means the browser leaves no room for it, and the text drops when it lands. Two thirds of pages have at least one picture like that.<sup><a href="#source-5" aria-label="Source 5">5</a></sup></li></ul>
+          <p>In our shop it is the first one. The theme makes every picture lazy, including the hero. One attribute comes off one template. The photo gets a sensible size while we are there. Forty pages are repaired before lunch.</p>
+          <h2 id="two-tools-two-answers-no-contradiction">Two tools, two answers, no contradiction</h2>
+          <p>In the afternoon somebody tests the page again and gets 2.1 seconds. Search Console still says 4.6. Cue panic.</p>
+          <p>There is no need. PageSpeed Insights has just loaded one page once, on a pretend phone with nothing saved from earlier visits.<sup><a href="#source-7" aria-label="Source 7">7</a></sup> The report describes a month of real people with old phones, bad signal and dogs to look after. It still contains 27 days of the slow version.</p>
+          </div>
+          <ul class="nw-facts" data-count="2"><li><strong>The test</strong><h3>A rehearsal</h3><p>One address, made-up conditions, right now. Use it to find the cause.</p></li><li><strong>The report</strong><h3>The reviews</h3><p>A group of pages, real visitors, the last 28 days. Use it to choose the page, and to know if it worked.</p></li></ul>
+          <div class="nw-text">
+          <p>Use the test to work and the report to judge. If you swap them round, you will spend an evening chasing a score that no customer has ever seen.</p>
+          <p>One more thing that fools people. If a page is missing from the report, it may simply not have had enough visitors to measure.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> Silence is not a pass. It is not a fail either.</p>
+          <h2 id="press-the-button-then-leave-it-alone">Press the button, then leave it alone</h2>
+          <p>When the repair is live, open the issue in the report and press <strong>Start tracking</strong>. It does not make Google come and look, and it does not speed anything up. It starts a 28-day clock.<sup><a href="#source-3" aria-label="Source 3">3</a></sup> If the problem turns up on any address in that time, the clock says no.</p>
+          <p>Which is why you check the whole template first, not only the boot you tested. Somewhere in the shop there is one product with its own special layout. There always is.</p>
+          <h2 id="this-week-in-an-hour">This week, in an hour</h2>
+          <ol><li>Open <strong>Core Web Vitals</strong>, choose <strong>Mobile</strong>, and write down every group marked Poor.</li><li>Look up how often each one was shown in <strong>Performance</strong>. Put the busiest on top.</li><li>Test one page from that group in PageSpeed Insights. Find the main picture, and see whether it is lazy.</li><li>Change the template, look at three different pages that use it, then press <strong>Start tracking</strong>.</li><li>Put a note in the calendar for 28 days from now, and go and do something else.</li></ol>
+          <p>You will still have red in the report. So does half the web. The difference is that your red will be on pages nobody is waiting for.</p>
           </div>
           <aside class="nw-app">
             <p>The app runs PageSpeed Insights on a page for phone and desktop, and shows all three figures against Google's limits.</p>
             <a class="nw-cta" href="https://apps.apple.com/us/app/search-console/id6758431981" target="_blank" rel="noopener" data-cta="article-end"><span>Get Search Console for iPhone</span><span aria-hidden="true">&rarr;</span></a>
             <small>An independent app, not made by Google.</small>
           </aside>
-          <section class="nw-sources" aria-label="Sources"><h2>Sources</h2><ol><li id="source-1"><a href="https://almanac.httparchive.org/en/2025/performance" target="_blank" rel="noopener">HTTP Archive: Web Almanac 2025, performance</a></li><li id="source-2"><a href="https://web.dev/case-studies/vodafone" target="_blank" rel="noopener">web.dev: Vodafone case study</a></li><li id="source-3"><a href="https://support.google.com/webmasters/answer/9205520" target="_blank" rel="noopener">Google: Core Web Vitals report</a></li></ol></section>
+          <section class="nw-sources" aria-label="Sources"><h2>Sources</h2><ol><li id="source-1"><a href="https://almanac.httparchive.org/en/2025/performance" target="_blank" rel="noopener">HTTP Archive: Web Almanac 2025, performance</a></li><li id="source-2"><a href="https://web.dev/case-studies/vodafone" target="_blank" rel="noopener">web.dev: Vodafone case study</a></li><li id="source-3"><a href="https://support.google.com/webmasters/answer/9205520" target="_blank" rel="noopener">Google: Core Web Vitals report</a></li><li id="source-4"><a href="https://web.dev/case-studies/rakuten" target="_blank" rel="noopener">web.dev: Rakuten 24 case study</a></li><li id="source-5"><a href="https://web.dev/articles/top-cwv" target="_blank" rel="noopener">web.dev: the most effective ways to improve Core Web Vitals</a></li><li id="source-6"><a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener">Google: page experience in Search results</a></li><li id="source-7"><a href="https://web.dev/articles/lab-and-field-data-differences" target="_blank" rel="noopener">web.dev: why lab and field data can be different</a></li></ol></section>
         </div>
       </div>
       <section class="nw-related"><h2>Read next</h2><div class="nw-grid"><article class="nw-teaser" data-look="card"><a class="nw-photo" href="find-pages-losing-traffic.html" tabindex="-1" aria-hidden="true"><img src="../img/news/street-800.webp" srcset="../img/news/street-800.webp 800w, ../img/news/street.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Traffic</p><h3><a href="find-pages-losing-traffic.html">Where did your clicks go? Five places to look</a></h3><p class="nw-teaser__text">The chart is flat and the phone is quieter. Before you blame an update, look in these five places, in this order.</p><p class="nw-meta">3 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="catch-indexing-issues-early.html" tabindex="-1" aria-hidden="true"><img src="../img/news/catalog-800.webp" srcset="../img/news/catalog-800.webp 800w, ../img/news/catalog.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Indexing</p><h3><a href="catch-indexing-issues-early.html">Your new page is live. Does Google know?</a></h3><p class="nw-teaser__text">Finding a page takes Google about a day. Deciding to keep it is another matter. Here is how long the wait really is, and how to tell waiting from being ignored.</p><p class="nw-meta">3 min read</p></div></article><article class="nw-teaser" data-look="card"><a class="nw-photo" href="improve-search-click-through-rate.html" tabindex="-1" aria-hidden="true"><img src="../img/news/race-800.webp" srcset="../img/news/race-800.webp 800w, ../img/news/race.webp 1600w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw" width="1600" height="1066" alt="" loading="lazy" decoding="async"></a><div><p class="nw-kicker">Clicks</p><h3><a href="improve-search-click-through-rate.html">First place gets 28.5% of the clicks. What does second get?</a></h3><p class="nw-teaser__text">Barely half as much. A study of 80 million keywords shows how steep the drop is, and why your two lines of text matter more than you think.</p><p class="nw-meta">3 min read</p></div></article></div></section>
