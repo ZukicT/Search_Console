@@ -300,7 +300,7 @@ A few quiet days are normal. A quiet month is a message, and now you know where 
 cat: Speed
 pub: 2026-05-29
 h1: Core Web Vitals failed? So did half the mobile web. Here is what to fix first
-title: Core Web Vitals Assessment Failed? What to Fix First
+title: How to Fix Core Web Vitals: What to Fix First
 desc: 52% of mobile sites fail the Core Web Vitals assessment. Find the one page group worth fixing first, what usually makes it slow, and what a fix is worth.
 stand: Not the slowest page. The slowest page that people actually visit. Here is how to find it, what usually makes it slow, and what a fix was worth to two companies that measured.
 tile: 52%|Of mobile sites did not pass Core Web Vitals in 2025

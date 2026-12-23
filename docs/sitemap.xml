@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 
   <url>
     <loc>https://www.search-console.org/</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T09:19:57Z</lastmod>
     <image:image>
       <image:loc>https://www.search-console.org/img/overview.webp</image:loc>
       <image:title>Search Console iOS app overview dashboard on iPhone</image:title>
@@ -15,111 +16,118 @@
       <image:title>Search Console for iOS app icon</image:title>
       <image:caption>App icon for the independent Search Console iOS app</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://www.search-console.org/img/film-poster.jpg</video:thumbnail_loc>
+      <video:title>Search Console for iPhone, with Blink</video:title>
+      <video:description>A 32-second look at the app: clicks and rankings, website comparisons, PDF reports, alerts and widgets.</video:description>
+      <video:content_loc>https://www.search-console.org/img/blink-film.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+    </video:video>
   </url>
 
   <url>
     <loc>https://www.search-console.org/about.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:05Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/blog.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:52Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/blog/catch-indexing-issues-early.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:52Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/blog/find-pages-losing-traffic.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:52Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/blog/improve-search-click-through-rate.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:52Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/blog/prioritize-core-web-vitals-fixes.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T09:19:56Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/blog/what-a-aaaa-www-and-at-mean.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:52Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/blog/why-average-position-is-not-your-rank.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:52Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/blog/why-query-totals-dont-add-up.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:52Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/blog/why-search-console-and-analytics-disagree.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:52Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/blog/why-the-canonical-url-gets-the-click.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:52Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/faq.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:05Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/guides/</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:05Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/guides/check-core-web-vitals-on-iphone.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:05Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/guides/google-search-console-mobile-app-options.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T09:19:56Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/guides/how-to-use-google-search-console-on-iphone.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T09:19:56Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/guides/is-there-an-official-google-search-console-app.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T09:19:57Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/guides/track-keyword-rankings-from-iphone.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T09:19:57Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/privacy.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:05Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/releases.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:05Z</lastmod>
   </url>
 
   <url>
     <loc>https://www.search-console.org/terms.html</loc>
-    <lastmod>2026-12-23T08:50:43Z</lastmod>
+    <lastmod>2026-12-23T08:51:05Z</lastmod>
   </url>
 
 </urlset>

@@ -4,8 +4,8 @@
     "appNameShort": "Search Console"
   },
   "meta": {
-    "title": "Google Search Console App for iPhone | Independent App",
-    "description": "Check clicks, impressions, queries, and top pages on your iPhone. Connect your existing Google Search Console account with an independent iOS app."
+    "title": "Google Search Console iOS App for iPhone | Independent",
+    "description": "See Google Search Console clicks, impressions, searches and rankings in an app for iPhone and iPad. Independent, uses Google's official API. Not made by Google."
   },
   "nav": {
     "home": "Home",
@@ -231,8 +231,8 @@
     "sectionFixed": "Fixed"
   },
   "guide": {
-    "metaTitle": "Google Search Console on iPhone | App or Safari?",
-    "metaDescription": "Use Google Search Console on iPhone with Safari or an independent iOS app. Compare both options and check clicks, queries and site performance.",
+    "metaTitle": "How to Use Google Search Console on iPhone: Safari or App",
+    "metaDescription": "Open Google Search Console in Safari on iPhone, or use an independent iOS app. The steps for both, what each does well, and which numbers to check.",
     "title": "How to Use Google Search Console on iPhone",
     "intro": "You can check Google Search Console on iPhone through Safari or an independent iOS app. This guide explains both options and when to use each.",
     "method1Step1": "Install Search Console for iOS from the App Store and open it.",
@@ -264,8 +264,8 @@
     "metric3": "Core Web Vitals: Run LCP, CLS, and INP checks in the app (Pro), or open the Page Experience report in Search Console on the web for field data."
   },
   "guidesHub": {
-    "metaTitle": "Guides | Search Console for iOS",
-    "metaDescription": "Guides for Google Search Console on iPhone: mobile setup, native app options, Core Web Vitals, and keyword tracking from your phone.",
+    "metaTitle": "Google Search Console iPhone Guides | Search Console",
+    "metaDescription": "Five practical guides for using Google Search Console on iPhone: setup, official app status, mobile options, Core Web Vitals, and keyword tracking.",
     "item1Title": "How to Use Google Search Console on iPhone",
     "item2Title": "Is There an Official Google Search Console App?",
     "item3Title": "Google Search Console Mobile App Options",
@@ -280,8 +280,8 @@
     "homepage": "Search Console for iOS homepage"
   },
   "guideOfficial": {
-    "metaTitle": "Google Search Console app for iPhone | Official or not?",
-    "metaDescription": "Is there an official Google Search Console app? See iPhone options, compare Safari with native apps, and check how Google account access works.",
+    "metaTitle": "Does Google Search Console Have an App? iPhone and Android",
+    "metaDescription": "No, Google has no Search Console app for iPhone or Android. Here is what works on a phone instead, and three things to check before you install an app.",
     "relatedRankings": "Track the queries you already appear for, using average position",
     "title": "Is There an Official Google Search Console App?",
     "intro": "If you searched for an official Google Search Console app on the App Store, you will not find one. Google publishes Search Console as a web product. There is no first-party iOS or Android app from Google for it.",
@@ -305,8 +305,8 @@
     "shortAnswer": "Google does not publish an official Google Search Console app for iPhone. You can use Safari or an independent iOS app connected through Google's official Search Console API."
   },
   "guideMobileOptions": {
-    "metaTitle": "Google Search Console Mobile App Options | iPhone guide",
-    "metaDescription": "Compare Safari, home-screen shortcuts, and native iOS apps for Google Search Console on iPhone. Pick the mobile workflow that fits your habits.",
+    "metaTitle": "Google Search Console Mobile: 3 Ways to Use It on a Phone",
+    "metaDescription": "Three ways to use Google Search Console on mobile: the browser, a home screen shortcut, or an iPhone app. What each one is good at, and how to choose.",
     "title": "Google Search Console Mobile App Options",
     "intro": "You have three realistic paths for a Google Search Console mobile app workflow on iPhone: use Safari, pin the web UI to your home screen, or install a native app that reads your data through Google's API. Each fits a different habit.",
     "downloadCta": "Download Search Console for iOS",
@@ -330,7 +330,7 @@
   },
   "guideCwv": {
     "metaTitle": "How to Check Core Web Vitals on iPhone | Search Console guide",
-    "metaDescription": "Check Core Web Vitals on iPhone with Search Console field data in Safari, or run PageSpeed lab analysis in Search Console for iOS (Pro). LCP, INP, and CLS without a laptop.",
+    "metaDescription": "Check Core Web Vitals on iPhone with Search Console field data in Safari, or run PageSpeed lab checks in Search Console for iOS (Pro): LCP, INP, and CLS.",
     "title": "How to Check Core Web Vitals on iPhone",
     "intro": "Core Web Vitals measure real user experience: how fast your page loads, how quickly it responds to taps, and how stable the layout is. You can check Core Web Vitals on iPhone through Google Search Console without running lab tools on your Mac.",
     "downloadCta": "Get Search Console for iOS",
@@ -356,8 +356,8 @@
     "pRoutineOutro": "That four-step loop takes minutes on a phone and keeps small regressions from sitting unnoticed until a client or stakeholder asks why mobile rankings slipped."
   },
   "guideRankings": {
-    "metaTitle": "Track keyword rankings on iPhone with Search Console",
-    "metaDescription": "Track keyword performance on iPhone with Google Search Console. See clicks, impressions, CTR and average position, plus the limits of this data.",
+    "metaTitle": "iPhone Rank Tracking With Google Search Console Data",
+    "metaDescription": "Track keyword rankings on your iPhone using Google's own data. How to find your searches, read average position, and what these numbers cannot tell you.",
     "title": "How to Track Keyword Rankings from iPhone",
     "intro": "Check the queries your site already appears for in Google. Search Console reports average position, not a daily exact rank for arbitrary keywords.",
     "relatedOfficial": "See whether Google publishes a Search Console app for iPhone",
