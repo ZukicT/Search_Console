@@ -112,3 +112,5 @@
 @media (max-width: 860px) {
   .page-legal .legal-toc__list a, .page-guide .blog-sidebar a:not(.btn), .page-about .about-founder__link { display: inline-block; padding-block: 6px; }
 }
+.page-about #values .feature-stack { gap: 0 40px; }
+.page-about #values .feature-stack .feature-stack__item { padding: 18px 0 28px; border: 0; border-top: 1px solid #161616; }

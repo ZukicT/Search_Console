@@ -40,10 +40,6 @@
     "termsOfService": "服务条款"
   },
   "about": {
-    "storyMidTitle": "从小做起，持续迭代",
-    "storyP6": "第一个版本是为我自己做的。某个平静周二的关键词变化，发布前的一条 Vitals 警告，或是确认流量下跌到底是真变化还是缓存抖动。只要应用能快速回答这些问题，它就值得留在主屏幕。",
-    "storyP7": "我现在每天都在用，也在持续改进。2.0 版本带来了更清晰的错误提示、更顺滑的图表和更克制的设置界面。部分报告目前仍会跳转网页。你的订阅帮助我继续补齐这些缺口，而不是去追逐广告。",
-    "storyP8": "长期目标是让手机上需要的网站信息集中在一个地方，不再打开一堆浏览器标签。Search Console for iOS 是独立应用，不是 Google 出品，也不是代理商宣传稿。一个开发者，一款应用，为已经信任 Search Console、希望在 iOS 上随手可查的人持续打磨。",
     "founderPhotoAlt": "Search Console for iOS 开发者 Tarik Zukic",
     "linkedinAria": "Tarik Zukic 的 LinkedIn"
   },

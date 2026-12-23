@@ -12,15 +12,19 @@ from pathlib import Path
 
 DOCS = Path(__file__).resolve().parents[1]
 PORT = 3456
-LIVE = json.loads((DOCS.parent / "vercel.json").read_text())["headers"][0]["headers"]
-# These two force https, which a local server does not have.
-HEADERS = [(h["key"], h["value"].replace("; upgrade-insecure-requests", "")) for h in LIVE if h["key"] != "Strict-Transport-Security"]
+
+
+def live_headers() -> list[tuple[str, str]]:
+    """Read on every request, so a changed policy never needs a restart."""
+    live = json.loads((DOCS.parent / "vercel.json").read_text())["headers"][0]["headers"]
+    # The two parts left out force https, which a local server does not have.
+    return [(h["key"], h["value"].replace("; upgrade-insecure-requests", "")) for h in live if h["key"] != "Strict-Transport-Security"]
 
 
 class Preview(SimpleHTTPRequestHandler):
     def end_headers(self) -> None:
         self.send_header("Cache-Control", "no-store")
-        for key, value in HEADERS:
+        for key, value in live_headers():
             self.send_header(key, value)
         super().end_headers()
 

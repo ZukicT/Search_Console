@@ -49,11 +49,7 @@
   "about": {
     "linkedin": "LinkedIn",
     "founderPhotoAlt": "Tarik Zukic, développeur de Search Console pour iOS",
-    "linkedinAria": "Tarik Zukic sur LinkedIn",
-    "storyMidTitle": "Commencer petit, continuer à construire",
-    "storyP6": "La première version était pour moi. Un changement de mot-clé un mardi calme. Une alerte Vitals avant un déploiement. La preuve qu'une baisse de trafic était réelle, pas un bug de cache. Si l'app répondait vite à ces questions, elle méritait sa place sur l'écran d'accueil.",
-    "storyP7": "Je l'utilise toujours chaque jour et je continue de l'améliorer. La version 2.0 a apporté des erreurs plus claires, des graphiques plus fluides et des réglages qui restent discrets. Certains rapports ouvrent encore le web pour l'instant. Votre abonnement m'aide à combler cet écart plutôt que courir après la pub.",
-    "storyP8": "L'objectif long terme est un seul endroit sur mon iPhone pour les informations de site dont j'ai besoin, sans ouvrir une pile d'onglets navigateur. Search Console pour iOS est indépendante. Pas Google. Pas un deck d'agence. Un développeur, une app, construite pour les personnes qui font déjà confiance à Search Console et veulent l'avoir à portée sur iOS."
+    "linkedinAria": "Tarik Zukic sur LinkedIn"
   },
   "releases": {
     "bridgeToFeatures": "Continuer · Explorer les fonctionnalités",

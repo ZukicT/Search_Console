@@ -258,7 +258,7 @@
   }
   </script>
   <link rel="stylesheet" href="css/style.css?v=129">
-  <link rel="stylesheet" href="css/home.css?v=5">
+  <link rel="stylesheet" href="css/home.css?v=7">
 </head>
 
 <body class="page-home" data-i18n-title-key="meta.title" data-i18n-description-key="meta.description">
@@ -327,6 +327,8 @@
 
 
 
+
+
   <main id="main" class="hp">
     <section class="hp-hero" id="hero">
       <div class="hp-wrap">
@@ -340,7 +342,6 @@
           <p class="hp-note" data-i18n="home.heroNote">Free to see your last 7 days. An independent app, not made by Google.</p>
         </div>
         <div class="hp-hero__phones">
-          <div class="hp-phone"><img src="img/report.webp" alt="A website comparison report open on iPhone" width="720" height="1565" fetchpriority="high"></div>
           <div class="hp-phone"><img src="img/overview.webp" alt="The Overview screen: 5,064 clicks, up 12.2 percent, with a chart and three searches to look at today" width="720" height="1565" fetchpriority="high"></div>
         </div>
       </div>
@@ -396,17 +397,17 @@
       <div class="hp-wrap hp-row">
         <div class="hp-copy">
           <h2><span data-i18n="home.alertsTitle1">Hear about it</span> <span data-i18n="home.alertsTitle2">when clicks drop</span></h2>
-          <p class="hp-lead" data-i18n="home.alertsBody">An alert when a site's weekly clicks move by 20% or more, or a search you watch reaches page one. Nothing is sent just to fill the day.</p>
+          <p class="hp-lead" data-i18n="home.alertsBody">You get an alert when a site's weekly clicks move by 20% or more, or when a search you watch reaches page one.</p>
         </div>
-        <div class="hp-crop"><div class="hp-phone"><img src="img/alerts.webp" alt="Three alerts: a search reached page one, clicks fell 22 percent, and a page is slow on mobile" width="720" height="1565" loading="lazy" decoding="async"></div></div>
+        <div class="hp-crop hp-crop--near"><div class="hp-phone"><img src="img/alerts.webp" alt="Three alerts: a search reached page one, clicks fell 22 percent, and a page is slow on mobile" width="720" height="1565" loading="lazy" decoding="async"></div></div>
       </div>
     </section>
 
     <section class="hp-sec hp-sec--crop hp-sec--grey" id="blink">
       <div class="hp-wrap hp-row hp-row--flip">
         <div class="hp-copy">
-          <h2><span data-i18n="home.blinkTitle1">Ask Blink</span> <span data-i18n="home.blinkTitle2">why it moved</span></h2>
-          <p class="hp-lead" data-i18n="home.blinkBody">Type a question the way you would say it. The answer uses your own figures and says so when they cannot explain why. Blink runs on your device and needs Apple Intelligence.</p>
+          <h2><span data-i18n="home.blinkTitle1">Ask Blink</span> <span data-i18n="home.blinkTitle2">in your own words</span></h2>
+          <p class="hp-lead" data-i18n="home.blinkBody">Compare all your sites, or ask about one. Blink answers from your own figures, and says so when they cannot explain a change. It runs on your device and needs Apple Intelligence.</p>
         </div>
         <div class="hp-crop"><div class="hp-phone"><img src="img/compare.webp" alt="Blink answering a request to compare all websites, with a table and figures" width="720" height="1565" loading="lazy" decoding="async"></div></div>
       </div>
@@ -419,6 +420,16 @@
           <p class="hp-lead" data-i18n="home.widgetsBody">One figure with its line, or all your sites in a list. On the Lock Screen too.</p>
         </div>
         <div class="hp-widgets"><img src="img/widget-1.webp" alt="Widget with 5.1K clicks and a line chart" width="800" height="377" loading="lazy" decoding="async"><img src="img/widget-2.webp" alt="Widget listing four sites with their weekly clicks" width="800" height="377" loading="lazy" decoding="async"></div>
+      </div>
+    </section>
+
+    <section class="hp-sec hp-sec--grey" id="also">
+      <div class="hp-wrap">
+        <h2 data-i18n="home.alsoTitle">Also in the app</h2>
+        <ul class="hp-list">
+          <li data-i18n="home.also1">URL inspection</li><li data-i18n="home.also2">Core Web Vitals</li><li data-i18n="home.also3">Sitemaps, checked and readable</li><li data-i18n="home.also4">Before and after a page change</li><li data-i18n="home.also5">Google Analytics and AdMob</li><li data-i18n="home.also6">CSV export</li>
+        </ul>
+        <p class="contact-note" data-i18n="home.sample">Pictures show sample data.</p>
       </div>
     </section>
 
@@ -453,15 +464,6 @@
       </div>
     </section>
 
-    <section class="hp-sec" id="also">
-      <div class="hp-wrap">
-        <h2 data-i18n="home.alsoTitle">Also in the app</h2>
-        <ul class="hp-list">
-          <li data-i18n="home.also1">URL inspection</li><li data-i18n="home.also2">Core Web Vitals</li><li data-i18n="home.also3">Sitemaps, checked and readable</li><li data-i18n="home.also4">Before and after a page change</li><li data-i18n="home.also5">Google Analytics and AdMob</li><li data-i18n="home.also6">CSV export</li>
-        </ul>
-        <p class="contact-note" data-i18n="home.sample">Pictures show sample data.</p>
-      </div>
-    </section>
   </main>
 
       <footer class="footer">
@@ -608,9 +610,9 @@
       });
     })();
   </script>
-  <script src="js/site-ui.js?v=49" defer></script>
-  <script src="js/i18n.js?v=49" defer></script>
-  <script src="js/site-chrome-scripts.js?v=49" defer></script>
+  <script src="js/site-ui.js?v=50" defer></script>
+  <script src="js/i18n.js?v=50" defer></script>
+  <script src="js/site-chrome-scripts.js?v=50" defer></script>
   <script>if (window.SitePrivacy && window.SitePrivacy.allowed) { window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); }; window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); }; ['insights', 'speed-insights'].forEach(function (name) { var tool = document.createElement('script'); tool.defer = true; tool.src = '/_vercel/' + name + '/script.js'; document.head.appendChild(tool); }); }</script>
 </body>
 
