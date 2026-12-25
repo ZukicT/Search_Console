@@ -28,7 +28,7 @@
     "moreShareOptions": "More share options"
   },
   "banner": {
-    "releaseNotice": "Version 2.6 is on its way to the App Store.",
+    "releaseNotice": "Version 2.6 is now on the App Store.",
     "learnMore": "See what changed"
   },
   "hero": {
@@ -160,7 +160,7 @@
     "heroTitle": "Release Notes",
     "heroDesc": "What changed in each version, newest first.",
     "badgeUpcoming": "Exploring",
-    "badgePending": "Pending App Store Approval",
+    "badgeLatest": "Latest",
     "badgeStable": "Stable",
     "badgeInitial": "Initial Release",
     "sectionBugFixes": "Bug Fixes",

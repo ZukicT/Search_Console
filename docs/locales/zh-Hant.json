@@ -29,7 +29,7 @@
     "moreShareOptions": "更多分享選項"
   },
   "banner": {
-    "releaseNotice": "2.6 版即將登陸 App Store。",
+    "releaseNotice": "2.6 版現已登陸 App Store。",
     "learnMore": "了解更多"
   },
   "hero": {
@@ -158,7 +158,7 @@
     "metaDescription": "Search Console for iPhone 新功能：2.6 版帶來免費檢視、網站比較和新報告，以及所有早期版本。",
     "heroTitle": "更新說明",
     "heroDesc": "每個版本的變化，最新的在前。",
-    "badgePending": "待 App Store 審核",
+    "badgeLatest": "最新",
     "badgeStable": "穩定版",
     "badgeInitial": "首次發布",
     "sectionBugFixes": "錯誤修復",

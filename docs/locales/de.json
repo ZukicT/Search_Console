@@ -29,7 +29,7 @@
     "moreShareOptions": "Weitere Optionen zum Teilen"
   },
   "banner": {
-    "releaseNotice": "Version 2.6 ist auf dem Weg in den App Store.",
+    "releaseNotice": "Version 2.6 ist jetzt im App Store.",
     "learnMore": "Mehr erfahren"
   },
   "hero": {
@@ -158,7 +158,7 @@
     "metaDescription": "Neu in Search Console für iPhone: Version 2.6 mit kostenloser Ansicht, Website-Vergleich und neuen Berichten sowie alle früheren Versionen.",
     "heroTitle": "Versionshinweise",
     "heroDesc": "Was sich in jeder Version geändert hat, die neueste zuerst.",
-    "badgePending": "App-Store-Freigabe ausstehend",
+    "badgeLatest": "Aktuell",
     "badgeStable": "Stabil",
     "badgeInitial": "Erstveröffentlichung",
     "sectionBugFixes": "Bugfixes",

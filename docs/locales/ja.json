@@ -29,7 +29,7 @@
     "moreShareOptions": "その他の共有方法"
   },
   "banner": {
-    "releaseNotice": "バージョン 2.6 がまもなく App Store に登場します。",
+    "releaseNotice": "バージョン 2.6 を App Store で公開しました。",
     "learnMore": "詳細"
   },
   "hero": {
@@ -158,7 +158,7 @@
     "metaDescription": "Search Console for iPhone の新機能: 無料表示、サイト比較、新しいレポートを備えたバージョン 2.6 と、これまでのすべてのリリース。",
     "heroTitle": "リリースノート",
     "heroDesc": "各バージョンの変更点を新しい順に紹介します。",
-    "badgePending": "App Store 審査待ち",
+    "badgeLatest": "最新",
     "badgeStable": "安定版",
     "badgeInitial": "初回リリース",
     "sectionBugFixes": "バグ修正",

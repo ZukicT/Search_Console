@@ -28,7 +28,7 @@
     "moreShareOptions": "Više opcija dijeljenja"
   },
   "banner": {
-    "releaseNotice": "Verzija 2.6 uskoro stiže u App Store.",
+    "releaseNotice": "Verzija 2.6 je sada u App Storeu.",
     "learnMore": "Pogledajte što se promijenilo"
   },
   "hero": {
@@ -160,7 +160,7 @@
     "heroTitle": "Bilješke o izdanju",
     "heroDesc": "Što se promijenilo u svakoj verziji, od najnovije.",
     "badgeUpcoming": "Istražujući",
-    "badgePending": "Čeka odobrenje App Store",
+    "badgeLatest": "Najnovije",
     "badgeStable": "Stabilan",
     "badgeInitial": "Početno izdanje",
     "sectionBugFixes": "Ispravci grešaka",

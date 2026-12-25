@@ -29,7 +29,7 @@
     "moreShareOptions": "더 많은 공유 옵션"
   },
   "banner": {
-    "releaseNotice": "버전 2.6이 곧 App Store에 출시됩니다.",
+    "releaseNotice": "버전 2.6이 App Store에 출시되었습니다.",
     "learnMore": "자세히 보기"
   },
   "hero": {
@@ -158,7 +158,7 @@
     "metaDescription": "Search Console for iPhone의 새로운 기능: 무료 보기, 사이트 비교, 새 보고서를 담은 버전 2.6과 이전의 모든 릴리스.",
     "heroTitle": "릴리스 노트",
     "heroDesc": "각 버전의 변경 사항을 최신순으로 보여 줍니다.",
-    "badgePending": "App Store 승인 대기",
+    "badgeLatest": "최신",
     "badgeStable": "안정판",
     "badgeInitial": "최초 출시",
     "sectionBugFixes": "버그 수정",
